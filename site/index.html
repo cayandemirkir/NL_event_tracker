@@ -5,11 +5,27 @@
 nav{margin:14px 0;gap:7px}nav button{border-radius:30px;font-weight:600}.F{--ink:#6138a5;--bg:#ebe2ff}.M{--ink:#a43b0c;--bg:#ffe1c9}.A{--ink:#056561;--bg:#c7f1e8}.S{--ink:#99224d;--bg:#ffdae7}.tag,#cats button:not(:first-child){color:var(--ink);background:var(--bg);border:none}.tag{padding:4px 9px;border-radius:8px;display:inline-block}#cats button.on{box-shadow:0 0 0 2px currentColor inset}
 #note{margin:20px 0;font-size:13px;color:#664719;background:#fff0d6;padding:12px 16px;border-radius:12px}h2{font-size:21px;letter-spacing:-.6px;margin:24px 0 10px}a{color:inherit;text-decoration:none;font-weight:650}article{display:grid;grid-template-columns:104px 1fr auto;align-items:center;gap:16px;background:white;border-radius:16px;padding:18px;margin:9px 0;border:1px solid #e8e6e2;border-left:5px solid var(--ink)}time{font-size:21px;font-weight:750;color:var(--ink);font-variant-numeric:tabular-nums}h3{margin:5px 0;font-size:19px;line-height:1.23}p{margin:4px 0;color:#575c70;font-size:14px}article button,.fav{font-size:20px;border:0;padding:3px 8px}footer{margin-top:8px;font-size:14px}footer a:last-child{text-decoration:underline;text-underline-offset:3px}#picks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#picks a{padding:18px;border-radius:16px;background:var(--bg);color:var(--ink)}#picks b{display:block;font-size:19px;line-height:1.25;margin:8px 0}details{margin:22px 0;background:white;padding:16px;border-radius:15px}summary{cursor:pointer;font-weight:700}.source{padding:7px;border-top:1px solid #eee}.source small{display:block;color:#656578;margin-left:35px}img{width:96px;height:100px;object-fit:cover;border-radius:10px;float:right;margin-left:10px}#days,#cats{flex-wrap:nowrap;overflow:auto;padding-bottom:4px;white-space:nowrap}button:focus-visible,a:focus-visible{outline:3px solid #448cff}
 @media(max-width:740px){main{padding:14px}.hero{padding:22px 16px}.hero svg{opacity:.26}.hero p{font-size:12px}article{grid-template-columns:1fr auto;padding:12px;gap:3px}article div{grid-column:1/-1}article button{grid-area:1/2}#picks{display:flex;overflow:auto}#picks a{min-width:75%}button,input,select{padding:9px 11px;font-size:14px}.bar input{flex-basis:100%}img{width:68px;height:78px}header button{font-size:13px}}
+
+.C{--bg:#daebff;--ink:#174d96}
+#city{gap:6px;border-bottom:1px solid #dfded9;padding-bottom:15px}
+#city button{padding:8px 13px;font-size:14px}
+#city button.on{background:#234d55;border-color:#234d55}
+#city [data-city="tr"]{margin-left:auto;color:#ac2139;background:#fff0f2;border-color:#f0c2ca}
+#city [data-city="tr"].on{background:#a3233a;color:white}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0}
+.meta span,.meta a{font-size:13px;font-weight:550;padding:3px 8px;background:#f1f3f6;border-radius:6px;color:#303c55}
+.meta a{text-decoration:underline}
+.meta .tr{background:#ffe5ea;color:#922034}
+#note button{padding:0;background:none;text-decoration:underline;border:0;color:inherit;font-weight:700}
+.source.bad small{color:#a73516}.source.good small{color:#17624e}
+article>div{min-width:0;overflow-wrap:anywhere}time a{display:block}
+#cats{flex-wrap:wrap}#cats button{font-size:14px}
+@media(max-width:740px){#city button{font-size:13px;padding:7px 10px}#city [data-city="tr"]{margin-left:0}#days button{font-size:13px;padding:8px 10px}#days{gap:4px}time a{display:inline-block;margin-right:6px}#cats button{font-size:13px;padding:8px 10px}.hero p{max-width:245px}}
 </style>
 <main><header><strong><i></i>akşam.</strong><button id="sources">Mekânlar & kaynaklar ↘</button></header>
-<section class="hero"><svg aria-hidden="true" viewBox="0 0 420 180"><circle cx="280" cy="112" r="95" fill="#ff845e"/><path d="M0 180L160 138 185 99 206 130 339 110 420 60V180" fill="#9576ed"/><path d="M28 178L175 153 220 21 183 84 179 153 420 123" stroke="#fff1cd" fill="none" stroke-width="5"/><path d="M220 21L222 148M220 21L253 144M220 21L285 141M220 21L318 136M220 21L351 131M220 21L386 127" stroke="#fff1cd"/><path d="M0 180Q90 135 215 160T420 148V180" fill="#4dd6c0"/></svg><div><small id="date"></small><h1 id="heading"></h1><p>Randstad · Hafta içi 17.30’dan sonra, hafta sonu tüm gün</p></div></section>
-<nav id="days"></nav><div class="bar"><select id="city" aria-label="Şehir"></select><input id="query" placeholder="Etkinlik veya mekân ara" aria-label="Ara"><button id="free">Ücretsiz</button><button id="fav">☆ Favoriler</button></div><nav id="cats"></nav>
-<div id="note"></div><section id="out" aria-live="polite"></section>
+<section class="hero"><svg aria-hidden="true" viewBox="0 0 420 180"><circle cx="280" cy="112" r="95" fill="#ff845e"/><path d="M0 180L160 138 185 99 206 130 339 110 420 60V180" fill="#9576ed"/><path d="M28 178L175 153 220 21 183 84 179 153 420 123" stroke="#fff1cd" fill="none" stroke-width="5"/><path d="M220 21L222 148M220 21L253 144M220 21L285 141M220 21L318 136M220 21L351 131M220 21L386 127" stroke="#fff1cd"/><path d="M0 180Q90 135 215 160T420 148V180" fill="#4dd6c0"/></svg><div><small id="date"></small><h1 id="heading"></h1><p>Randstad · Hafta içi 17.30 ve sonrası, hafta sonu tüm gün</p></div></section>
+<nav id="days"></nav><nav id="city" aria-label="Şehirler"></nav><div class="bar"><input id="query" placeholder="Etkinlik veya mekân ara" aria-label="Ara"><button id="free">Ücretsiz</button><button id="fav">☆ Favoriler</button></div><nav id="cats"></nav>
+<div id="note" role="status"></div><section id="out" aria-live="polite"></section>
 <details id="panel"><summary id="total"></summary><p>★ ile favori mekânlarını seçebilirsin. Şehir ve kategori filtreleri burada da geçerli. Bir kaynağın okunamaması, programın boş olduğu anlamına gelmez.</p><div id="list"></div></details>
 <p>Europe/Amsterdam · Bilet ve saatleri gitmeden önce mekânın sayfasında doğrula.</p></main>
 <script src="venues.js"></script><script src="data.js"></script><script src="app.js"></script></html>

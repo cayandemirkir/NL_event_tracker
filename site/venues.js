@@ -1,12 +1,18 @@
 const cities=['Rotterdam','Schiedam','Delft','Den Haag','Leiden','Utrecht','Amsterdam']
 const venues=`
+0 C *Comedy_Club_Haug comedyclubhaug.com/
+3 C Bonobo www.bonobodenhaag.nl/stand-up-comedy-the-hague
+4 C Comedy_Club_De_Burcht www.comedyclubdeburcht.nl/
+5 C Comedyhuis comedyhuis.nl/
+5 C Knock_Out_Comedy_Club www.knockoutcomedy.nl/comedy-club-utrecht
+6 C *That_Comedy_Thing thatcomedything.com/shows
 0 F *KINO kinorotterdam.nl
 0 F *LantarenVenster lantarenvenster.nl
 0 F Cinerama cineramabios.nl
 0 F WORM worm.org
 0 F Dokhuis dokhuis.org
 0 M *De_Doelen www.dedoelen.nl/nl/agenda
-0 M *LantarenVenster www.lantarenvenster.nl/programma/
+0 M *LantarenVenster www.lantarenvenster.nl/muziek/
 0 M *BIRD bird-rotterdam.nl/agenda/
 0 M Rotown www.rotown.nl/agenda/
 0 M Annabel annabel.nu/agenda/

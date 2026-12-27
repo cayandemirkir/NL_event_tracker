@@ -1,4 +1,5 @@
-const $=id=>document.getElementById(id), db=window.program, labels={X:'Tümü',F:'Sinema',M:'Konser',A:'Sergi',S:'Sahne'}
+const $=id=>document.getElementById(id), db=window.program, labels={X:'Tümü',F:'Sinema',M:'Konser',A:'Sergi',S:'Sahne',C:'Stand-up'}
+const selected=new Set()
 let day=0,cat='X',free=false,fav=false,stars=new Set()
 try{stars=new Set(JSON.parse(localStorage.akStars||'[]'))}catch{}
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;').replaceAll('>','&gt;')
@@ -27,18 +28,41 @@ function group(events,dates,clock,mode){
 const priority=new Set(venues.filter(x=>x.star).map(key))
 const star=e=>'<button class="fav" aria-label="Favori mekân '+esc(e.v)+'" data-key="'+esc(key(e))+'">'+(stars.has(key(e))?'★':'☆')+'</button>'
 const link=(u,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+url(u)+'">'+esc(t)+'</a>'
+function inRegion(e,sel){
+ return !sel.size||sel.has(String(e.c))||(sel.has('tr')&&!!e.tr)
+}
+function changeCity(id){
+ if(id==='all')selected.clear()
+ else if(selected.has(id))selected.delete(id)
+ else selected.add(id)
+}
+function recent(d){let age=Date.now()-Date.parse(d.updated);return d.version===2&&age>=-300000&&age<18*3600000}
+const rangeDate=s=>new Date(s).toLocaleDateString('tr-TR',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'})
+function meta(e){
+ const fields=[e.year,e.genre,e.origin,e.director?'Yönetmen · '+e.director:'',e.language?'Dil · '+e.language:'',e.start&&e.until?rangeDate(e.start)+' – '+rangeDate(e.until):''].filter(Boolean)
+ return '<div class="meta">'+fields.map(t=>'<span>'+esc(t)+'</span>').join('')+(e.tr?'<span class="tr">Türkiye · '+esc(e.tr)+'</span>':'')+(e.info?link(e.info,'Film bilgisi ↗'):'')+'</div>'
+}
+// VIEW
 function render(){
- const {dates,clock}=calendar(new Date()),city=$('city').value,q=$('query').value.toLowerCase().trim()
- const match=e=>(city===''||e.c===+city)&&(!fav||stars.has(key(e)))
- const all=group(db.events.filter(e=>match(e)&&(!free||e.price===0)&&(e.v+' '+e.n+' '+(e.b||'')).toLowerCase().includes(q)),dates,clock,day)
+ const {dates,clock}=calendar(new Date()),q=$('query').value.toLowerCase().trim()
+ const match=e=>inRegion(e,selected)&&(!fav||stars.has(key(e)))
+ const fresh=recent(db)
+ const safe=fresh?db.events.filter(e=>db.status[e.source]?.ok&&!e.manual):[]
+ const all=group(safe.filter(e=>match(e)&&(!free||e.price===0)&&[e.v,e.n,e.b,e.genre,e.director,e.origin,e.year,e.tr].join(' ').toLowerCase().includes(q)),dates,clock,day)
  const rows=all.filter(e=>cat==='X'||cat===e.k)
  $('date').textContent=fmt(dates[0]).toLocaleUpperCase('tr')+'  /  '+clock
  $('heading').textContent=['Bugün ne var?','Yarın ne var?','Hafta sonu','Önümüzdeki 7 gün'][day]
  $('days').innerHTML=['Bugün','Yarın','Hafta sonu','7 gün'].map((l,i)=>'<button data-day="'+i+'" class="'+(day===i?'on':'')+'">'+l+'</button>').join('')
  $('cats').innerHTML=Object.entries(labels).map(([k,l])=>'<button data-cat="'+k+'" class="'+k+(cat===k?' on':'')+'">'+l+' · '+all.filter(e=>k==='X'||k===e.k).length+'</button>').join('')
  $('free').classList.toggle('on',free);$('fav').classList.toggle('on',fav)
+ $('city').innerHTML=['Tüm şehirler',...cities,'Türkiye'].map((l,i)=>{
+ const id=i===0?'all':i===cities.length+1?'tr':String(i-1),active=i===0?!selected.size:selected.has(id)
+ return '<button aria-pressed="'+active+'" class="'+(active?'on':'')+'" data-city="'+id+'">'+(active&&i?'✓ ':'')+l+'</button>'
+ }).join('')
  const states=Object.values(db.status)
- $('note').textContent=db.initial?'27 Aralık 2026 tarihli sınırlı seçki · Otomatik güncelleme henüz çalışmadı.':(Date.now()-Date.parse(db.updated)>86400000?'Eski kayıtlar · ':'')+'Son tarama '+new Date(db.updated).toLocaleString('tr-TR',{timeZone:'Europe/Amsterdam'})+' · '+states.filter(s=>s.ok).length+'/'+states.length+' kaynakta tarihli kayıt okundu. Kapsam sınırlı olabilir.'
+ const miss=states.filter(x=>!x.ok)
+ const stamp=new Date(db.updated).toLocaleString('tr-TR',{timeZone:'Europe/Amsterdam'})
+ $('note').innerHTML=(fresh?'Son tarama '+stamp+' · '+miss.length+'/'+states.length+' kaynakta kayıt doğrulanamadı. ':'Güncel veri yok. Eski kayıtlar gizlendi. Son tarama '+stamp+'. ')+'<button id="warnings">Mekânları kontrol et ↘</button>'+(selected.has('tr')?' <br>Türkiye · Tüm şehirlerdeki Türkiye bağlantılı kayıtlar seçili şehirlere eklenir.':'')
  const rank=e=>e.c*4-(stars.has(key(e))?40:0)-(priority.has(key(e))?2:0)
  const picks=[],seen=new Set()
  for(const e of rows.filter(e=>!e.sold).sort((a,b)=>a.d.localeCompare(b.d)||rank(a)-rank(b))){
@@ -51,22 +75,24 @@ function render(){
  if(!part.length)continue
  h+='<h2>'+fmt(d)+(art?' · Sergiler':'')+'</h2>'
  for(const e of part){
- let place=e.place||e.v,src=db.status[e.source],badges=[e.lang,e.sold?'Tükendi':'',e.price===0?'Ücretsiz':e.price!=null?'€'+e.price:'',src&&!src.ok?'Önbellek':'',e.until?'Son gün '+fmt(e.until):'',e.until&&Date.parse(e.until)-Date.parse(dates[0])<604800000?'Son hafta':'',e.start&&Date.parse(dates[0])-Date.parse(e.start)<604800000?'Yeni':''].filter(Boolean)
- h+='<article id="r'+rows.indexOf(e)+'" class="'+e.k+'"><time>'+e.slots.map(s=>link(s.u,s.t)).join(' ')+(e.end?' – '+esc(e.end):'')+'</time><div>'+(e.img?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+url(e.img)+'">':'')+'<span class="tag">'+labels[e.k]+'</span> <small>'+esc(badges.join(' · '))+'</small><h3>'+link(e.u,e.n)+'</h3><p>'+esc(e.b)+'</p><footer>'+link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place+' '+cities[e.c]),place+' · '+cities[e.c]+' ↗')+link(e.u,'Program & bilet ↗')+'</footer></div>'+star(e)+'</article>'
+ let place=e.place||e.v,src=db.status[e.source],badges=[e.lang,e.sold?'Tükendi':'',e.price===0?'Ücretsiz':e.price!=null?'€'+e.price:'',src&&!src.ok?'Önbellek':'',e.until&&Date.parse(e.until)-Date.parse(dates[0])<604800000?'Son hafta':'',e.start&&Date.parse(dates[0])-Date.parse(e.start)<604800000&&e.start<=dates[0]?'Yeni':''].filter(Boolean)
+ h+='<article id="r'+rows.indexOf(e)+'" class="'+e.k+'"><time>'+e.slots.map(s=>link(s.u,s.t)).join(' ')+(e.end?' – '+esc(e.end):'')+'</time><div>'+(e.img?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+url(e.img)+'">':'')+'<span class="tag">'+labels[e.k]+'</span> <small>'+esc(badges.join(' · '))+'</small><h3>'+link(e.u,e.n)+'</h3>'+meta(e)+'<p>'+esc(e.b)+'</p><footer>'+link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place+' '+cities[e.c]),place+' · '+cities[e.c]+' ↗')+link(e.u,'Program & bilet ↗')+'</footer></div>'+star(e)+'</article>'
  }}
  $('out').innerHTML=h||'<h2>Bu seçimde doğrulanmış kayıt yok</h2><p>Başka bir gün seçebilir veya aşağıdan salon programlarını açabilirsin.</p>'
- let vs=venues.filter(e=>match(e)&&(cat==='X'||cat===e.k))
+ let vs=venues.filter(e=>(selected.has('tr')||match(e))&&(cat==='X'||cat===e.k))
  $('total').textContent='Mekânlar ve kaynak durumu · '+vs.length+' bağlantı'
  $('list').innerHTML=cities.map((c,i)=>{let a=vs.filter(e=>e.c===i);return !a.length?'':'<h2>'+c+'</h2>'+a.map(e=>{
  const s=db.status[e.k==='F'&&i!==1?'film':e.u]
- return '<div class="source">'+star(e)+link(e.u,e.v+' ↗')+' · '+labels[e.k]+'<small>'+(!s?'Doğrudan program':(s.ok?'Kayıt okundu':'Doğrulanamadı')+(s.last?' · Son başarı '+esc(s.last):'')+' · '+db.events.filter(x=>key(x)===key(e)&&e.k===x.k).length+' kayıt')+'</small></div>'
+ const count=safe.filter(x=>key(x)===key(e)&&e.k===x.k).length
+ const state=!fresh?'Tarama süresi doldu':!s?'Kaynak taranmadı':!s.ok?s.reason||'Veri doğrulanamadı':!count?'Bu mekân için doğrulanmış kayıt yok':count+' kayıt · '+(e.k==='F'&&i!==1?'Expat Cinema':'Son tarama')
+ return '<div class="source '+(count?'good':'bad')+'">'+star(e)+link(e.u,e.v+' ↗')+' · '+labels[e.k]+'<small>'+esc(state)+(s?.last?' · Kaynakta son başarı '+esc(s.last):'')+'</small></div>'
  }).join('')}).join('')
 }
-$('city').innerHTML='<option value="">Tüm şehirler</option>'+cities.map((c,i)=>'<option value="'+i+'">'+c+'</option>').join('')
-$('query').oninput=$('city').onchange=render
+$('query').oninput=render
 document.onclick=e=>{
  const b=e.target.closest('button');if(!b)return
- if(b.id==='sources'){$('panel').open=true;$('panel').scrollIntoView();return}
+ if(b.dataset.city)changeCity(b.dataset.city)
+ if(b.id==='sources'||b.id==='warnings'){$('panel').open=true;$('panel').scrollIntoView();return}
  if(b.dataset.key){let k=b.dataset.key;stars.has(k)?stars.delete(k):stars.add(k);try{localStorage.akStars=JSON.stringify([...stars])}catch{}}
  if(b.dataset.day)day=+b.dataset.day
  if(b.dataset.cat)cat=b.dataset.cat
@@ -74,5 +100,18 @@ document.onclick=e=>{
  if(b.id==='fav')fav=!fav
  render()
 }
-render();setInterval(render,60000)
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()})
+async function refresh(){
+ if(location.protocol!=='file:')try{
+ const r=await fetch('data.js?at='+Math.floor(Date.now()/300000),{cache:'no-store'})
+ if(r.ok){
+ const payload=await r.text()
+ if(payload.startsWith('window.program=')){
+ const next=JSON.parse(payload.slice(15))
+ if(next.version===2&&next.updated>db.updated&&Array.isArray(next.events)&&next.status)Object.assign(db,next)
+ }
+ }
+ }catch{}
+ render()
+}
+refresh();setInterval(render,60000);setInterval(refresh,900000)
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()})
