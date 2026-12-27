@@ -1,3 +1,4 @@
+const {tags,music,turkey,comedy,artSites,exhibitions,enrich}=require('./enrich.cjs')
 const fs=require('node:fs')
 const {cities,venues}=require('./site/venues.js')
 const file='site/data.js'
@@ -23,7 +24,7 @@ function screenings(rows){
  if(!d||!m||c<0)continue
  let v=venues.filter(x=>x.c===c&&x.k==='F').find(x=>a.text.toLowerCase().endsWith((x.v+', '+cities[c]).toLowerCase()))?.v
  if(!v)v=a.text.split(/\(\d{4}\)/).pop().split(', ')[0].slice(-50)
- events.push({c,d,t:m[1],v,n:a.name,u:a.href,k:'F',lang:'EN altyazı',b:a.text.match(/\((\d{4})\)/)?.[1]||''})
+ events.push({c,d,t:m[1],v,n:a.name,u:a.href,k:'F',lang:'EN altyazı',tr:turkey(a.name),info:a.info,year:a.text.match(/\((\d{4})\)/)?.[1]||''})
  }
  return events
 }
@@ -64,15 +65,19 @@ function normalize(o,s){
  let k=s.k
  if(/theater|cabaret|dans\b|ballet|opera\b|musical\b|toneel/i.test(txt))k='S'
  if(/MusicEvent|concert\b|muziek\b/i.test(txt+' '+o['@type']))k='M'
- if(/ScreeningEvent/.test(o['@type'])||s.k==='F'||s.v==='LantarenVenster'&&!/concert|jazz|music|muziek/i.test(txt+' '+o['@type']))k='F'
+ if(/ScreeningEvent/.test(o['@type'])||s.k==='F')k='F'
+ if(s.k==='C'||/stand[ -]?up|comedy night/i.test(txt)){
+ if(!comedy(txt+' '+(o.inLanguage==='en'?'ENG':o.inLanguage||''),s))return []
+ k='C'
+ }
  const sub=/eng(?:els|lish)?[ -](?:ondertit|sub)/i.test(txt+JSON.stringify(o.subtitleLanguage||''))
  const spoken=/^(en|eng|english|engels)(-|$)/i.test(o.inLanguage||'')||/(?:taal|gesproken|language)\s*:?\s*(engels|english)|engels gesproken/i.test(txt)
  if(k==='F'&&!sub&&!spoken)return []
  const until=o.endDate?.slice?.(0,10)
  const offer=[o.offers].flat()[0]||{}
  const img=[o.image].flat()[0]
- const base={c:s.c,k,v:s.v,place:o.location?.name||s.v,n:String(o.name).trim().slice(0,150),u:new URL(o.url||s.u,s.u).href,
- img:typeof img==='string'?img:img?.url,lang:k==='F'?sub?'EN altyazı':'İngilizce':'',sold:/soldout|uitverkocht|sold out/i.test(txt+offer.availability),
+ const base={tr:turkey(txt),genre:k==='M'?tags(txt,music):'',c:s.c,k,v:s.v,place:o.location?.name||s.v,n:String(o.name).trim().slice(0,150),u:new URL(o.url||s.u,s.u).href,
+ img:typeof img==='string'?img:img?.url,lang:k==='C'?'İngilizce':k==='F'?sub?'EN altyazı':'İngilizce':'',sold:/soldout|uitverkocht|sold out/i.test(txt+offer.availability),
  price:offer.priceCurrency==='EUR'&&/^\d+(\.\d+)?$/.test(offer.price)?Number(offer.price):/gratis entree|free admission/i.test(txt)?0:undefined,
  b:/jazz/i.test(txt)?'Caz konseri':/orkest|orchestra/i.test(txt)?'Orkestra konseri':/stand.up/i.test(txt)?'Stand-up gösterisi':/ballet/i.test(txt)?'Bale gösterisi':/kamermuziek/i.test(txt)?'Oda müziği':/cabaret/i.test(txt)?'Kabare':/documentary|documentaire/i.test(txt)?'Belgesel':''}
  if(s.k==='A'&&until&&d&&until>d){
@@ -89,11 +94,12 @@ async function scan(page,s){
  if(!r?.ok())throw Error(String(r?.status()))
  await page.waitForTimeout(1400)
  }
- await visit(s.v==='LantarenVenster'?'https://www.lantarenvenster.nl/muziek/':s.u)
+ await visit(artSites[s.v]?.[0]||s.u)
  if(s.v==='Expat Cinema'){
  await page.waitForSelector('a[aria-label^="Open screening"]',{state:'attached',timeout:12000})
- return screenings(await page.evaluate(()=>Array.from(document.querySelectorAll('h3,a[aria-label^="Open screening"]'),a=>a.tagName==='H3'?{heading:a.textContent}:{text:a.parentElement.textContent.trim(),name:a.ariaLabel.replace(/^Open screening for /,''),href:a.href})))
+ return screenings(await page.evaluate(()=>Array.from(document.querySelectorAll('h3,a[aria-label^="Open screening"]'),a=>a.tagName==='H3'?{heading:a.textContent}:{text:a.parentElement.textContent.trim(),info:Array.from(a.parentElement.querySelectorAll('a[href]')).find(x=>x.hostname===location.hostname&&x.pathname.startsWith('/movie/'))?.href,name:a.ariaLabel.replace(/^Open screening for /,''),href:a.href})))
  }
+ if(s.k==='A'&&artSites[s.v])return exhibitions(page,s,dates)
  const data=await page.evaluate(extract)
  let events=[]
  for(const o of [...data.docs,...data.links])try{events.push(...normalize(o,s))}catch{}
@@ -110,76 +116,65 @@ async function scan(page,s){
  events.push(...normalize({...o,name,location:{name:o.text.includes('Wennekerpand')?'Wennekerpand':s.v}},s))
  }
  }
- if(s.v==='Kunsthal'){
- const art=await page.evaluate(()=>Array.from(document.querySelectorAll('a[href*="/tentoonstellingen/"]'),a=>({text:a.innerText,n:a.querySelector('h2,h3,h4')?.innerText,u:a.href})))
- for(const a of art){
- const ds=(a.text||'').match(/\d{1,2} [a-z]+ 20\d\d/ig)?.map(x=>{let [d,m,y]=x.split(' ');let i=month.indexOf(m.toLowerCase().slice(0,3).replace(/maa|mrt/,'mar').replace('mei','may').replace('okt','oct'));return i<0?'':y+'-'+String(i+1).padStart(2,'0')+'-'+d.padStart(2,'0')})
- if(ds?.length!==2||!a.n||!ds[0]||!ds[1])continue
- for(const d of dates)if([0,6].includes(new Date(d).getUTCDay())&&d>=ds[0]&&d<=ds[1]&&!/01-01|12-25|04-27/.test(d))events.push({...a,c:0,k:'A',v:s.v,d,t:'10:00',end:'17:00',start:ds[0],until:ds[1],b:'Normal ziyaret saatleri. Özel günlerde kontrol et.'})
+ if(s.k==='C'){
+ const cards=await page.evaluate(()=>Array.from(document.querySelectorAll('a[href]'),a=>{
+ let node=a
+ for(let i=0;i<6&&node;i++,node=node.parentElement){
+ const text=node.innerText||''
+ if(text.length>550)break
+ if(/\d{1,2}[:.]\d{2}/.test(text)&&/\d{1,2} [a-z]{3}/i.test(text)&&/english|\beng\b|engels/i.test(text))return {url:a.href,text,name:node.querySelector('h2,h3,h4')?.innerText}
+ }
+ }).filter(Boolean))
+ for(const o of cards){
+ let lines=o.text.split('\n').map(l=>l.trim()).filter(Boolean)
+ if(!/^https?:/.test(o.url))continue
+ if(s.v==='That Comedy Thing'){
+ o.name=lines.find(l=>/English Comedy|Stand.up|Comedy in English/i.test(l))
+ o.location={name:lines.find(l=>l.includes(' · ')&&!/\d+:/.test(l))?.split(' · ')[0]||s.v}
+ }
+ if(!o.name||/^(tickets?|more info|info & tickets|get tickets)$/i.test(o.name))continue
+ events.push(...normalize(o,s))
  }
  }
  return events
 }
-function supplement(db){
- const shows=[
- [0,'Kunsthal','Signac · Symphony of Colours','2026-10-24','2027-02-28','Renk ve noktacılık üzerine bir resim sergisi.'],
- [0,'Kunsthal','Getekend: Rotterdam!','2026-10-17','2027-02-07','Rotterdam çizimleri.'],
- [0,'Kunsthal','Jip van den Toorn · Nu je er toch bent','2026-11-07','2027-04-11','Jip van den Toorn’un illüstrasyonları.'],
- [0,'Kunsthal','A Chair and You','2026-09-25','2027-01-31','Sanat ve tasarımın kesişimindeki sandalyeler.','https://kunsthal.nl/nl/tentoonstellingen/a-chair-and-you/'],
- [1,'Stedelijk Museum Schiedam','Broodnodig','2026-10-10','2027-03-14','Yemek, mutfak ve sofra kültürü.','https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/'],
- [1,'Stedelijk Museum Schiedam','Mijn eten, mijn thuis','2026-10-10','2027-03-14','Yemek ve aidiyet üzerine.'],
- [1,'Stedelijk Museum Schiedam','Armando radicaal','2026-11-14','2027-05-17','Armando’nun Nul enstalasyonları.','https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/'],
- [1,'Stedelijk Museum Schiedam','Susanne Khalil Yusef','2026-11-14','2027-05-23','Sanatçının kişisel sergisi.']
- ]
- for(const d of dates){
- if(![0,6].includes(new Date(d).getUTCDay())||/01-01|12-25|04-27/.test(d))continue
- for(const [c,v,n,start,until,b,link] of shows){
- if(d<start||d>until)continue
- const u=link||venues.find(a=>a.v===v).u
- db.events.push({c,v,n,d,start,until,b:b+' Normal müze saatleri, gitmeden doğrula.',u,k:'A',t:c?'11:00':'10:00',end:'17:00',manual:true})
- }
- for(const [c,v,t,b,end='17:00'] of [[0,'Fenix','10:00','Göç ve çağdaş sanat'],[2,'Royal Delft','09:00','Delft seramikleri','17:30'],[3,'Kunstmuseum','10:00','Modern sanat ve tasarım'],[4,'De Lakenhal','10:00','Leiden sanat tarihi'],[5,'Centraal Museum','11:00','Sanat ve tasarım'],[6,'Rijksmuseum','09:00','Hollanda resim sanatı']]){
- db.events.push({c,v,n:v+' · Müze ziyareti',d,t,end,k:'A',u:venues.find(a=>a.v===v).u,b:b+'. Normal hafta sonu saatleri, özel günleri kontrol et.',manual:true})
- }
- }
- if(dates.includes('2026-12-30'))db.events.push({c:5,v:'TivoliVredenburg',k:'M',n:'Slotconcert · Internationaal Kamermuziekfestival',d:'2026-12-30',t:'20:00',b:'Utrecht oda müziği festivalinin kapanış konseri. Normal biletler 38–48 €.',u:'https://www.tivolivredenburg.nl/agenda/31725322/slotconcert-30-12-2026',manual:true})
-}
-
 async function main(){
  const browser=await require('playwright').chromium.launch()
  const queue=[{v:'Expat Cinema',u:'https://www.expatcinema.com/',id:'film'},...venues.filter((s,i)=>s.k!=='F'||s.c===1).filter((s,i,a)=>a.findIndex(x=>x.u===s.u)===i)]
- const db={updated:now.toISOString(),events:[],status:{}}
+ const db={version:2,updated:now.toISOString(),events:[],status:{}}
  async function worker(){
  while(queue.length){
  const s=queue.shift(),id=s.id||s.u,page=await browser.newPage({timezoneId:zone,locale:'nl-NL'})
  await page.route('**/*',r=>['font','image','media'].includes(r.request().resourceType())?r.abort():r.continue())
- let events=[]
- try{events=await scan(page,s)}catch(e){console.warn(s.v,e.message.slice(0,100))}
+ let events=[],reason=''
+ try{events=await scan(page,s)}catch(e){reason=/^\d{3}$/.test(e.message)?'HTTP '+e.message:/timeout/i.test(e.message)?'Zaman aşımı':'Erişim veya okuma hatası';console.warn(s.v,e.message.slice(0,100))}
  finally{await page.close()}
+ events=events.filter(e=>dates.includes(e.d)&&!(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))&&e.n&&/^https?:/.test(e.u)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(e.t)&&
+ (e.k!=='A'||(e.start&&e.until&&e.end))&&(e.k!=='C'||e.lang==='İngilizce'))
  const ok=events.length>0
- db.status[id]={ok,last:ok?date(now):old.status[id]?.last||null}
+ db.status[id]={ok,reason:ok?'':reason||(s.k==='A'?'Sergi tarihleri veya saatler doğrulanamadı':s.k==='C'?'İngilizce gösteri teyit edilemedi':'Haftalık program doğrulanamadı'),last:ok?date(now):old.status[id]?.last||null}
  console.log(s.v,events.length)
  db.events.push(...events.map(e=>({...e,source:id})))
  }
  }
- try{await Promise.all(Array.from({length:4},worker))}finally{await browser.close()}
- for(const e of old.events){
- const source=e.source||(e.k==='F'?'film':venues.find(s=>s.v===e.v&&s.c===e.c)?.u)
- if(!e.manual&&dates.includes(e.d)&&!db.status[source]?.ok)db.events.push({...e,source})
- }
- supplement(db)
+ try{
+ await Promise.all(Array.from({length:5},worker))
+ await enrich(browser,db.events)
+ }finally{await browser.close()}
  const unique=new Map()
  for(const e of db.events){
  if(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))continue
  if(e.u.includes('stand-up-het-jaar-uit-18467'))e.place='Wennekerpand'
- const prior=old.events.find(a=>a.u===e.u&&a.d===e.d&&a.t===e.t)
- if(prior?.b&&e.k==='F'&&prior.b.length>5)e.b=prior.b
+ if(e.k==='F'||e.k==='M')e.genre=e.genre||'Tür belirtilmemiş'
+ if(e.k==='F'&&!e.director)e.director='Doğrulanamadı'
  const key=[e.c,e.v,e.d,e.t,e.n.toLowerCase()].join('|')
- if(!unique.has(key)||e.manual)unique.set(key,e)
+ if(!unique.has(key))unique.set(key,e)
  }
  db.events=[...unique.values()]
+ console.log('Counts',db.events.length,'directors',db.events.filter(e=>e.director&&e.director!=='Doğrulanamadı').length,'exhibitions',db.events.filter(e=>e.k==='A').length,'comedy',db.events.filter(e=>e.k==='C').length)
+ db.updated=new Date().toISOString()
  fs.writeFileSync(file,'window.program='+JSON.stringify(db,null,1))
  if(!Object.values(db.status).some(s=>s.ok))console.error('::warning::No fresh records')
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1})
-module.exports={supplement,normalize,screenings,dates,dayOf}
+module.exports={normalize,screenings,dates,dayOf}

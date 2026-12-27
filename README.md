@@ -1,31 +1,29 @@
 # Akşam · Randstad
 
-Türkçe kültür takvimi. Yerelde site/index.html dosyasını aç. Harici sunucu gerektirmez.
-Saat dilimi Europe/Amsterdam. Favoriler tarayıcının yerel depolamasında tutulur.
+[Canlı takvim](https://cayandemirkir.github.io/NL_event_tracker/) veya yerel site/index.html.
+Hafta içi 17.30 dahil, hafta sonu tüm gün. Saat dilimi Europe/Amsterdam.
+Şehir düğmeleri çoklu seçimlidir. Türkiye, şehirlerden bağımsız ek bir seçimdir.
+Favoriler bu tarayıcıda kalır.
 
-## Otomatik derleme
+## Güncelleme
 
-GitHub Pages kaynağını GitHub Actions olarak ayarla. Randstad iş akışı main dalına gönderimlerde,
-elle çalıştırıldığında ve 04.21 / 13.21 UTC zamanlamasıyla çalışır. Yalnız site dizini yayımlanır.
-Derleyici son yedi günlük görünümü site/data.js içinde tutar. Okunamayan kaynaklar için
-önceki taramadan kalan ileri tarihli kayıtlar korunur. Kaynakların çalışma durumunu siteden izle.
-
-## Yerel yenileme (Node 22)
+GitHub Actions her gün 04.21 ve 13.21 UTC için planlanmıştır. Actions → Randstad üzerinden de çalıştırılabilir.
+Başarısız kaynaklardan kayıt taşınmaz. Son tarama 18 saatten eskiyse etkinlikler gizlenir.
+Çevrimiçi sayfa açıldığında, yeniden görünür olduğunda ve 15 dakikada bir son veriyi kontrol eder.
+Yerel dosya yalnız indirildiği tarihin görüntüsüdür. Yerel yenileme için Node 22 ile
 
     node test.cjs
     npm install --no-save playwright@1.56.1
-    npx playwright install chromium
+    npx playwright install --with-deps chromium
     node collect.cjs
 
 ## Kaynaklar ve sınırlar
 
-site/venues.js doğrudan program dizinidir. Dizin tüm programların otomatik aktarılacağını garanti etmez.
-İngilizce altyazılı sinema için https://www.expatcinema.com/ ve Schiedam için Wenneker Cinema kullanılır.
-İngilizce konuşulan filmler ayrıca tüm salonlardan taranmaz. Konser ve sahnede kaynakların
-Schema.org Event verileri ve tarihli kartları, Schiedam için ayrıca Theater aan de Schie okunur.
-Sergiler için gün ve saat bilgisi gerekir. Kunsthal için normal hafta sonu saatleri uygulanır.
-Diğer müzelerin çoğu yalnız bağlantı olarak görünebilir. Etkinlik görseli, fiyat, tür açıklaması,
-tükenme bilgisi ve doğrudan bilet bağlantıları kaynağa bağlıdır. Kaynak değişiklikleri, tatil günleri,
-sayfalama, gecikmeler ve iptaller eksik veya hatalı sonuç üretebilir. Gitmeden önce bağlantıyı aç.
-İlk seçki 27 Aralık 2026 tarihinde Expat Cinema, De Doelen, Theater aan de Schie ve Kunsthal
-programlarından derlenmiştir. Her kaydın kaynak bağlantısı kartında yer alır.
+site/venues.js mekânları, collect.cjs program taramasını, enrich.cjs bilgi çıkarımını içerir.
+Expat Cinema İngilizce altyazılı film seansları ve film künyeleri için taranır.
+Yapım bölgesi yalnızca ülke alanı varsa gösterilir. Film dili yapım ülkesini belirlemez.
+Türkiye ve tür etiketleri kaynak metinlerindeki sözcüklerden çıkarılır. Eksik ya da hatalı eşleşme mümkündür.
+İngilizce stand-up için gösteri kartında açık bir dil işareti aranır. Çift dilli ve belirsiz gösteriler dışlanır.
+Sergi listesi için başlangıç ve bitiş tarihleri gereklidir. Normal müze saatleri tatillerde değişebilir.
+Her müze aynı veri biçimini sunmaz. Eksik takvimler için mekân bağlantılarını kontrol et.
+Hiçbir ücretli API veya yapay zekâ anahtarı gerekmez.
