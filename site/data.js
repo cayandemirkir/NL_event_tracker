@@ -1,6 +1,6 @@
 window.program={
  "version": 2,
- "updated": "2026-12-27T19:25:06.434Z",
+ "updated": "2026-12-27T19:31:32.101Z",
  "events": [
   {
    "c": 6,
@@ -17,7 +17,7 @@ window.program={
    "source": "film",
    "director": "Noboru Iguchi",
    "genre": "Komedi · Aksiyon · Macera · Gerilim",
-   "language": "Japanese",
+   "language": "Japonca",
    "origin": ""
   },
   {
@@ -35,7 +35,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -53,7 +53,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -71,7 +71,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -89,7 +89,7 @@ window.program={
    "source": "film",
    "director": "Louis Hothothot",
    "genre": "Belgesel",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -107,7 +107,7 @@ window.program={
    "source": "film",
    "director": "Louis Hothothot",
    "genre": "Belgesel",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -125,7 +125,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -143,8 +143,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -161,8 +161,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -179,7 +179,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -197,8 +197,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Dram",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -215,7 +215,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -233,8 +233,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -251,7 +251,7 @@ window.program={
    "source": "film",
    "director": "Tobias Nölle, Loran Bonnardot",
    "genre": "Belgesel",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -269,8 +269,8 @@ window.program={
    "source": "film",
    "director": "Marcel Pagnol",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "FR"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -287,8 +287,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Dram",
-   "language": "German",
-   "origin": "AT, DE, FR"
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya, Almanya, Fransa"
   },
   {
    "c": 6,
@@ -305,8 +305,8 @@ window.program={
    "source": "film",
    "director": "Yuval Abraham, Rachel Szor",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Verenigd Koninkrijk"
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -323,8 +323,8 @@ window.program={
    "source": "film",
    "director": "Sander Burger",
    "genre": "Dram",
-   "language": "Dutch",
-   "origin": "Avrupa · Nederland"
+   "language": "Felemenkçe",
+   "origin": "Avrupa · Hollanda"
   },
   {
    "c": 0,
@@ -341,8 +341,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -359,8 +359,8 @@ window.program={
    "source": "film",
    "director": "Éric Rohmer",
    "genre": "Dram · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 3,
@@ -377,8 +377,8 @@ window.program={
    "source": "film",
    "director": "Matthieu Rumani, Nicolas Slomka",
    "genre": "Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -395,8 +395,8 @@ window.program={
    "source": "film",
    "director": "Éric Rohmer",
    "genre": "Dram · Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -413,7 +413,7 @@ window.program={
    "source": "film",
    "director": "Satoshi Kon",
    "genre": "Dram · Komedi · Animasyon",
-   "language": "Japanese",
+   "language": "Japonca",
    "origin": ""
   },
   {
@@ -431,8 +431,8 @@ window.program={
    "source": "film",
    "director": "Matthieu Rumani, Nicolas Slomka",
    "genre": "Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 0,
@@ -449,8 +449,8 @@ window.program={
    "source": "film",
    "director": "Ann Hui",
    "genre": "Dram · Romantik",
-   "language": "Cantonese",
-   "origin": "Hong Kong"
+   "language": "Kantonca",
+   "origin": "Asya · Çin Hong Kong ÖİB"
   },
   {
    "c": 6,
@@ -467,7 +467,7 @@ window.program={
    "source": "film",
    "director": "Erik Terpstra",
    "genre": "Komedi",
-   "language": "Dutch",
+   "language": "Felemenkçe",
    "origin": ""
   },
   {
@@ -485,7 +485,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -503,8 +503,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -521,8 +521,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 5,
@@ -539,8 +539,8 @@ window.program={
    "source": "film",
    "director": "Mark Verkerk",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Nederland"
+   "language": "İngilizce",
+   "origin": "Avrupa · Hollanda"
   },
   {
    "c": 6,
@@ -557,8 +557,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -575,8 +575,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -593,7 +593,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -611,7 +611,7 @@ window.program={
    "source": "film",
    "director": "Boudewijn van Eijck",
    "genre": "Belgesel",
-   "language": "Dutch",
+   "language": "Felemenkçe",
    "origin": ""
   },
   {
@@ -629,7 +629,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -647,7 +647,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -665,7 +665,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -683,7 +683,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -701,8 +701,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -719,7 +719,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -737,8 +737,8 @@ window.program={
    "source": "film",
    "director": "Yuval Abraham, Rachel Szor",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Verenigd Koninkrijk"
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -755,7 +755,7 @@ window.program={
    "source": "film",
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
-   "language": "Spanish",
+   "language": "İspanyolca",
    "origin": ""
   },
   {
@@ -773,7 +773,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -791,8 +791,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -809,8 +809,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -827,8 +827,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -845,8 +845,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -863,8 +863,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -881,8 +881,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -899,8 +899,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Dram",
-   "language": "German",
-   "origin": "AT"
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya"
   },
   {
    "c": 6,
@@ -917,8 +917,8 @@ window.program={
    "source": "film",
    "director": "Charline Bourgeois-Tacquet",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 0,
@@ -935,8 +935,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -953,7 +953,7 @@ window.program={
    "source": "film",
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -971,7 +971,7 @@ window.program={
    "source": "film",
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
-   "language": "Spanish",
+   "language": "İspanyolca",
    "origin": ""
   },
   {
@@ -989,8 +989,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -1007,8 +1007,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -1025,8 +1025,8 @@ window.program={
    "source": "film",
    "director": "Kensuke Kawamura",
    "genre": "Belgesel · Müzik",
-   "language": "Japanese",
-   "origin": "Asya · Japan"
+   "language": "Japonca",
+   "origin": "Asya · Japonya"
   },
   {
    "c": 3,
@@ -1043,8 +1043,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -1061,7 +1061,7 @@ window.program={
    "source": "film",
    "director": "Věra Chytilová, Jaromil Jireš, Jan Němec, Evald Schorm, Jiří Menzel",
    "genre": "Komedi",
-   "language": "Czech",
+   "language": "Çekçe",
    "origin": ""
   },
   {
@@ -1078,8 +1078,8 @@ window.program={
    "source": "film",
    "director": "Daisuke Nishio (1, 3, 4), Kazuhisa Takenouchi (2)",
    "genre": "Animasyon",
-   "language": "Japanese",
-   "origin": "Asya · Japan"
+   "language": "Japonca",
+   "origin": "Asya · Japonya"
   },
   {
    "c": 5,
@@ -1096,7 +1096,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1114,7 +1114,7 @@ window.program={
    "source": "film",
    "director": "Chang Cheh",
    "genre": "Dram · Aksiyon · Fantastik · Gizem",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -1132,8 +1132,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -1150,7 +1150,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1168,8 +1168,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -1186,7 +1186,7 @@ window.program={
    "source": "film",
    "director": "Tom Tykwer",
    "genre": "Dram · Aksiyon · Gerilim",
-   "language": "German",
+   "language": "Almanca",
    "origin": ""
   },
   {
@@ -1204,7 +1204,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1222,8 +1222,8 @@ window.program={
    "source": "film",
    "director": "Manon Coubia",
    "genre": "Dram",
-   "language": "French",
-   "origin": "Avrupa · België, Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Belçika, Fransa"
   },
   {
    "c": 6,
@@ -1240,7 +1240,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1258,8 +1258,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -1276,8 +1276,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -1294,8 +1294,8 @@ window.program={
    "source": "film",
    "director": "Wong Kar-wai",
    "genre": "Dram · Romantik",
-   "language": "Cantonese",
-   "origin": "Hong Kong"
+   "language": "Kantonca",
+   "origin": "Asya · Çin Hong Kong ÖİB"
   },
   {
    "c": 6,
@@ -1312,8 +1312,8 @@ window.program={
    "source": "film",
    "director": "Matthieu Rumani, Nicolas Slomka",
    "genre": "Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -1330,8 +1330,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -1348,7 +1348,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1366,8 +1366,8 @@ window.program={
    "source": "film",
    "director": "Fernando Meirelles",
    "genre": "Dram · Suç",
-   "language": "Portuguese",
-   "origin": "Brazilië"
+   "language": "Portekizce",
+   "origin": "Güney Amerika · Brezilya"
   },
   {
    "c": 6,
@@ -1384,7 +1384,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1402,7 +1402,7 @@ window.program={
    "source": "film",
    "director": "Boudewijn van Eijck",
    "genre": "Belgesel",
-   "language": "Dutch",
+   "language": "Felemenkçe",
    "origin": ""
   },
   {
@@ -1420,8 +1420,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -1438,7 +1438,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1456,8 +1456,8 @@ window.program={
    "source": "film",
    "director": "Ang Lee",
    "genre": "Dram",
-   "language": "English",
-   "origin": "VS"
+   "language": "İngilizce",
+   "origin": "Kuzey Amerika · Amerika Birleşik Devletleri"
   },
   {
    "c": 6,
@@ -1474,8 +1474,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Dram",
-   "language": "German",
-   "origin": "AT, FR, DE"
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya, Fransa, Almanya"
   },
   {
    "c": 6,
@@ -1492,7 +1492,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1510,7 +1510,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1528,7 +1528,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1546,8 +1546,8 @@ window.program={
    "source": "film",
    "director": "Markus Schleinzer",
    "genre": "Dram",
-   "language": "German",
-   "origin": "Avrupa · Oostenrijk, Duitsland"
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya, Almanya"
   },
   {
    "c": 6,
@@ -1564,8 +1564,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 3,
@@ -1582,7 +1582,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1600,8 +1600,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -1618,8 +1618,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 5,
@@ -1636,8 +1636,8 @@ window.program={
    "source": "film",
    "director": "Mark Verkerk",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Nederland"
+   "language": "İngilizce",
+   "origin": "Avrupa · Hollanda"
   },
   {
    "c": 6,
@@ -1654,7 +1654,7 @@ window.program={
    "source": "film",
    "director": "Jean-Jacques Annaud",
    "genre": "Dram · Gerilim · Gizem",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1672,7 +1672,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1690,7 +1690,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1708,8 +1708,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Belgesel",
-   "language": "German",
-   "origin": ""
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya"
   },
   {
    "c": 6,
@@ -1726,7 +1726,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -1744,7 +1744,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1762,8 +1762,8 @@ window.program={
    "source": "film",
    "director": "Yuval Abraham, Rachel Szor",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Verenigd Koninkrijk"
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -1780,7 +1780,7 @@ window.program={
    "source": "film",
    "director": "Erik Terpstra",
    "genre": "Komedi",
-   "language": "Dutch",
+   "language": "Felemenkçe",
    "origin": ""
   },
   {
@@ -1798,7 +1798,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -1816,8 +1816,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -1834,7 +1834,7 @@ window.program={
    "source": "film",
    "director": "Ross McElwee",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -1852,7 +1852,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -1870,8 +1870,8 @@ window.program={
    "source": "film",
    "director": "Charline Bourgeois-Tacquet",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 3,
@@ -1888,7 +1888,7 @@ window.program={
    "source": "film",
    "director": "Tobias Nölle, Loran Bonnardot",
    "genre": "Belgesel",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -1906,8 +1906,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -1924,8 +1924,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 3,
@@ -1942,8 +1942,8 @@ window.program={
    "source": "film",
    "director": "Matthieu Rumani, Nicolas Slomka",
    "genre": "Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -1960,8 +1960,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -1978,8 +1978,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
-   "origin": ""
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -1996,8 +1996,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2014,7 +2014,7 @@ window.program={
    "source": "film",
    "director": "Lana Daher",
    "genre": "Belgesel",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -2032,7 +2032,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2050,8 +2050,8 @@ window.program={
    "source": "film",
    "director": "Zhanna Agalakova",
    "genre": "Belgesel",
-   "language": "Croatian",
-   "origin": "Kroatië"
+   "language": "Hırvatça",
+   "origin": "Avrupa · Hırvatistan"
   },
   {
    "c": 3,
@@ -2068,7 +2068,7 @@ window.program={
    "source": "film",
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -2086,7 +2086,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -2104,7 +2104,7 @@ window.program={
    "source": "film",
    "director": "Jūzō Itami",
    "genre": "Dram · Komedi",
-   "language": "Japanese",
+   "language": "Japonca",
    "origin": ""
   },
   {
@@ -2122,8 +2122,8 @@ window.program={
    "source": "film",
    "director": "Charline Bourgeois-Tacquet",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2140,8 +2140,8 @@ window.program={
    "source": "film",
    "director": "Leos Carax",
    "genre": "Dram · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2158,8 +2158,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 3,
@@ -2176,8 +2176,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -2194,7 +2194,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2212,7 +2212,7 @@ window.program={
    "source": "film",
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -2230,8 +2230,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -2248,7 +2248,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2266,7 +2266,7 @@ window.program={
    "source": "film",
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
-   "language": "Spanish",
+   "language": "İspanyolca",
    "origin": ""
   },
   {
@@ -2284,8 +2284,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 5,
@@ -2302,8 +2302,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 3,
@@ -2320,8 +2320,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -2338,7 +2338,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -2356,7 +2356,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2374,8 +2374,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2392,7 +2392,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2410,8 +2410,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -2428,8 +2428,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -2446,8 +2446,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Dram · Belgesel",
-   "language": "German",
-   "origin": ""
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya"
   },
   {
    "c": 6,
@@ -2464,7 +2464,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2482,8 +2482,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 0,
@@ -2500,7 +2500,7 @@ window.program={
    "source": "film",
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
-   "language": "Spanish",
+   "language": "İspanyolca",
    "origin": ""
   },
   {
@@ -2518,7 +2518,7 @@ window.program={
    "source": "film",
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
-   "language": "Spanish",
+   "language": "İspanyolca",
    "origin": ""
   },
   {
@@ -2536,8 +2536,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 6,
@@ -2554,7 +2554,7 @@ window.program={
    "source": "film",
    "director": "Lau Kar-leung",
    "genre": "Aksiyon · Macera",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -2572,8 +2572,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2590,8 +2590,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -2608,8 +2608,8 @@ window.program={
    "source": "film",
    "director": "Matthieu Rumani, Nicolas Slomka",
    "genre": "Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2626,8 +2626,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Belgesel",
-   "language": "German",
-   "origin": ""
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya"
   },
   {
    "c": 6,
@@ -2644,8 +2644,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -2662,7 +2662,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2680,8 +2680,8 @@ window.program={
    "source": "film",
    "director": "Charline Bourgeois-Tacquet",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 5,
@@ -2698,8 +2698,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -2716,8 +2716,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 3,
@@ -2734,8 +2734,8 @@ window.program={
    "source": "film",
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk, Roemenië"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -2752,8 +2752,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2770,8 +2770,8 @@ window.program={
    "source": "film",
    "director": "Ulrich Seidl",
    "genre": "Belgesel",
-   "language": "German",
-   "origin": ""
+   "language": "Almanca",
+   "origin": "Avrupa · Avusturya"
   },
   {
    "c": 6,
@@ -2788,8 +2788,8 @@ window.program={
    "source": "film",
    "director": "Béla Tarr",
    "genre": "Dram",
-   "language": "Hungarian",
-   "origin": "HU, DE, CH"
+   "language": "Macarca",
+   "origin": "Avrupa · Macaristan, Almanya, İsviçre"
   },
   {
    "c": 5,
@@ -2806,8 +2806,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2824,7 +2824,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2842,7 +2842,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -2860,7 +2860,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -2878,7 +2878,7 @@ window.program={
    "source": "film",
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -2896,8 +2896,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -2914,8 +2914,8 @@ window.program={
    "source": "film",
    "director": "Yuval Abraham, Rachel Szor",
    "genre": "Belgesel",
-   "language": "English",
-   "origin": "Avrupa · Verenigd Koninkrijk"
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -2932,8 +2932,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -2950,8 +2950,8 @@ window.program={
    "source": "film",
    "director": "Jean-Pierre Jeunet",
    "genre": "Komedi · Romantik",
-   "language": "French",
-   "origin": "Avrupa · Frankrijk"
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
   },
   {
    "c": 6,
@@ -2968,7 +2968,7 @@ window.program={
    "source": "film",
    "director": "Edward Yang",
    "genre": "Dram",
-   "language": "Chinese",
+   "language": "Çince",
    "origin": ""
   },
   {
@@ -2986,8 +2986,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -3004,7 +3004,7 @@ window.program={
    "source": "film",
    "director": "Ross McElwee",
    "genre": "Belgesel",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -3022,8 +3022,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 5,
@@ -3040,8 +3040,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -3058,7 +3058,7 @@ window.program={
    "source": "film",
    "director": "John McTiernan",
    "genre": "Aksiyon · Gerilim",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -3076,8 +3076,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram",
-   "language": "Swedish",
-   "origin": "Avrupa · Zweden"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -3094,8 +3094,8 @@ window.program={
    "source": "film",
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
-   "language": "French",
-   "origin": "Canada"
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -3112,8 +3112,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -3130,8 +3130,8 @@ window.program={
    "source": "film",
    "director": "Alice Rohrwacher",
    "genre": "Dram",
-   "language": "Italian",
-   "origin": "Avrupa · Italië, Zwitserland"
+   "language": "İtalyanca",
+   "origin": "Avrupa · İtalya, İsviçre"
   },
   {
    "c": 6,
@@ -3148,7 +3148,7 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Romantik",
-   "language": "Swedish",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -3166,8 +3166,8 @@ window.program={
    "source": "film",
    "director": "Patrick Tam",
    "genre": "Dram · Gerilim · Romantik",
-   "language": "Cantonese",
-   "origin": "Hong Kong"
+   "language": "Kantonca",
+   "origin": "Asya · Çin Hong Kong ÖİB"
   },
   {
    "c": 6,
@@ -3184,7 +3184,7 @@ window.program={
    "source": "film",
    "director": "Gianluca Matarrese",
    "genre": "Dram · Belgesel",
-   "language": "Italian",
+   "language": "İtalyanca",
    "origin": ""
   },
   {
@@ -3202,8 +3202,8 @@ window.program={
    "source": "film",
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
-   "language": "Swedish",
-   "origin": "SE"
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -3220,7 +3220,7 @@ window.program={
    "source": "film",
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
-   "language": "English",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -3238,8 +3238,8 @@ window.program={
    "source": "film",
    "director": "Rainer Werner Fassbinder",
    "genre": "Dram · Romantik",
-   "language": "German",
-   "origin": "Avrupa · Duitsland"
+   "language": "Almanca",
+   "origin": "Avrupa · Almanya"
   },
   {
    "c": 5,
@@ -3256,8 +3256,8 @@ window.program={
    "source": "film",
    "director": "Cristian Mungiu",
    "genre": "Dram",
-   "language": "Romanian",
-   "origin": "Avrupa · Roemenië, Noorwegen"
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Norveç"
   },
   {
    "c": 3,
@@ -3274,7 +3274,7 @@ window.program={
    "source": "film",
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
-   "language": "French",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -3388,7 +3388,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Tasarım · Mimari · Heykel · İllüstrasyon",
+   "b": "Tema · Ses sanatı · Tasarım · Mimari",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3404,7 +3404,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Tasarım · Mimari · Heykel · İllüstrasyon",
+   "b": "Tema · Ses sanatı · Tasarım · Mimari",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3420,7 +3420,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Fotoğraf · Portre · Yemek kültürü",
+   "b": "Tema · Çevre ve plastik kirliliği · Fotoğraf · Yemek kültürü",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3436,7 +3436,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Fotoğraf · Portre · Yemek kültürü",
+   "b": "Tema · Çevre ve plastik kirliliği · Fotoğraf · Yemek kültürü",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3452,7 +3452,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Doğa · Enstalasyon · Toplumsal tarih",
+   "b": "Tema · Ses sanatı · Doğa · Enstalasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3468,7 +3468,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Doğa · Enstalasyon · Toplumsal tarih",
+   "b": "Tema · Ses sanatı · Doğa · Enstalasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3484,7 +3484,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Doğa · İllüstrasyon",
+   "b": "Tema · İllüstrasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3500,7 +3500,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Doğa · İllüstrasyon",
+   "b": "Tema · İllüstrasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -3585,6 +3585,294 @@ window.program={
    "source": "https://www.oudeennieuwekerkdelft.nl/"
   },
   {
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "n": "Broodnodig*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Portre · Yemek kültürü",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "n": "Broodnodig*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Portre · Yemek kültürü",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "n": "Mijn eten, mijn thuis*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/mijn-eten-mijn-thuis/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Göç · Yemek kültürü",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "n": "Mijn eten, mijn thuis*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/mijn-eten-mijn-thuis/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Göç · Yemek kültürü",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-11-14",
+   "until": "2027-05-23",
+   "n": "Susanne Khalil Yusef*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/susanne-khalil-yusef/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Kaynak · Vanaf 14 november presenteert Stedelijk Museum Schiedam een solotentoonstelling van de Palestijnse…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-11-14",
+   "until": "2027-05-23",
+   "n": "Susanne Khalil Yusef*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/susanne-khalil-yusef/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Kaynak · Vanaf 14 november presenteert Stedelijk Museum Schiedam een solotentoonstelling van de Palestijnse…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-11-14",
+   "until": "2027-05-17",
+   "n": "Armando radicaal*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-11-14",
+   "until": "2027-05-17",
+   "n": "Armando radicaal*",
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-04-11",
+   "n": "Karimah Ashadu",
+   "c": 3,
+   "v": "KM21",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Fotoğraf · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.km21.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-04-11",
+   "n": "Karimah Ashadu",
+   "c": 3,
+   "v": "KM21",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Fotoğraf · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.km21.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-01-10",
+   "n": "Rui Chafes X Alberto Giacometti",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-01-10",
+   "n": "Rui Chafes X Alberto Giacometti",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-11-04",
+   "until": "2027-01-10",
+   "n": "Laura Dzelzytė",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Göç · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-11-04",
+   "until": "2027-01-10",
+   "n": "Laura Dzelzytė",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Göç · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-10-31",
+   "until": "2027-04-11",
+   "n": "Jakob Grosse-Ophoff",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-10-31",
+   "until": "2027-04-11",
+   "n": "Jakob Grosse-Ophoff",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-10-01",
+   "n": "Telcs en zijn leerling Brinkgreve",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-10-01",
+   "n": "Telcs en zijn leerling Brinkgreve",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
    "start": "2026-07-04",
    "until": "2027-01-03",
    "n": "Reflections on Fashion",
@@ -3628,7 +3916,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Kaynak · Een lust voor het oog en het oor! Kunstmuseum Den Haag maakt…",
+   "b": "Tema · Ses sanatı",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
   },
@@ -3644,7 +3932,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Kaynak · Een lust voor het oog en het oor! Kunstmuseum Den Haag maakt…",
+   "b": "Tema · Ses sanatı",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
   },
@@ -3660,7 +3948,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Mimari · İllüstrasyon · Enstalasyon",
+   "b": "Tema · Mimari · Enstalasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
   },
@@ -3676,7 +3964,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Mimari · İllüstrasyon · Enstalasyon",
+   "b": "Tema · Mimari · Enstalasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
   },
@@ -3711,70 +3999,6 @@ window.program={
    "b": "Tema · Portre · Heykel",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
-  },
-  {
-   "start": "2026-09-26",
-   "until": "2027-03-29",
-   "n": "Tuin der lusten – De zeventiende eeuw in bloei",
-   "c": 4,
-   "v": "De Lakenhal",
-   "k": "A",
-   "d": "2026-12-27",
-   "u": "https://www.lakenhal.nl/nl/verhaal/tuin-der-lusten",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Tasarım · Moda · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.lakenhal.nl/"
-  },
-  {
-   "start": "2026-09-26",
-   "until": "2027-03-29",
-   "n": "Tuin der lusten – De zeventiende eeuw in bloei",
-   "c": 4,
-   "v": "De Lakenhal",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.lakenhal.nl/nl/verhaal/tuin-der-lusten",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Tasarım · Moda · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.lakenhal.nl/"
-  },
-  {
-   "start": "2026-11-26",
-   "until": "2027-02-28",
-   "n": "Marjolein van Haasteren – Tussen zoet en zout",
-   "c": 4,
-   "v": "De Lakenhal",
-   "k": "A",
-   "d": "2026-12-27",
-   "u": "https://www.lakenhal.nl/nl/verhaal/marjolein-van-haasteren-tussen-zoet-en-zout",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.lakenhal.nl/"
-  },
-  {
-   "start": "2026-11-26",
-   "until": "2027-02-28",
-   "n": "Marjolein van Haasteren – Tussen zoet en zout",
-   "c": 4,
-   "v": "De Lakenhal",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.lakenhal.nl/nl/verhaal/marjolein-van-haasteren-tussen-zoet-en-zout",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.lakenhal.nl/"
   },
   {
    "tr": "",
@@ -3857,132 +4081,68 @@ window.program={
    "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
-   "start": "2026-10-10",
+   "start": "2026-09-26",
    "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
+   "n": "Tuin der lusten – De zeventiende eeuw in bloei",
+   "c": 4,
+   "v": "De Lakenhal",
    "k": "A",
    "d": "2026-12-27",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
+   "u": "https://www.lakenhal.nl/nl/verhaal/tuin-der-lusten",
+   "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Dil · Enstalasyon · Soyut sanat",
+   "b": "Tema · Resim · Tasarım · Doğa",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
+   "source": "https://www.lakenhal.nl/"
   },
   {
-   "start": "2026-10-10",
+   "start": "2026-09-26",
    "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
+   "n": "Tuin der lusten – De zeventiende eeuw in bloei",
+   "c": 4,
+   "v": "De Lakenhal",
    "k": "A",
    "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
+   "u": "https://www.lakenhal.nl/nl/verhaal/tuin-der-lusten",
+   "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Dil · Enstalasyon · Soyut sanat",
+   "b": "Tema · Resim · Tasarım · Doğa",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
+   "source": "https://www.lakenhal.nl/"
   },
   {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
+   "start": "2026-11-26",
+   "until": "2027-02-28",
+   "n": "Marjolein van Haasteren – Tussen zoet en zout",
+   "c": 4,
+   "v": "De Lakenhal",
    "k": "A",
    "d": "2026-12-27",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
+   "u": "https://www.lakenhal.nl/nl/verhaal/marjolein-van-haasteren-tussen-zoet-en-zout",
+   "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda · İllüstrasyon",
+   "b": "Tema · Resim",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
+   "source": "https://www.lakenhal.nl/"
   },
   {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
+   "start": "2026-11-26",
+   "until": "2027-02-28",
+   "n": "Marjolein van Haasteren – Tussen zoet en zout",
+   "c": 4,
+   "v": "De Lakenhal",
    "k": "A",
    "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
+   "u": "https://www.lakenhal.nl/nl/verhaal/marjolein-van-haasteren-tussen-zoet-en-zout",
+   "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda · İllüstrasyon",
+   "b": "Tema · Resim",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2026-12-27",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Kimlik · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Kimlik · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2026-12-27",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Doğa · İllüstrasyon · Toplumsal tarih",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Doğa · İllüstrasyon · Toplumsal tarih",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
+   "source": "https://www.lakenhal.nl/"
   },
   {
    "tr": "",
@@ -4121,112 +4281,443 @@ window.program={
    "source": "https://www.concertgebouw.nl/concerten"
   },
   {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 13:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "13:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 16:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "16:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 13:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "13:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 16:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "16:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "start": "2026-12-19",
-   "until": "2027-01-03",
-   "n": "Kerstvakantie",
-   "c": 6,
-   "v": "Rijksmuseum",
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
    "k": "A",
    "d": "2026-12-27",
-   "u": "https://www.rijksmuseum.nl/nl/zien-en-doen/families-kinderen/kerstvakantie",
-   "t": "09:00",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Resim · İllüstrasyon",
+   "b": "Tema · Grafiti · Dil",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.rijksmuseum.nl/"
+   "source": "https://www.centraalmuseum.nl/"
   },
   {
-   "start": "2026-12-19",
-   "until": "2027-01-03",
-   "n": "Kerstvakantie",
-   "c": 6,
-   "v": "Rijksmuseum",
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
    "k": "A",
    "d": "2027-01-02",
-   "u": "https://www.rijksmuseum.nl/nl/zien-en-doen/families-kinderen/kerstvakantie",
-   "t": "09:00",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Resim · İllüstrasyon",
+   "b": "Tema · Grafiti · Dil",
    "lang": "Normal ziyaret saatleri",
-   "source": "https://www.rijksmuseum.nl/"
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "tr": "",
+   "genre": "Koro",
+   "c": 6,
+   "k": "M",
+   "v": "AFAS Live",
+   "place": "AFAS Live",
+   "n": "KINDEREN VOOR KINDEREN 13:00",
+   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
+   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "13:00",
+   "source": "https://www.afaslive.nl/agenda"
+  },
+  {
+   "tr": "",
+   "genre": "Koro",
+   "c": 6,
+   "k": "M",
+   "v": "AFAS Live",
+   "place": "AFAS Live",
+   "n": "KINDEREN VOOR KINDEREN 16:00",
+   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
+   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "16:00",
+   "source": "https://www.afaslive.nl/agenda"
+  },
+  {
+   "tr": "",
+   "genre": "Koro",
+   "c": 6,
+   "k": "M",
+   "v": "AFAS Live",
+   "place": "AFAS Live",
+   "n": "KINDEREN VOOR KINDEREN 13:00",
+   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
+   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-30",
+   "t": "13:00",
+   "source": "https://www.afaslive.nl/agenda"
+  },
+  {
+   "tr": "",
+   "genre": "Koro",
+   "c": 6,
+   "k": "M",
+   "v": "AFAS Live",
+   "place": "AFAS Live",
+   "n": "KINDEREN VOOR KINDEREN 16:00",
+   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
+   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-30",
+   "t": "16:00",
+   "source": "https://www.afaslive.nl/agenda"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-28",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-29",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-30",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-28",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-29",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-30",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-27",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-28",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-29",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2026-12-30",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "17:30",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "10:00",
+   "end": "18:00",
+   "tr": "",
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
   }
  ],
  "status": {
-  "https://comedyhuis.nl/": {
-   "ok": false,
-   "reason": "Erişim veya okuma hatası",
-   "last": null
-  },
   "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague": {
    "ok": false,
    "reason": "İngilizce gösteri teyit edilemedi",
@@ -4237,12 +4728,17 @@ window.program={
    "reason": "",
    "last": "2026-12-27"
   },
+  "https://comedyclubhaug.com/": {
+   "ok": false,
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
+  },
   "https://www.dedoelen.nl/nl/agenda": {
    "ok": false,
    "reason": "HTTP 403",
    "last": null
   },
-  "https://comedyclubhaug.com/": {
+  "https://comedyhuis.nl/": {
    "ok": false,
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
@@ -4257,34 +4753,19 @@ window.program={
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
-  "https://www.rotown.nl/agenda/": {
-   "ok": false,
-   "reason": "Erişim veya okuma hatası",
-   "last": null
-  },
-  "https://annabel.nu/agenda/": {
-   "ok": false,
-   "reason": "Erişim veya okuma hatası",
-   "last": null
-  },
-  "https://www.ahoy.nl/agenda": {
-   "ok": false,
-   "reason": "HTTP 403",
-   "last": null
-  },
   "https://thatcomedything.com/shows": {
    "ok": true,
    "reason": "",
    "last": "2026-12-27"
   },
-  "https://worm.org/agenda/": {
+  "https://www.rotown.nl/agenda/": {
    "ok": false,
-   "reason": "Erişim veya okuma hatası",
+   "reason": "HTTP 404",
    "last": null
   },
-  "https://www.boijmans.nl/": {
+  "https://www.ahoy.nl/agenda": {
    "ok": false,
-   "reason": "HTTP 429",
+   "reason": "HTTP 403",
    "last": null
   },
   "https://www.lantarenvenster.nl/muziek/": {
@@ -4297,14 +4778,9 @@ window.program={
    "reason": "",
    "last": "2026-12-27"
   },
-  "https://www.kunstinstituutmelly.nl/": {
+  "https://www.boijmans.nl/": {
    "ok": false,
-   "reason": "HTTP 520",
-   "last": null
-  },
-  "https://fenix.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "reason": "HTTP 429",
    "last": null
   },
   "https://www.maassilo.com/agenda/": {
@@ -4312,7 +4788,17 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://nieuweinstituut.nl/": {
+  "https://annabel.nu/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://worm.org/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://fenix.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -4322,7 +4808,12 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://rotterdam.wereldmuseum.nl/": {
+  "https://nieuweinstituut.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.kunstinstituutmelly.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -4332,19 +4823,24 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://theateraandeschie.nl/voorstellingen": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-27"
+  "https://rotterdam.wereldmuseum.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
   },
   "https://www.theaterdeveste.nl/programma": {
    "ok": false,
    "reason": "HTTP 403",
    "last": null
   },
-  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+  "https://theateraandeschie.nl/voorstellingen": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
+  },
+  "https://www.wennekercinema.nl/": {
    "ok": false,
-   "reason": "Erişim veya okuma hatası",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://kunsthal.nl/nl/": {
@@ -4357,11 +4853,6 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.oudeennieuwekerkdelft.nl/": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-27"
-  },
   "https://www.popdelft.nl/podia/hal015": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
@@ -4371,6 +4862,11 @@ window.program={
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
+  },
+  "https://www.oudeennieuwekerkdelft.nl/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
   },
   "https://www.amare.nl/nl/agenda": {
    "ok": false,
@@ -4382,24 +4878,9 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.podiumaanzee.nl/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://www.musicon.nl/agenda/": {
    "ok": false,
    "reason": "HTTP 404",
-   "last": null
-  },
-  "https://www.paard.nl/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://www.museumprinsenhofdelft.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.zwarteruiter.nl/": {
@@ -4407,22 +4888,37 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://www.museumprinsenhofdelft.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.paard.nl/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.mauritshuis.nl/": {
    "ok": false,
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.beeldenaanzee.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
   },
   "https://www.fotomuseumdenhaag.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.km21.nl/": {
+  "https://www.podiumaanzee.nl/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.panorama-mesdag.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -4432,10 +4928,15 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.panorama-mesdag.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+  "https://www.km21.nl/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
+  },
+  "https://www.beeldenaanzee.nl/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
   },
   "https://www.kunstmuseum.nl/": {
    "ok": true,
@@ -4452,19 +4953,14 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://nobel.nl/agenda/": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.wennekercinema.nl/": {
+  "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
    "ok": false,
-   "reason": "Zaman aşımı",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://www.de-x.nl/": {
@@ -4482,20 +4978,25 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://leiden.wereldmuseum.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.lakenhal.nl/": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-27"
+  "https://leiden.wereldmuseum.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://museumbredius.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://ekko.nl/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
   },
   "https://dehelling.nl/agenda/": {
    "ok": false,
@@ -4507,37 +5008,37 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://ekko.nl/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://stadsschouwburg-utrecht.nl/agenda": {
    "ok": true,
    "reason": "",
    "last": "2026-12-27"
-  },
-  "https://www.rietveldschroderhuis.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://www.muziekgebouw.nl/nl/agenda": {
-   "ok": false,
-   "reason": "HTTP 403",
-   "last": null
   },
   "https://www.catharijneconvent.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.centraalmuseum.nl/": {
+  "https://www.rietveldschroderhuis.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.lakenhal.nl/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-27"
   },
+  "https://www.muziekgebouw.nl/nl/agenda": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "last": null
+  },
   "https://www.concertgebouw.nl/concerten": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
+  },
+  "https://www.centraalmuseum.nl/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-27"
@@ -4547,9 +5048,9 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.ziggodome.nl/agenda": {
+  "https://www.melkweg.nl/nl/agenda/": {
    "ok": false,
-   "reason": "HTTP 403",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://www.paradiso.nl/programma": {
@@ -4562,24 +5063,14 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.melkweg.nl/nl/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://www.p60.nl/agenda": {
-   "ok": false,
-   "reason": "Erişim veya okuma hatası",
-   "last": null
-  },
   "https://www.afaslive.nl/agenda": {
    "ok": true,
    "reason": "",
    "last": "2026-12-27"
   },
-  "https://museumbredius.nl/": {
+  "https://www.ziggodome.nl/agenda": {
    "ok": false,
-   "reason": "Zaman aşımı",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://carre.nl/voorstellingen": {
@@ -4592,6 +5083,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.rijksmuseum.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": "2026-12-27"
+  },
   "https://www.vangoghmuseum.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
@@ -4602,20 +5098,10 @@ window.program={
    "reason": "HTTP 429",
    "last": null
   },
-  "https://huismarseille.nl/": {
-   "ok": false,
-   "reason": "Erişim veya okuma hatası",
-   "last": null
-  },
   "https://www.stedelijk.nl/": {
    "ok": false,
-   "reason": "Erişim veya okuma hatası",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
-  },
-  "https://www.rijksmuseum.nl/": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-27"
   },
   "https://www.hartmuseum.nl/": {
    "ok": false,
@@ -4632,17 +5118,22 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
+  "https://www.p60.nl/agenda": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.eyefilm.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://amsterdam.wereldmuseum.nl/": {
+  "https://www.rembrandthuis.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.rembrandthuis.nl/": {
+  "https://amsterdam.wereldmuseum.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -4656,6 +5147,11 @@ window.program={
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
+  },
+  "https://huismarseille.nl/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-27"
   },
   "https://www.amsterdammuseum.nl/": {
    "ok": false,
