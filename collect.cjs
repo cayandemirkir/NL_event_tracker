@@ -89,7 +89,7 @@ async function scan(page,s){
  if(!r?.ok())throw Error(String(r?.status()))
  await page.waitForTimeout(1400)
  }
- await visit(s.u)
+ await visit(s.v==='LantarenVenster'?'https://www.lantarenvenster.nl/muziek/':s.u)
  if(s.v==='Expat Cinema'){
  await page.waitForSelector('a[aria-label^="Open screening"]',{state:'attached',timeout:12000})
  return screenings(await page.evaluate(()=>Array.from(document.querySelectorAll('h3,a[aria-label^="Open screening"]'),a=>a.tagName==='H3'?{heading:a.textContent}:{text:a.parentElement.textContent.trim(),name:a.ariaLabel.replace(/^Open screening for /,''),href:a.href})))
@@ -120,6 +120,31 @@ async function scan(page,s){
  }
  return events
 }
+function supplement(db){
+ const shows=[
+ [0,'Kunsthal','Signac · Symphony of Colours','2026-10-24','2027-02-28','Renk ve noktacılık üzerine bir resim sergisi.'],
+ [0,'Kunsthal','Getekend: Rotterdam!','2026-10-17','2027-02-07','Rotterdam çizimleri.'],
+ [0,'Kunsthal','Jip van den Toorn · Nu je er toch bent','2026-11-07','2027-04-11','Jip van den Toorn’un illüstrasyonları.'],
+ [0,'Kunsthal','A Chair and You','2026-09-25','2027-01-31','Sanat ve tasarımın kesişimindeki sandalyeler.','https://kunsthal.nl/nl/tentoonstellingen/a-chair-and-you/'],
+ [1,'Stedelijk Museum Schiedam','Broodnodig','2026-10-10','2027-03-14','Yemek, mutfak ve sofra kültürü.','https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/'],
+ [1,'Stedelijk Museum Schiedam','Mijn eten, mijn thuis','2026-10-10','2027-03-14','Yemek ve aidiyet üzerine.'],
+ [1,'Stedelijk Museum Schiedam','Armando radicaal','2026-11-14','2027-05-17','Armando’nun Nul enstalasyonları.','https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/'],
+ [1,'Stedelijk Museum Schiedam','Susanne Khalil Yusef','2026-11-14','2027-05-23','Sanatçının kişisel sergisi.']
+ ]
+ for(const d of dates){
+ if(![0,6].includes(new Date(d).getUTCDay())||/01-01|12-25|04-27/.test(d))continue
+ for(const [c,v,n,start,until,b,link] of shows){
+ if(d<start||d>until)continue
+ const u=link||venues.find(a=>a.v===v).u
+ db.events.push({c,v,n,d,start,until,b:b+' Normal müze saatleri, gitmeden doğrula.',u,k:'A',t:c?'11:00':'10:00',end:'17:00',manual:true})
+ }
+ for(const [c,v,t,b,end='17:00'] of [[0,'Fenix','10:00','Göç ve çağdaş sanat'],[2,'Royal Delft','09:00','Delft seramikleri','17:30'],[3,'Kunstmuseum','10:00','Modern sanat ve tasarım'],[4,'De Lakenhal','10:00','Leiden sanat tarihi'],[5,'Centraal Museum','11:00','Sanat ve tasarım'],[6,'Rijksmuseum','09:00','Hollanda resim sanatı']]){
+ db.events.push({c,v,n:v+' · Müze ziyareti',d,t,end,k:'A',u:venues.find(a=>a.v===v).u,b:b+'. Normal hafta sonu saatleri, özel günleri kontrol et.',manual:true})
+ }
+ }
+ if(dates.includes('2026-12-30'))db.events.push({c:5,v:'TivoliVredenburg',k:'M',n:'Slotconcert · Internationaal Kamermuziekfestival',d:'2026-12-30',t:'20:00',b:'Utrecht oda müziği festivalinin kapanış konseri. Normal biletler 38–48 €.',u:'https://www.tivolivredenburg.nl/agenda/31725322/slotconcert-30-12-2026',manual:true})
+}
+
 async function main(){
  const browser=await require('playwright').chromium.launch()
  const queue=[{v:'Expat Cinema',u:'https://www.expatcinema.com/',id:'film'},...venues.filter((s,i)=>s.k!=='F'||s.c===1).filter((s,i,a)=>a.findIndex(x=>x.u===s.u)===i)]
@@ -140,16 +165,21 @@ async function main(){
  try{await Promise.all(Array.from({length:4},worker))}finally{await browser.close()}
  for(const e of old.events){
  const source=e.source||(e.k==='F'?'film':venues.find(s=>s.v===e.v&&s.c===e.c)?.u)
- if(dates.includes(e.d)&&!db.status[source]?.ok)db.events.push({...e,source})
+ if(!e.manual&&dates.includes(e.d)&&!db.status[source]?.ok)db.events.push({...e,source})
  }
+ supplement(db)
  const unique=new Map()
  for(const e of db.events){
+ if(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))continue
+ if(e.u.includes('stand-up-het-jaar-uit-18467'))e.place='Wennekerpand'
+ const prior=old.events.find(a=>a.u===e.u&&a.d===e.d&&a.t===e.t)
+ if(prior?.b&&e.k==='F'&&prior.b.length>5)e.b=prior.b
  const key=[e.c,e.v,e.d,e.t,e.n.toLowerCase()].join('|')
- if(!unique.has(key))unique.set(key,e)
+ if(!unique.has(key)||e.manual)unique.set(key,e)
  }
  db.events=[...unique.values()]
  fs.writeFileSync(file,'window.program='+JSON.stringify(db,null,1))
  if(!Object.values(db.status).some(s=>s.ok))console.error('::warning::No fresh records')
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1})
-module.exports={normalize,screenings,dates,dayOf}
+module.exports={supplement,normalize,screenings,dates,dayOf}
