@@ -1,5 +1,5 @@
 window.program={
- "updated": "2026-12-27T18:53:58.089Z",
+ "updated": "2026-12-27T18:58:23.498Z",
  "events": [
   {
    "c": 6,
@@ -2204,21 +2204,7 @@ window.program={
    "c": 1,
    "k": "S",
    "v": "Theater aan de Schie",
-   "place": "Theater aan de Schie",
-   "n": "WO 30 DEC",
-   "u": "https://theateraandeschie.nl/voorstelling/stand-up-het-jaar-uit-18467",
-   "lang": "",
-   "sold": false,
-   "b": "Stand-up gösterisi",
-   "d": "2026-12-30",
-   "t": "20:15",
-   "source": "https://theateraandeschie.nl/voorstellingen"
-  },
-  {
-   "c": 1,
-   "k": "S",
-   "v": "Theater aan de Schie",
-   "place": "Theater aan de Schie",
+   "place": "Wennekerpand",
    "n": "STAND-UP HET JAAR UIT!",
    "u": "https://theateraandeschie.nl/voorstelling/stand-up-het-jaar-uit-18467",
    "lang": "",
@@ -2533,17 +2519,383 @@ window.program={
    "source": "https://www.dedoelen.nl/nl/agenda"
   },
   {
-   "d": "2027-01-02",
-   "t": "10:00",
    "c": 0,
    "v": "Kunsthal",
    "n": "A Chair and You",
-   "u": "https://kunsthal.nl/nl/tentoonstellingen/a-chair-and-you/",
-   "b": "Tasarım ve sanatın kesişiminde sandalye.",
-   "k": "A",
-   "end": "17:00",
+   "d": "2027-01-02",
+   "start": "2026-09-25",
    "until": "2027-01-31",
-   "source": "https://kunsthal.nl/nl/"
+   "b": "Sanat ve tasarımın kesişimindeki sandalyeler. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/tentoonstellingen/a-chair-and-you/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Signac · Symphony of Colours",
+   "d": "2026-12-27",
+   "start": "2026-10-24",
+   "until": "2027-02-28",
+   "b": "Renk ve noktacılık üzerine bir resim sergisi. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Getekend: Rotterdam!",
+   "d": "2026-12-27",
+   "start": "2026-10-17",
+   "until": "2027-02-07",
+   "b": "Rotterdam çizimleri. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Jip van den Toorn · Nu je er toch bent",
+   "d": "2026-12-27",
+   "start": "2026-11-07",
+   "until": "2027-04-11",
+   "b": "Jip van den Toorn’un illüstrasyonları. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "A Chair and You",
+   "d": "2026-12-27",
+   "start": "2026-09-25",
+   "until": "2027-01-31",
+   "b": "Sanat ve tasarımın kesişimindeki sandalyeler. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/tentoonstellingen/a-chair-and-you/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Broodnodig",
+   "d": "2026-12-27",
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "b": "Yemek, mutfak ve sofra kültürü. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Mijn eten, mijn thuis",
+   "d": "2026-12-27",
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "b": "Yemek ve aidiyet üzerine. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Armando radicaal",
+   "d": "2026-12-27",
+   "start": "2026-11-14",
+   "until": "2027-05-17",
+   "b": "Armando’nun Nul enstalasyonları. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Susanne Khalil Yusef",
+   "d": "2026-12-27",
+   "start": "2026-11-14",
+   "until": "2027-05-23",
+   "b": "Sanatçının kişisel sergisi. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Fenix",
+   "n": "Fenix · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://fenix.nl/",
+   "b": "Göç ve çağdaş sanat. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 2,
+   "v": "Royal Delft",
+   "n": "Royal Delft · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "09:00",
+   "end": "17:30",
+   "k": "A",
+   "u": "https://museum.royaldelft.com/",
+   "b": "Delft seramikleri. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 3,
+   "v": "Kunstmuseum",
+   "n": "Kunstmuseum · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.kunstmuseum.nl/",
+   "b": "Modern sanat ve tasarım. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 4,
+   "v": "De Lakenhal",
+   "n": "De Lakenhal · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.lakenhal.nl/",
+   "b": "Leiden sanat tarihi. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 5,
+   "v": "Centraal Museum",
+   "n": "Centraal Museum · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "11:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.centraalmuseum.nl/",
+   "b": "Sanat ve tasarım. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 6,
+   "v": "Rijksmuseum",
+   "n": "Rijksmuseum · Müze ziyareti",
+   "d": "2026-12-27",
+   "t": "09:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.rijksmuseum.nl/",
+   "b": "Hollanda resim sanatı. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Signac · Symphony of Colours",
+   "d": "2027-01-02",
+   "start": "2026-10-24",
+   "until": "2027-02-28",
+   "b": "Renk ve noktacılık üzerine bir resim sergisi. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Getekend: Rotterdam!",
+   "d": "2027-01-02",
+   "start": "2026-10-17",
+   "until": "2027-02-07",
+   "b": "Rotterdam çizimleri. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Kunsthal",
+   "n": "Jip van den Toorn · Nu je er toch bent",
+   "d": "2027-01-02",
+   "start": "2026-11-07",
+   "until": "2027-04-11",
+   "b": "Jip van den Toorn’un illüstrasyonları. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://kunsthal.nl/nl/",
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Broodnodig",
+   "d": "2027-01-02",
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "b": "Yemek, mutfak ve sofra kültürü. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Mijn eten, mijn thuis",
+   "d": "2027-01-02",
+   "start": "2026-10-10",
+   "until": "2027-03-14",
+   "b": "Yemek ve aidiyet üzerine. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Armando radicaal",
+   "d": "2027-01-02",
+   "start": "2026-11-14",
+   "until": "2027-05-17",
+   "b": "Armando’nun Nul enstalasyonları. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 1,
+   "v": "Stedelijk Museum Schiedam",
+   "n": "Susanne Khalil Yusef",
+   "d": "2027-01-02",
+   "start": "2026-11-14",
+   "until": "2027-05-23",
+   "b": "Sanatçının kişisel sergisi. Normal müze saatleri, gitmeden doğrula.",
+   "u": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "manual": true
+  },
+  {
+   "c": 0,
+   "v": "Fenix",
+   "n": "Fenix · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://fenix.nl/",
+   "b": "Göç ve çağdaş sanat. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 2,
+   "v": "Royal Delft",
+   "n": "Royal Delft · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "09:00",
+   "end": "17:30",
+   "k": "A",
+   "u": "https://museum.royaldelft.com/",
+   "b": "Delft seramikleri. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 3,
+   "v": "Kunstmuseum",
+   "n": "Kunstmuseum · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.kunstmuseum.nl/",
+   "b": "Modern sanat ve tasarım. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 4,
+   "v": "De Lakenhal",
+   "n": "De Lakenhal · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "10:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.lakenhal.nl/",
+   "b": "Leiden sanat tarihi. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 5,
+   "v": "Centraal Museum",
+   "n": "Centraal Museum · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "11:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.centraalmuseum.nl/",
+   "b": "Sanat ve tasarım. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 6,
+   "v": "Rijksmuseum",
+   "n": "Rijksmuseum · Müze ziyareti",
+   "d": "2027-01-02",
+   "t": "09:00",
+   "end": "17:00",
+   "k": "A",
+   "u": "https://www.rijksmuseum.nl/",
+   "b": "Hollanda resim sanatı. Normal hafta sonu saatleri, özel günleri kontrol et.",
+   "manual": true
+  },
+  {
+   "c": 5,
+   "v": "TivoliVredenburg",
+   "k": "M",
+   "n": "Slotconcert · Internationaal Kamermuziekfestival",
+   "d": "2026-12-30",
+   "t": "20:00",
+   "b": "Utrecht oda müziği festivalinin kapanış konseri. Normal biletler 38–48 €.",
+   "u": "https://www.tivolivredenburg.nl/agenda/31725322/slotconcert-30-12-2026",
+   "manual": true
   }
  ],
  "status": {
@@ -2555,21 +2907,21 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.lantarenvenster.nl/programma/": {
-   "ok": false,
-   "last": null
-  },
   "https://annabel.nu/agenda/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.ahoy.nl/agenda": {
    "ok": false,
    "last": null
   },
   "film": {
    "ok": true,
    "last": "2026-12-27"
+  },
+  "https://www.ahoy.nl/agenda": {
+   "ok": false,
+   "last": null
+  },
+  "https://www.lantarenvenster.nl/programma/": {
+   "ok": false,
+   "last": null
   },
   "https://worm.org/agenda/": {
    "ok": false,
@@ -2591,6 +2943,10 @@ window.program={
    "ok": false,
    "last": null
   },
+  "https://www.maassilo.com/agenda/": {
+   "ok": false,
+   "last": null
+  },
   "https://fenix.nl/": {
    "ok": false,
    "last": null
@@ -2603,19 +2959,19 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.maassilo.com/agenda/": {
-   "ok": false,
-   "last": null
-  },
   "https://chabotmuseum.nl/": {
    "ok": false,
    "last": null
   },
-  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+  "https://rotterdam.wereldmuseum.nl/": {
    "ok": false,
    "last": null
   },
-  "https://rotterdam.wereldmuseum.nl/": {
+  "https://www.wennekercinema.nl/": {
+   "ok": false,
+   "last": null
+  },
+  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
    "ok": false,
    "last": null
   },
@@ -2627,14 +2983,6 @@ window.program={
    "ok": true,
    "last": "2026-12-27"
   },
-  "https://www.steck.nl/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.popdelft.nl/podia/hal015": {
-   "ok": false,
-   "last": null
-  },
   "https://museum.royaldelft.com/": {
    "ok": false,
    "last": null
@@ -2642,6 +2990,10 @@ window.program={
   "https://www.oudeennieuwekerkdelft.nl/": {
    "ok": true,
    "last": "2026-12-27"
+  },
+  "https://www.popdelft.nl/podia/hal015": {
+   "ok": false,
+   "last": null
   },
   "https://www.amare.nl/nl/agenda": {
    "ok": false,
@@ -2651,11 +3003,15 @@ window.program={
    "ok": false,
    "last": null
   },
+  "https://www.steck.nl/": {
+   "ok": false,
+   "last": null
+  },
   "https://www.museumprinsenhofdelft.nl/": {
    "ok": false,
    "last": null
   },
-  "https://www.paard.nl/agenda/": {
+  "https://www.podiumaanzee.nl/": {
    "ok": false,
    "last": null
   },
@@ -2671,19 +3027,19 @@ window.program={
    "ok": false,
    "last": null
   },
+  "https://www.paard.nl/agenda/": {
+   "ok": false,
+   "last": null
+  },
+  "https://www.beeldenaanzee.nl/": {
+   "ok": false,
+   "last": null
+  },
   "https://www.kunstmuseum.nl/": {
    "ok": false,
    "last": null
   },
   "https://www.fotomuseumdenhaag.nl/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.podiumaanzee.nl/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.beeldenaanzee.nl/": {
    "ok": false,
    "last": null
   },
@@ -2707,10 +3063,6 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.wennekercinema.nl/": {
-   "ok": false,
-   "last": null
-  },
   "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
    "ok": false,
    "last": null
@@ -2723,17 +3075,17 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
-   "ok": false,
-   "last": null
+  "https://www.lakenhal.nl/": {
+   "ok": true,
+   "last": "2026-12-27"
   },
   "https://www.rmo.nl/": {
    "ok": false,
    "last": null
   },
-  "https://www.lakenhal.nl/": {
-   "ok": true,
-   "last": "2026-12-27"
+  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
+   "ok": false,
+   "last": null
   },
   "https://www.tivolivredenburg.nl/agenda/": {
    "ok": false,
@@ -2755,19 +3107,15 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.centraalmuseum.nl/": {
-   "ok": false,
-   "last": null
-  },
   "https://stadsschouwburg-utrecht.nl/agenda": {
    "ok": true,
    "last": "2026-12-27"
   },
-  "https://www.catharijneconvent.nl/": {
+  "https://www.centraalmuseum.nl/": {
    "ok": false,
    "last": null
   },
-  "https://www.rietveldschroderhuis.nl/": {
+  "https://www.catharijneconvent.nl/": {
    "ok": false,
    "last": null
   },
@@ -2775,23 +3123,19 @@ window.program={
    "ok": false,
    "last": null
   },
+  "https://www.rietveldschroderhuis.nl/": {
+   "ok": false,
+   "last": null
+  },
   "https://www.concertgebouw.nl/concerten": {
    "ok": true,
    "last": "2026-12-27"
-  },
-  "https://www.bimhuis.nl/agenda/": {
-   "ok": false,
-   "last": null
   },
   "https://www.paradiso.nl/programma": {
    "ok": false,
    "last": null
   },
-  "https://museumbredius.nl/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.melkweg.nl/nl/agenda/": {
+  "https://www.bimhuis.nl/agenda/": {
    "ok": false,
    "last": null
   },
@@ -2803,13 +3147,17 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.p60.nl/agenda": {
+  "https://www.melkweg.nl/nl/agenda/": {
    "ok": false,
    "last": null
   },
   "https://www.afaslive.nl/agenda": {
    "ok": true,
    "last": "2026-12-27"
+  },
+  "https://www.p60.nl/agenda": {
+   "ok": false,
+   "last": null
   },
   "https://carre.nl/voorstellingen": {
    "ok": false,
@@ -2819,15 +3167,19 @@ window.program={
    "ok": false,
    "last": null
   },
+  "https://museumbredius.nl/": {
+   "ok": false,
+   "last": null
+  },
+  "https://www.rijksmuseum.nl/": {
+   "ok": false,
+   "last": null
+  },
   "https://www.vangoghmuseum.nl/": {
    "ok": false,
    "last": null
   },
   "https://www.foam.org/": {
-   "ok": false,
-   "last": null
-  },
-  "https://www.rijksmuseum.nl/": {
    "ok": false,
    "last": null
   },
@@ -2851,7 +3203,7 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://www.eyefilm.nl/": {
+  "https://amsterdam.wereldmuseum.nl/": {
    "ok": false,
    "last": null
   },
@@ -2859,7 +3211,7 @@ window.program={
    "ok": false,
    "last": null
   },
-  "https://amsterdam.wereldmuseum.nl/": {
+  "https://www.eyefilm.nl/": {
    "ok": false,
    "last": null
   },
