@@ -94,7 +94,7 @@ async function scan(page,s){
  if(!r?.ok())throw Error(String(r?.status()))
  await page.waitForTimeout(1400)
  }
- await visit(artSites[s.v]?.[0]||s.u)
+ await visit(artSites[s.v]?.[0]||({Rotown:'https://www.rotown.nl/',Musicon:'https://musicon.nl/'})[s.v]||s.u)
  if(s.v==='Expat Cinema'){
  await page.waitForSelector('a[aria-label^="Open screening"]',{state:'attached',timeout:12000})
  return screenings(await page.evaluate(()=>Array.from(document.querySelectorAll('h3,a[aria-label^="Open screening"]'),a=>a.tagName==='H3'?{heading:a.textContent}:{text:a.parentElement.textContent.trim(),info:Array.from(a.parentElement.querySelectorAll('a[href]')).find(x=>x.hostname===location.hostname&&x.pathname.startsWith('/movie/'))?.href,name:a.ariaLabel.replace(/^Open screening for /,''),href:a.href})))
@@ -159,7 +159,11 @@ async function main(){
  }
  try{
  await Promise.all(Array.from({length:5},worker))
- await enrich(browser,db.events)
+ const added={events:[],status:{}}
+ await Promise.all([enrich(browser,db.events),require('./extra.cjs').extra(browser,added,dates)])
+ Object.assign(db.status,added.status)
+ db.leads=added.leads
+ for(const e of added.events)require('./extra.cjs').merge(db.events,e)
  }finally{await browser.close()}
  const unique=new Map()
  for(const e of db.events){

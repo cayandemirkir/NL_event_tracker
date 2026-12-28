@@ -33,3 +33,14 @@ assert(inRegion({c:0},active)&&inRegion({c:2},active)&&inRegion({c:6,tr:'Turkish
 assert(!recent({version:2,updated:new Date(Date.now()-19*3600000).toISOString()}))
 assert(recent({version:2,updated:new Date().toISOString()}))
 console.log('Metadata, English-only stand-up, freshness, exhibition and city tests passed')
+const {agenda,cinema,merge}=require('./extra.cjs')
+const row={n:'Eindejaarsconcert',v:'de Doelen',text:'19:30 Klassiek',u:'https://sonusmag.nl/live/concert/test-2026-12-28/'}
+const sample=agenda(row,0,week.dates)
+assert(sample.genre==='Klasik'&&sample.d===week.dates[0])
+assert(!agenda({...row,text:'20:00 comedy NLD'},0,week.dates))
+assert(!agenda({...row,text:'20:00 geannuleerd'},0,week.dates))
+const combined=[]
+merge(combined,sample);merge(combined,{...sample,v:'De Doelen'})
+assert(combined.length===1)
+assert(cinema(['Rotterdam','Pathé de Kuip','vandaag ma','20:10','morgen di','20:00'],week.dates,'u','n').length===2)
+assert(cinema(['Rotterdam','Pathé de Kuip','vandaag di','20:10'],week.dates,'u','n').length===0)
