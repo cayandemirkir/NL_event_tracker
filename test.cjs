@@ -58,3 +58,7 @@ assert(!direct.when('za 2 jan 26',future))
 assert(direct.when('wo 30 dec ’26\n19:45',future)==='2026-12-30')
 assert(direct.item({c:0,v:'Dokhuis',k:'O'},'Lino Printing','https://dokhuis.org','2 jan\n15:00',future).k==='W')
 assert(agenda({...row,text:'20:00 workshop'},0,week.dates).k==='W')
+const movie={title:'Dune: Part Three (2026)',info:'actie van Denis Villeneuve',u:'https://www.filmvandaag.nl/',grid:[['Vandaag','Morgen','Woensdag'],['21:15','20:00 21:15','']]}
+assert(direct.gridFilms([movie],week.dates).length===3)
+assert(!direct.gridFilms([{...movie,info:'drama van Unknown'}],week.dates).length)
+assert(!direct.gridFilms([{...movie,grid:[['Woensdag'],['19:00']]}],week.dates).length)

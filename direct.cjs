@@ -68,6 +68,7 @@ async function cinema(p,days){
  }
  for(const [u,shows] of films)try{
  await go(p,u)
+ await p.waitForFunction(()=>/AVAILABLE VERSIONS:|BESCHIKBARE VERSIES:/i.test(document.body.innerText),null,{timeout:3500}).catch(()=>{})
  const body=await p.innerText('body')
  const versions=body.split(/AVAILABLE VERSIONS:|BESCHIKBARE VERSIES:/i)[1]?.split(/WE ALSO|OOK IN|DEZE FILM/i)[0]||body.split(/PROGRAMMATION|PROGRAMMA/i)[1]?.split(/Genre/i)[0]||''
  const en=/Engelse versie|English version/i.test(versions),sub=/Engelse ondertiteling|English subtitles/i.test(versions)
@@ -131,6 +132,28 @@ async function direct(p,s,days){
  return out.filter(Boolean)
 }
 async function regional(p,s,days){
+ if(s.feed==='FilmVandaag'){
+ const rows=await p.evaluate(()=>[...document.querySelectorAll('.filmladder-large h4')].map(e=>{
+ let info='',grid=[]
+ for(let a=e.nextElementSibling;a&&a.tagName!=='H4';a=a.nextElementSibling){
+ if(a.matches('.info'))info=a.textContent.trim()
+ if(a.matches('.filmladder-tabel'))grid=[...a.querySelectorAll('tr')].map(r=>[...r.cells].map(c=>c.textContent.trim()))
+ }
+ return {title:e.textContent.trim(),u:e.querySelector('a')?.href,info,grid}
+ }))
+ return gridFilms(rows,days)
+ }
+ if(s.feed==='Theater.nl'){
+ const cards=await p.evaluate(()=>[...document.links].filter(a=>a.href.includes('voorstelling=')&&/20\d\d \|/.test(a.innerText)).map(a=>({n:a.querySelector('h2,h3,h4')?.innerText.trim(),u:a.href,text:a.innerText})))
+ const horizon=Array.from({length:28},(_,i)=>plus(days[0],i))
+ return cards.filter(x=>x.text.includes(s.c===3?'Den Haag':'Rotterdam')&&!/cabaret|stand.up|comedy/i.test(x.text)).map(({n,u,text})=>item(s,n,u,text,horizon,/musical|dans\b|toneel/i.test(text)?'S':'M')).filter(Boolean).map(e=>({...e,via:s.feed}))
+ }
+ if(s.single){
+ const rows=await p.evaluate(()=>[...document.querySelectorAll('tr')].map(r=>[...r.querySelectorAll('td')].map(x=>x.innerText.trim())).filter(r=>r.length>=3))
+ const b=await p.innerText('body')
+ if(cancelled.test(b.slice(0,800)))return []
+ return rows.filter(([d,t,v])=>v==='De Doelen'&&days.some(x=>x===when(d,days)&&b.includes(x.slice(0,4)))).map(([d,t])=>item(s,s.single,s.u,d+' '+t,days)).filter(Boolean).map(e=>({...e,via:s.feed,genre:'Klasik',sold:/uitverkocht/i.test(b.split(/Meer tips|Ook interessant/i)[0].slice(0,2600))}))
+ }
  const out=[]
  if(s.c===3){
  const links=await p.evaluate(()=>[...new Set([...document.links].filter(a=>a.hostname===location.hostname&&a.pathname.startsWith('/nl/agenda/')).map(a=>a.href))].slice(0,10))
@@ -161,8 +184,49 @@ async function regional(p,s,days){
  return out.filter(Boolean).map(e=>({...e,via:s.feed}))
 }
 const cityFeeds=[
+ {c:0,k:'F',v:'Cinerama',via:'FilmVandaag',u:'https://www.filmvandaag.nl/filmladder/198-cinerama-filmtheater-rotterdam'},
+ {c:0,k:'M',v:'De Doelen',via:'Theater.nl',u:'https://www.theater.nl/rotterdam/de-doelen-rotterdam'},
+ {c:3,k:'S',v:'Amare',via:'Theater.nl',u:'https://www.theater.nl/den-haag/amare'},
+ ...[['nieuwjaarsconcert','Nieuwjaarsconcert'],['nieuwjaarsconcert-van-het-rotterdams-operakoor','Nieuwjaarsconcert · Rotterdams Operakoor']].map(([slug,single])=>({c:0,k:'M',v:'De Doelen',via:'Uitagenda · '+single,single,u:'https://www.uitagendarotterdam.nl/agenda/'+slug+'/'})),
  {c:0,k:'W',v:'Uitagenda · Workshops',u:'https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/'},
  {c:0,k:'M',v:'De Doelen',via:'Uitagenda',u:'https://www.uitagendarotterdam.nl/locaties/locatie/de-doelen/'},
  {c:3,k:'S',v:'Amare',via:'DenHaag.com',u:'https://denhaag.com/nl/amare'}
-].map(x=>({...x,feed:x.via||x.v}))
+].filter(x=>!x.single||new Date().toISOString().slice(0,10)<='2027-01-03').map(x=>({...x,feed:x.via||x.v}))
 module.exports={direct,pages,regional,cityFeeds,item,haug,when,workshop}
+
+// FilmVandaag doesn't identify the language of every screening.
+// Limit matches to versions observed at Cinerama, matching both title and director.
+const englishVersions=[
+ ['Dune: Part Three','Denis Villeneuve','Aksiyon · Bilimkurgu'],
+ ['Avengers: Doomsday','Anthony Russo en Joe Russo','Aksiyon · Bilimkurgu'],
+ ['The Hunger Games: Sunrise on the Reaping','Francis Lawrence','Macera · Aksiyon'],
+ ['Ebenezer','Ti West','Dram · Fantastik'],
+ ['A Talent for Murder','Anton Corbijn','Dram · Gerilim'],
+ ['Wild Horse Nine','Martin McDonagh','Dram · Suç','Birleşik Krallık'],
+ ['Murder by Death','Robert Moore','Komedi'],
+ ['Little Women','Greta Gerwig','Dram'],
+ ['The Only Living Pickpocket in New York','Noah Segan','Gerilim · Suç'],
+ ['The Debut','Jesse Eisenberg','Dram · Komedi'],
+ ['Everybody Digs Bill Evans','Grant Gee','Biyografi · Dram','İrlanda'],
+ ['Club Kid','Jordan Firstman','Dram · Komedi']
+]
+function gridFilms(rows,days){
+ const out=[]
+ for(const {title,info,u,grid} of rows){
+ const n=title.replace(/\s*\(\d{4}\)$/,'').trim()
+ const match=englishVersions.find(([name,dir])=>name.toLowerCase()===n.toLowerCase()&&info.toLowerCase().endsWith('van '+dir.toLowerCase()))
+ if(!match||!grid?.length||grid.length<2)continue
+ const [,director,genre,origin='ABD']=match
+ for(const [i,heading] of grid[0].entries()){
+ const h=heading.trim().toLowerCase()
+ const wd=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'].indexOf(h)
+ const d=h==='vandaag'?days[0]:h==='morgen'?days[1]:days.find(x=>new Date(x).getUTCDay()===wd)
+ if(!d||d!==days[i])continue
+ for(const row of grid.slice(1))for(const t of row[i]?.match(/\b\d\d:\d\d\b/g)||[]){
+ out.push({v:'Cinerama',n,u,c:0,d,t,k:'F',director:director.replace(' en ',', '),genre,origin,year:title.match(/\((\d{4})\)$/)?.[1],lang:'İngilizce sürüm · Seans dilini kontrol et',via:'FilmVandaag'})
+ }
+ }
+ }
+ return out
+}
+module.exports.gridFilms=gridFilms

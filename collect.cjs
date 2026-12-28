@@ -153,7 +153,7 @@ async function main(){
  let events=[],reason=''
  try{events=await scan(page,s)}catch(e){reason=/^\d{3}$/.test(e.message)?'HTTP '+e.message:/timeout/i.test(e.message)?'Zaman aşımı':'Erişim veya okuma hatası';console.warn(s.v,e.message.slice(0,100))}
  finally{await page.close()}
- events=events.filter(e=>(dates.includes(e.d)||(['Comedy Club Haug','Dokhuis'].includes(s.v)&&e.d>=dates[0]))&&!(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))&&e.n&&/^https?:/.test(e.u)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(e.t)&&
+ events=events.filter(e=>(dates.includes(e.d)||((s.feed==='Theater.nl'||['Comedy Club Haug','Dokhuis'].includes(s.v))&&e.d>=dates[0]))&&!(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))&&e.n&&/^https?:/.test(e.u)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(e.t)&&
  (e.k!=='A'||(e.start&&e.until&&e.end))&&(e.k!=='C'||e.lang==='İngilizce'))
  const ok=events.length>0
  db.status[id]={ok,feed:s.feed,url:pages[s.v]||s.u,reason:ok?'':reason||(s.k==='A'?'Sergi tarihleri veya saatler doğrulanamadı':s.k==='C'?'İngilizce gösteri teyit edilemedi':'Haftalık program doğrulanamadı'),last:ok?date(now):old.status[id]?.last||null}
