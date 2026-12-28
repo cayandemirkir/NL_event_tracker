@@ -1,6 +1,6 @@
 window.program={
  "version": 2,
- "updated": "2026-12-28T17:22:10.129Z",
+ "updated": "2026-12-28T17:27:00.492Z",
  "events": [
   {
    "c": 6,
@@ -4262,142 +4262,6 @@ window.program={
   },
   {
    "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "The Story: Lisztomania",
-   "u": "https://www.concertgebouw.nl/concerten/46355971-the-story-lisztomania",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/TheStory_Lisztomania_Web_2026-11-17-093831_jqkr.jpg?stamp=2611171038&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-28",
-   "t": "20:15",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Familieconcert: De Wonderhoorn (5+)",
-   "u": "https://www.concertgebouw.nl/concerten/45840312-familieconcert-de-wonderhoorn-5",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "13:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Familieconcert: De Wonderhoorn (5+)",
-   "u": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "15:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam (6+)",
-   "u": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/lunchconcert-2025.png?stamp=2507301539&tag=sm",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "12:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Nieuwjaarsconcert 2027 De Generale - Nederlands Blazers Ensemble",
-   "u": "https://www.concertgebouw.nl/concerten/46294330-nieuwjaarsconcert-2027-de-generale---nederlands-blazers-ensemble",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-31",
-   "t": "15:00",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Nieuwjaarsconcert 2027 - Nederlands Blazers Ensemble",
-   "u": "https://www.concertgebouw.nl/concerten/46174444-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2027-01-01",
-   "t": "13:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Nieuwjaarsconcert 2027 - Nederlands Blazers Ensemble",
-   "u": "https://www.concertgebouw.nl/concerten/46174443-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2027-01-01",
-   "t": "16:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Een Weens Nieuwjaarsconcert",
-   "u": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/Nieuwjaarsconcert.jpg?stamp=2503021454&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2027-01-03",
-   "t": "11:00",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
    "genre": "",
    "c": 5,
    "k": "S",
@@ -4557,6 +4421,142 @@ window.program={
    "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
+   "tr": "",
+   "genre": "Klasik",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "The Story: Lisztomania",
+   "u": "https://www.concertgebouw.nl/concerten/46355971-the-story-lisztomania",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/TheStory_Lisztomania_Web_2026-11-17-093831_jqkr.jpg?stamp=2611171038&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-28",
+   "t": "20:15",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Familieconcert: De Wonderhoorn (5+)",
+   "u": "https://www.concertgebouw.nl/concerten/45840312-familieconcert-de-wonderhoorn-5",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "13:30",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Familieconcert: De Wonderhoorn (5+)",
+   "u": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "15:30",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam (6+)",
+   "u": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/lunchconcert-2025.png?stamp=2507301539&tag=sm",
+   "lang": "",
+   "sold": true,
+   "b": "",
+   "d": "2026-12-30",
+   "t": "12:30",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Klasik",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Nieuwjaarsconcert 2027 De Generale - Nederlands Blazers Ensemble",
+   "u": "https://www.concertgebouw.nl/concerten/46294330-nieuwjaarsconcert-2027-de-generale---nederlands-blazers-ensemble",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-31",
+   "t": "15:00",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Klasik",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Nieuwjaarsconcert 2027 - Nederlands Blazers Ensemble",
+   "u": "https://www.concertgebouw.nl/concerten/46174444-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-01",
+   "t": "13:30",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Klasik",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Nieuwjaarsconcert 2027 - Nederlands Blazers Ensemble",
+   "u": "https://www.concertgebouw.nl/concerten/46174443-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/NBE-NIEUWJAARSCONCERT-web.jpg?stamp=2610221404&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-01",
+   "t": "16:30",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
+   "tr": "",
+   "genre": "Klasik",
+   "c": 6,
+   "k": "M",
+   "v": "Concertgebouw",
+   "place": "Concertgebouw",
+   "n": "Een Weens Nieuwjaarsconcert",
+   "u": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
+   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/Nieuwjaarsconcert.jpg?stamp=2503021454&tag=sm",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-03",
+   "t": "11:00",
+   "source": "https://www.concertgebouw.nl/concerten"
+  },
+  {
    "start": "2026-10-10",
    "until": "2027-03-29",
    "n": "Graffiti",
@@ -4991,6 +4991,21 @@ window.program={
    "b": "Tema · Doğa · Enstalasyon",
    "lang": "Normal ziyaret saatleri",
    "source": "https://huismarseille.nl/"
+  },
+  {
+   "n": "Getijdengebed",
+   "v": "Stadsklooster Rotterdam",
+   "c": 0,
+   "u": "https://showradar.nl/concert/getijdengebed-stadsklooster-rotterdam-2026-12-28",
+   "t": "12:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/rotterdam",
+   "via": "ShowRadar"
   },
   {
    "n": "Glen Faria, ZO! Gospel Choir - MAN @ Theater Rotterdam",
@@ -5533,6 +5548,21 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "Mees Kees - De Husselrace",
+   "v": "AFAS Circustheater",
+   "c": 3,
+   "u": "https://showradar.nl/theater/mees-kees-de-husselrace-afas-circustheater-2026-12-28",
+   "t": "14:00",
+   "d": "2026-12-28",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/den-haag",
+   "via": "ShowRadar"
+  },
+  {
    "n": "40UP",
    "v": "PAARD",
    "c": 3,
@@ -5800,6 +5830,141 @@ window.program={
    "sold": false,
    "genre": "Tür belirtilmemiş",
    "source": "https://showradar.nl/agenda/leiden",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Verborgen Juwelen: Eline Hensels",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/verborgen-juwelen-eline-hensels-tivolivredenburg-2026-12-28",
+   "t": "10:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Bibliothekentour - Feest (4+)",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/bibliothekentour-feest-4-plus-tivolivredenburg-2026-12-28",
+   "t": "11:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "De Gelaarsde Kat (5+)",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/de-gelaarsde-kat-5-plus-tivolivredenburg-2026-12-28",
+   "t": "11:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Huiskamerconcert: Jorian van Nee",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/huiskamerconcert-jorian-van-nee-tivolivredenburg-2026-12-28",
+   "t": "11:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "My First Festival 2026",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/my-first-festival-2026-tivolivredenburg-2026-12-28",
+   "t": "11:30",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Lister",
+   "v": "Café Averechts",
+   "c": 5,
+   "u": "https://showradar.nl/evenement/lister-cafe-averechts-2026-12-28",
+   "t": "13:00",
+   "d": "2026-12-28",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Verborgen Juwelen: Viride Kwartet",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/verborgen-juwelen-viride-kwartet-tivolivredenburg-2026-12-28",
+   "t": "13:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Verborgen Juwelen: Rebecca Roozeman & Seán Morgan-Rooney",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/verborgen-juwelen-rebecca-roozeman-en-sean-morgan-rooney-tivolivredenburg-2026-12-28",
+   "t": "14:00",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Appeltaartconcert: Karin Strobos & friends",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/appeltaartconcert-karin-strobos-en-friends-tivolivredenburg-2026-12-28",
+   "t": "14:30",
+   "d": "2026-12-28",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
    "via": "ShowRadar"
   },
   {
@@ -6753,111 +6918,6 @@ window.program={
    "c": 5,
    "u": "https://showradar.nl/evenement/blue-grass-boogiemen-cafe-de-stad-2027-01-03",
    "t": "15:00",
-   "d": "2027-01-03",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Ratchet, Limerent, the Getdowns",
-   "v": "ACU",
-   "c": 5,
-   "u": "https://showradar.nl/concert/ratchet-limerent-the-getdowns-acu-2027-01-03",
-   "t": "15:00",
-   "d": "2027-01-03",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Theater Kwikstaart",
-   "v": "Podium Hoge Woerd",
-   "c": 5,
-   "u": "https://showradar.nl/evenement/theater-kwikstaart-podium-hoge-woerd-2027-01-03",
-   "t": "15:00",
-   "d": "2027-01-03",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Winterkost: Mijn kleuren 2+",
-   "v": "Theater Kikker",
-   "c": 5,
-   "u": "https://showradar.nl/theater/winterkost-mijn-kleuren-2-plus-theater-kikker-2027-01-03",
-   "t": "15:00",
-   "d": "2027-01-03",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "2027 Reset",
-   "v": "dB’s",
-   "c": 5,
-   "u": "https://showradar.nl/concert/2027-reset-dbs-2027-01-03",
-   "t": "16:00",
-   "d": "2027-01-03",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Eetcafé",
-   "v": "Café Averechts",
-   "c": 5,
-   "u": "https://showradar.nl/evenement/eetcafe-cafe-averechts-2027-01-03",
-   "t": "18:00",
-   "d": "2027-01-03",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "The Barricade",
-   "v": "ACU",
-   "c": 5,
-   "u": "https://showradar.nl/evenement/the-barricade-acu-2027-01-03",
-   "t": "19:00",
-   "d": "2027-01-03",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Tranny Jackass",
-   "v": "ACU",
-   "c": 5,
-   "u": "https://showradar.nl/evenement/tranny-jackass-acu-2027-01-03",
-   "t": "20:30",
    "d": "2027-01-03",
    "k": "S",
    "tr": "",
@@ -7836,15 +7896,15 @@ window.program={
   }
  ],
  "status": {
-  "film": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-28"
-  },
   "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague": {
    "ok": false,
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
+  },
+  "film": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-28"
   },
   "https://comedyclubhaug.com/": {
    "ok": false,
@@ -7866,32 +7926,32 @@ window.program={
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
-  "https://thatcomedything.com/shows": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-28"
+  "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
+   "ok": false,
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
   },
   "https://www.lantarenvenster.nl/muziek/": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
-   "ok": false,
-   "reason": "İngilizce gösteri teyit edilemedi",
-   "last": null
-  },
-  "https://www.ahoy.nl/agenda": {
-   "ok": false,
-   "reason": "HTTP 403",
-   "last": null
+  "https://thatcomedything.com/shows": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-28"
   },
   "https://bird-rotterdam.nl/agenda/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
   },
-  "https://annabel.nu/agenda/": {
+  "https://www.ahoy.nl/agenda": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.maassilo.com/agenda/": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
@@ -7901,17 +7961,27 @@ window.program={
    "reason": "HTTP 429",
    "last": null
   },
-  "https://worm.org/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://www.rotown.nl/agenda/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
   },
+  "https://annabel.nu/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://worm.org/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://fenix.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://nieuweinstituut.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -7926,7 +7996,12 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://nieuweinstituut.nl/": {
+  "https://chabotmuseum.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://rotterdam.wereldmuseum.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -7935,21 +8010,6 @@ window.program={
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
-  },
-  "https://www.maassilo.com/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://rotterdam.wereldmuseum.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://chabotmuseum.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
   },
   "https://www.theaterdeveste.nl/programma": {
    "ok": false,
@@ -7971,12 +8031,17 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.steck.nl/": {
+  "https://www.oudeennieuwekerkdelft.nl/": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-28"
+  },
+  "https://www.popdelft.nl/podia/hal015": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.popdelft.nl/podia/hal015": {
+  "https://www.steck.nl/": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
@@ -7985,11 +8050,6 @@ window.program={
    "ok": false,
    "reason": "HTTP 403",
    "last": null
-  },
-  "https://www.oudeennieuwekerkdelft.nl/": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-28"
   },
   "https://www.vermeerdelft.nl/": {
    "ok": false,
@@ -8026,14 +8086,24 @@ window.program={
    "reason": "",
    "last": "2026-12-28"
   },
+  "https://www.podiumaanzee.nl/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.fotomuseumdenhaag.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.podiumaanzee.nl/": {
+  "https://www.escherinhetpaleis.nl/": {
    "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.panorama-mesdag.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.km21.nl/": {
@@ -8041,20 +8111,10 @@ window.program={
    "reason": "",
    "last": "2026-12-28"
   },
-  "https://www.escherinhetpaleis.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.beeldenaanzee.nl/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
-  },
-  "https://www.panorama-mesdag.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
   },
   "https://www.kunstmuseum.nl/": {
    "ok": true,
@@ -8062,11 +8122,6 @@ window.program={
    "last": "2026-12-28"
   },
   "https://www.demesdagcollectie.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://museumbredius.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
@@ -8086,6 +8141,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.de-x.nl/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.rmo.nl/": {
    "ok": false,
    "reason": "HTTP 403",
@@ -8101,9 +8161,9 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.de-x.nl/": {
+  "https://museumbredius.nl/": {
    "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://leiden.wereldmuseum.nl/": {
@@ -8111,34 +8171,39 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://dehelling.nl/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://www.lakenhal.nl/": {
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
-  },
-  "https://acu.nl/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
   },
   "https://ekko.nl/agenda/": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.rietveldschroderhuis.nl/": {
+  "https://acu.nl/": {
    "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
+  },
+  "https://dehelling.nl/agenda/": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://stadsschouwburg-utrecht.nl/agenda": {
+   "ok": true,
+   "reason": "",
+   "last": "2026-12-28"
   },
   "https://www.muziekgebouw.nl/nl/agenda": {
    "ok": false,
    "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.rietveldschroderhuis.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.catharijneconvent.nl/": {
@@ -8147,11 +8212,6 @@ window.program={
    "last": null
   },
   "https://www.concertgebouw.nl/concerten": {
-   "ok": true,
-   "reason": "",
-   "last": "2026-12-28"
-  },
-  "https://stadsschouwburg-utrecht.nl/agenda": {
    "ok": true,
    "reason": "",
    "last": "2026-12-28"
@@ -8166,17 +8226,17 @@ window.program={
    "reason": "",
    "last": "2026-12-28"
   },
+  "https://www.paradiso.nl/programma": {
+   "ok": false,
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.operaballet.nl/programma": {
    "ok": false,
    "reason": "HTTP 403",
    "last": null
   },
   "https://www.melkweg.nl/nl/agenda/": {
-   "ok": false,
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://www.paradiso.nl/programma": {
    "ok": false,
    "reason": "Haftalık program doğrulanamadı",
    "last": null
@@ -8201,20 +8261,20 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.vangoghmuseum.nl/": {
+  "https://www.rijksmuseum.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+   "last": "2026-12-27"
   },
   "https://www.foam.org/": {
    "ok": false,
    "reason": "HTTP 429",
    "last": null
   },
-  "https://www.rijksmuseum.nl/": {
+  "https://www.vangoghmuseum.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": "2026-12-27"
+   "last": null
   },
   "https://www.stedelijk.nl/": {
    "ok": false,
@@ -8241,17 +8301,17 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.rembrandthuis.nl/": {
+   "ok": false,
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
   "https://www.eyefilm.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://amsterdam.wereldmuseum.nl/": {
-   "ok": false,
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://www.rembrandthuis.nl/": {
    "ok": false,
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
