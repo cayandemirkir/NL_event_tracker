@@ -21,10 +21,21 @@ nav{margin:14px 0;gap:7px}nav button{border-radius:30px;font-weight:600}.F{--ink
 article>div{min-width:0;overflow-wrap:anywhere}time a{display:block}
 #cats{flex-wrap:wrap}#cats button{font-size:14px}
 @media(max-width:740px){#city button{font-size:13px;padding:7px 10px}#city [data-city="tr"]{margin-left:0}#days button{font-size:13px;padding:8px 10px}#days{gap:4px}time a{display:inline-block;margin-right:6px}#cats button{font-size:13px;padding:8px 10px}.hero p{max-width:245px}}
+
+#city{border:0;padding:0;margin:22px 0 16px}
+#days{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#e8e7f2;border-radius:12px;padding:4px}
+#days button{display:grid;gap:3px;border:0;border-radius:9px;padding:10px 0;background:none;color:#514e68}
+#days button.on{background:#fff;color:#342875;box-shadow:0 2px 6px #24195020}
+#days button.on:after{content:"";width:26px;height:3px;background:#8661de;border-radius:5px;margin:1px auto -4px}
+#days small{font-size:12px;font-weight:500}
+#days button:hover{color:#7347c4}
+.moreTR{border-top:3px solid #ac2139;margin-top:24px}
+.moreTR a{display:block;padding:14px;background:white;margin:6px 0;border-radius:10px}
+@media(max-width:550px){#days button{font-size:12px}#days small{font-size:10px}}
 </style>
 <main><header><strong><i></i>akşam.</strong><button id="sources">Mekânlar & kaynaklar ↘</button></header>
 <section class="hero"><svg aria-hidden="true" viewBox="0 0 420 180"><circle cx="280" cy="112" r="95" fill="#ff845e"/><path d="M0 180L160 138 185 99 206 130 339 110 420 60V180" fill="#9576ed"/><path d="M28 178L175 153 220 21 183 84 179 153 420 123" stroke="#fff1cd" fill="none" stroke-width="5"/><path d="M220 21L222 148M220 21L253 144M220 21L285 141M220 21L318 136M220 21L351 131M220 21L386 127" stroke="#fff1cd"/><path d="M0 180Q90 135 215 160T420 148V180" fill="#4dd6c0"/></svg><div><small id="date"></small><h1 id="heading"></h1><p>Randstad · Hafta içi 17.30 ve sonrası, hafta sonu tüm gün</p></div></section>
-<nav id="days"></nav><nav id="city" aria-label="Şehirler"></nav><div class="bar"><input id="query" placeholder="Etkinlik veya mekân ara" aria-label="Ara"><button id="free">Ücretsiz</button><button id="fav">☆ Favoriler</button></div><nav id="cats"></nav>
+<nav id="city" aria-label="Şehirler"></nav><nav id="days" aria-label="Tarih"></nav><div class="bar"><input id="query" placeholder="Etkinlik veya mekân ara" aria-label="Ara"><button id="free">Ücretsiz</button><button id="fav">☆ Favoriler</button></div><nav id="cats"></nav>
 <div id="note" role="status"></div><section id="out" aria-live="polite"></section>
 <details id="panel"><summary id="total"></summary><p>★ ile favori mekânlarını seçebilirsin. Şehir ve kategori filtreleri burada da geçerli. Bir kaynağın okunamaması, programın boş olduğu anlamına gelmez.</p><div id="list"></div></details>
 <p>Europe/Amsterdam · Bilet ve saatleri gitmeden önce mekânın sayfasında doğrula.</p></main>
