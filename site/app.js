@@ -48,6 +48,7 @@ function meta(e){
 }
 function classify(raw){
  const e={...raw}
+ if(e.c===0)e.v=({'Kunsthal Rotterdam':'Kunsthal','Kunstinstituut Melly':'Melly'})[e.v]||e.v
  if(!e.tr)e.tr=e.n.match(/(?:^|\s)(Yılbaşı|Dostlarıyla|Gecesi|Şarkıları|Türküler|Konseri|Buluşması|Türkçe|Anadolu|İstanbul|Türk Sanat Müziği|Müziği|Kültür)(?=\s|$|[.,!])/iu)?.[1]||''
  if(['M','S'].includes(e.k)&&/pub\s?quiz|pop\s?quiz|getijdengebed|\bquizavond\b/i.test(e.n)){
  e.k='O';e.genre='';e.b=/quiz/i.test(e.n)?'Bilgi yarışması':'Dua buluşması'
@@ -66,13 +67,17 @@ function placeButtons(safe,base,dates,clock){
  const counts=new Map()
  for(const e of shown)counts.set(key(e),(counts.get(key(e))||0)+1)
  const count=e=>counts.get(key(e))||0
+ const next=new Map()
+ const future=Array.from({length:28},(_,i)=>new Date(Date.parse(dates[0])+86400000*i).toISOString().slice(0,10))
+ for(const e of group(safe.filter(base),future,clock,3))if((cat==='X'||cat===e.k)&&!next.has(key(e)))next.set(key(e),rangeDate(e.d).replace(/ [0-9]{4}$/,''))
+ const badge=e=>!count(e)&&next.has(key(e))?'<b class="next">↗ '+next.get(key(e))+'</b>':'<b>'+count(e)+'</b>'
  const el=$('options'),pos=el.scrollTop,focus=document.activeElement?.dataset?.venue
  $('placeTitle').innerHTML='Mekânlar <small>'+(picked.size?picked.size+' seçili':'Hepsi')+'</small>'
  let html='<button data-venue="*" class="reset" aria-pressed="'+(!picked.size)+'">Tüm mekânlar<b>'+shown.length+'</b></button>'
  for(const [i,name] of cities.entries()){
  const list=[...available.values()].filter(e=>e.c===i).sort((a,b)=>Number(!!count(b))-Number(!!count(a))||a.v.localeCompare(b.v,'nl'))
  if(!list.length)continue
- html+='<h4>'+name+'</h4>'+list.map(e=>'<button class="'+(count(e)?'':'quiet')+'" data-venue="'+esc(key(e))+'" aria-pressed="'+picked.has(key(e))+'">'+esc(e.v)+'<b>'+count(e)+'</b></button>').join('')
+ html+='<h4>'+name+'</h4>'+list.map(e=>'<button class="'+(count(e)?'':'quiet')+'" data-venue="'+esc(key(e))+'" aria-pressed="'+picked.has(key(e))+'">'+esc(e.v)+badge(e)+'</button>').join('')
  }
  el.innerHTML=html;el.scrollTop=pos
  if(focus)[...(el.children||[])].find(x=>x.dataset.venue===focus)?.focus({preventScroll:true})
@@ -83,6 +88,12 @@ function render(){
  const match=e=>inRegion(e,selected)&&(!fav||stars.has(key(e)))
  const fresh=recent(db)
  const safe=fresh?db.events.filter(e=>db.status[e.source]?.ok&&!e.manual).map(classify):[]
+ if(fresh)for(const e of window.checkedListings||[]){
+ const ref=venues.find(v=>key(v)===key(e))
+ if(!ref||db.status[ref.u]?.ok||!recent({version:2,updated:e.checked}))continue
+ if(safe.some(x=>key(x)===key(e)&&x.d===e.d&&x.t===e.t&&(e.k!=='F'||x.n.toLowerCase().replace(/\s*\(\d{4}\)$/,'')===e.n.toLowerCase().replace(/\s*\(\d{4}\)$/,''))))continue
+ safe.push({...e,via:'Elle kontrol · '+new Date(e.checked).toLocaleString('tr-TR',{timeZone:'Europe/Amsterdam',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})})
+ }
  const base=e=>(!e.trOnly||selected.has('tr'))&&match(e)&&(!free||e.price===0)&&[e.v,e.n,e.b,e.genre,e.director,e.origin,e.year,e.tr].join(' ').toLowerCase().includes(q)
  placeButtons(safe,base,dates,clock)
  const eligible=e=>base(e)&&(!picked.size||picked.has(key(e)))
@@ -102,11 +113,11 @@ function render(){
  const states=Object.values(db.status).filter(x=>!x.feed)
  const feeds=Object.entries(db.status).filter(([,x])=>x.feed)
  const weekly=group(safe.filter(e=>!e.trOnly),dates,clock,3)
- const extra=weekly.filter(e=>e.via).length
- const supported=new Set(venues.filter(x=>x.k!=='F'&&db.status[x.u]&&!db.status[x.u].ok&&weekly.some(e=>e.via&&key(e)===key(x))).map(x=>x.u)).size
+ const extra=weekly.filter(e=>e.via&&!e.checked).length,checked=weekly.filter(e=>e.checked).length
+ const supported=new Set(venues.filter(x=>x.k!=='F'&&db.status[x.u]&&!db.status[x.u].ok&&weekly.some(e=>e.via&&!e.checked&&key(e)===key(x))).map(x=>x.u)).size
  const miss=states.filter(x=>!x.ok)
  const stamp=new Date(db.updated).toLocaleString('tr-TR',{timeZone:'Europe/Amsterdam'})
- $('note').innerHTML=(fresh?'Son tarama '+stamp+' · '+weekly.length+' etkinlik · '+new Set(weekly.map(key)).size+' mekân · '+extra+' ek ajanda kaydı (7 gün, tüm şehirler). <br>'+miss.length+'/'+states.length+' ana kaynaktan doğrudan kayıt alınamadı. Bunların '+supported+' tanesi için ek ajandada etkinlik bulundu. ':'Güncel veri yok. Eski kayıtlar gizlendi. Son tarama '+stamp+'. ')+'<button id="warnings">Mekânları kontrol et ↘</button>'+(selected.has('tr')?' <br>Türkiye · Tüm şehirler taranır. Türkçe seanslarda altyazı bilgisini kontrol et.':'')
+ $('note').innerHTML=(fresh?'Son tarama '+stamp+' · '+weekly.length+' etkinlik · '+new Set(weekly.map(key)).size+' mekân · '+extra+' ek ajanda kaydı'+(checked?' · '+checked+' elle kontrol edilen kayıt':'')+' (7 gün, tüm şehirler). <br>'+miss.length+'/'+states.length+' ana kaynaktan doğrudan kayıt alınamadı. Bunların '+supported+' tanesi için ek ajandada etkinlik bulundu. ':'Güncel veri yok. Eski kayıtlar gizlendi. Son tarama '+stamp+'. ')+'<button id="warnings">Mekânları kontrol et ↘</button>'+(selected.has('tr')?' <br>Türkiye · Tüm şehirler taranır. Türkçe seanslarda altyazı bilgisini kontrol et.':'')
  const rank=e=>e.c*4-(stars.has(key(e))?40:0)-(priority.has(key(e))?2:0)
  const picks=[],seen=new Set()
  for(const e of rows.filter(e=>!e.sold).sort((a,b)=>a.d.localeCompare(b.d)||rank(a)-rank(b))){
@@ -123,6 +134,8 @@ function render(){
  h+='<article id="r'+rows.indexOf(e)+'" class="'+e.k+'"><time>'+e.slots.map(s=>link(s.u,s.t)).join(' ')+(e.end?' – '+esc(e.end):'')+'</time><div>'+(e.img?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+url(e.img)+'">':'')+'<span class="tag">'+labels[e.k]+'</span> <small>'+esc(badges.join(' · '))+'</small><h3>'+link(e.u,e.n)+'</h3>'+meta(e)+'<p>'+esc(e.b)+'</p><footer>'+link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place+' '+cities[e.c]),place+' · '+cities[e.c]+' ↗')+link(e.u,'Program & bilet ↗')+'</footer></div>'+star(e)+'</article>'
  }}
  $('out').innerHTML=h||'<h2>Bu seçimde doğrulanmış kayıt yok</h2><p>Başka bir gün seçebilir veya aşağıdan salon programlarını açabilirsin.</p>'
+ const blocked=venues.filter(e=>picked.has(key(e))&&db.status[e.u]?.reason?.startsWith('HTTP'))
+ if(blocked.length)$('out').innerHTML='<div class="venueHint">Otomatik erişim başarısız. Program eksik olabilir. '+blocked.map(e=>link(db.status[e.u].url||e.u,e.v+' ↗')).join(' · ')+'</div>'+$('out').innerHTML
  if(!selected.has('tr')&&(picked.size||cat==='C'||cat==='W')){
  const future=Array.from({length:28},(_,i)=>new Date(Date.parse(dates[0])+86400000*i).toISOString().slice(0,10))
  const later=group(safe.filter(e=>eligible(e)&&e.d>dates[6]&&(cat==='X'||cat===e.k)),future,clock,3)
@@ -144,9 +157,9 @@ function render(){
  const count=records.length
  const via=[...new Set(records.map(x=>x.via).filter(Boolean))].join(', ')
  const state=!fresh?'Tarama süresi doldu':!s?'Kaynak taranmadı':!s.ok?s.reason||'Veri doğrulanamadı':!count?(safe.some(x=>key(x)===key(e)&&x.d>dates[6])?'Program okundu · 7 günden sonra kayıt var':'Bu mekân için doğrulanmış kayıt yok'):count+' kayıt · '+(s===db.status.film?'Expat Cinema':'Son tarama')
- return '<div class="source '+(count?'good':'bad')+'">'+star(e)+link(s?.url&&s!==db.status.film?s.url:e.u,e.v+' ↗')+' · '+labels[e.k]+'<small>'+esc(state)+(via?' · Ek ajanda dahil '+count+' kayıt · '+esc(via):'')+(s?.last?' · Kaynakta son başarı '+esc(s.last):'')+'</small></div>'
+ return '<div class="source '+(count?'good':'bad')+'">'+star(e)+link(s?.url&&s!==db.status.film?s.url:e.u,e.v+' ↗')+' · '+labels[e.k]+'<small>'+esc(state)+(via?' · Tüm kaynaklarda '+count+' kayıt · '+esc(via):'')+(s?.last?' · Kaynakta son başarı '+esc(s.last):'')+'</small></div>'
  }).join('')}).join('')
- if(feeds.length)$('list').innerHTML+='<h2>Ek ajandalar</h2>'+feeds.map(([u,x])=>'<div class="source '+(x.ok&&fresh?'good':'bad')+'">'+link(u,x.feed)+' · '+esc(!fresh?'Süresi doldu':x.reason||'Kayıt okundu')+'</div>').join('')
+ if(feeds.length)$('list').innerHTML+='<h2>Ek ajandalar</h2>'+feeds.map(([u,x])=>'<div class="source '+(x.ok&&fresh?'good':'bad')+'">'+link(u,x.feed+(x.feed==='Theater.nl'?(u.includes('/amare')?' · Amare':' · De Doelen'):''))+' · '+esc(!fresh?'Süresi doldu':x.reason||'Kayıt okundu')+'</div>').join('')
 }
 $('query').oninput=render
 document.onclick=e=>{
