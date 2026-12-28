@@ -7,13 +7,14 @@ const months='januari februari maart april mei juni juli augustus september okto
 function agenda(row,c,dates){
  let {n,v,u,text}=row
  const d=u?.match(/(20\d\d-\d\d-\d\d)\/?(?:[?#].*)?$/)?.[1],t=text.match(time)?.[0].padStart(5,'0')
- if(!n||!v||!t||!dates.includes(d)||cancelled.test(text)||/workshop|rondleiding|filmvertoning/i.test(text))return
+ if(!n||!v||!t||!dates.includes(d)||cancelled.test(text)||/rondleiding|filmvertoning/i.test(text))return
  if(c===1&&/sl.pstick/i.test(text)&&['2026-12-28','2026-12-29'].includes(d))return
  let k=/\/concert\/|concert|livemuziek/i.test(u+' '+text)?'M':'S'
  if(/comedy|stand[ -]?up/i.test(text)){
  if(!comedy(text,{k:'C'}))return
  k='C'
  }
+ if(require('./direct.cjs').workshop.test(text))k='W'
  const tr=turkey(text)||text.match(/KÖFN|DJ Denden|Hüsnü Arkan/iu)?.[0]||''
  return {n,v,c,u,t,d,k,tr,lang:k==='C'?'İngilizce':'',sold:/uitverkocht|sold out/i.test(text),genre:k==='M'?tags(text,music):''}
 }
@@ -75,6 +76,8 @@ async function turks(page,ym,dates){
  return out
 }
 function merge(events,e){
+ if(/^Amare \(/.test(e.v))e.v='Amare'
+ if(['Amare','De Doelen'].includes(e.v)&&events.some(a=>a.c===e.c&&a.d===e.d&&norm(a.v)===norm(e.v)&&a.t===e.t&&!a.via&&a.n.toLowerCase().includes(e.n.toLowerCase())))return
  const venue=venues.find(x=>x.c===e.c&&norm(x.v)===norm(e.v))
  if(venue)e.v=venue.v
  const prior=events.find(a=>a.c===e.c&&a.d===e.d&&norm(a.v)===norm(e.v)&&

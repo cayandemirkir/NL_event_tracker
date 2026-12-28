@@ -1,3 +1,4 @@
+const {direct,pages,regional,cityFeeds,workshop}=require('./direct.cjs')
 const {tags,music,turkey,comedy,artSites,exhibitions,enrich}=require('./enrich.cjs')
 const fs=require('node:fs')
 const {cities,venues}=require('./site/venues.js')
@@ -72,6 +73,7 @@ function normalize(o,s){
  }
  const sub=/eng(?:els|lish)?[ -](?:ondertit|sub)/i.test(txt+JSON.stringify(o.subtitleLanguage||''))
  const spoken=/^(en|eng|english|engels)(-|$)/i.test(o.inLanguage||'')||/(?:taal|gesproken|language)\s*:?\s*(engels|english)|engels gesproken/i.test(txt)
+ if(workshop.test(o.name))k='W'
  if(k==='F'&&!sub&&!spoken)return []
  const until=o.endDate?.slice?.(0,10)
  const offer=[o.offers].flat()[0]||{}
@@ -94,7 +96,9 @@ async function scan(page,s){
  if(!r?.ok())throw Error(String(r?.status()))
  await page.waitForTimeout(1400)
  }
- await visit(artSites[s.v]?.[0]||({Rotown:'https://www.rotown.nl/',Musicon:'https://musicon.nl/'})[s.v]||s.u)
+ await visit(pages[s.v]||artSites[s.v]?.[0]||({Rotown:'https://www.rotown.nl/',Musicon:'https://musicon.nl/'})[s.v]||s.u)
+ if(s.feed)return regional(page,s,dates)
+ if(pages[s.v])return direct(page,s,dates)
  if(s.v==='Expat Cinema'){
  await page.waitForSelector('a[aria-label^="Open screening"]',{state:'attached',timeout:12000})
  return screenings(await page.evaluate(()=>Array.from(document.querySelectorAll('h3,a[aria-label^="Open screening"]'),a=>a.tagName==='H3'?{heading:a.textContent}:{text:a.parentElement.textContent.trim(),info:Array.from(a.parentElement.querySelectorAll('a[href]')).find(x=>x.hostname===location.hostname&&x.pathname.startsWith('/movie/'))?.href,name:a.ariaLabel.replace(/^Open screening for /,''),href:a.href})))
@@ -140,7 +144,7 @@ async function scan(page,s){
 }
 async function main(){
  const browser=await require('playwright').chromium.launch()
- const queue=[{v:'Expat Cinema',u:'https://www.expatcinema.com/',id:'film'},...venues.filter((s,i)=>s.k!=='F'||s.c===1).filter((s,i,a)=>a.findIndex(x=>x.u===s.u)===i)]
+ const queue=[...cityFeeds,{v:'Expat Cinema',u:'https://www.expatcinema.com/',id:'film'},...venues.filter((s,i)=>s.k!=='F'||s.c===1||pages[s.v]).filter((s,i,a)=>a.findIndex(x=>x.u===s.u)===i)]
  const db={version:2,updated:now.toISOString(),events:[],status:{}}
  async function worker(){
  while(queue.length){
@@ -149,29 +153,32 @@ async function main(){
  let events=[],reason=''
  try{events=await scan(page,s)}catch(e){reason=/^\d{3}$/.test(e.message)?'HTTP '+e.message:/timeout/i.test(e.message)?'Zaman aşımı':'Erişim veya okuma hatası';console.warn(s.v,e.message.slice(0,100))}
  finally{await page.close()}
- events=events.filter(e=>dates.includes(e.d)&&!(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))&&e.n&&/^https?:/.test(e.u)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(e.t)&&
+ events=events.filter(e=>(dates.includes(e.d)||(['Comedy Club Haug','Dokhuis'].includes(s.v)&&e.d>=dates[0]))&&!(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))&&e.n&&/^https?:/.test(e.u)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(e.t)&&
  (e.k!=='A'||(e.start&&e.until&&e.end))&&(e.k!=='C'||e.lang==='İngilizce'))
  const ok=events.length>0
- db.status[id]={ok,reason:ok?'':reason||(s.k==='A'?'Sergi tarihleri veya saatler doğrulanamadı':s.k==='C'?'İngilizce gösteri teyit edilemedi':'Haftalık program doğrulanamadı'),last:ok?date(now):old.status[id]?.last||null}
- console.log(s.v,events.length)
+ db.status[id]={ok,feed:s.feed,url:pages[s.v]||s.u,reason:ok?'':reason||(s.k==='A'?'Sergi tarihleri veya saatler doğrulanamadı':s.k==='C'?'İngilizce gösteri teyit edilemedi':'Haftalık program doğrulanamadı'),last:ok?date(now):old.status[id]?.last||null}
+ console.log(s.feed||'',s.v,events.length,reason)
  db.events.push(...events.map(e=>({...e,source:id})))
  }
  }
  try{
  await Promise.all(Array.from({length:5},worker))
  const added={events:[],status:{}}
- await Promise.all([enrich(browser,db.events),require('./extra.cjs').extra(browser,added,dates)])
+ const secondary=db.events.filter(e=>e.via)
+ db.events=db.events.filter(e=>!e.via)
+ await Promise.all([enrich(browser,db.events.filter(e=>!pages[e.v])),require('./extra.cjs').extra(browser,added,dates)])
  Object.assign(db.status,added.status)
  db.leads=added.leads
- for(const e of added.events)require('./extra.cjs').merge(db.events,e)
+ for(const e of [...secondary,...added.events])require('./extra.cjs').merge(db.events,e)
  }finally{await browser.close()}
  const unique=new Map()
+ db.events.sort((a,b)=>Number(a.source==='film')-Number(b.source==='film'))
  for(const e of db.events){
  if(/^(ma|di|wo|do|vr|za|zo)\s+\d{1,2}\s+[a-z]{3,}(?:\s+\d+)?$/i.test(e.n.trim()))continue
  if(e.u.includes('stand-up-het-jaar-uit-18467'))e.place='Wennekerpand'
  if(e.k==='F'||e.k==='M')e.genre=e.genre||'Tür belirtilmemiş'
  if(e.k==='F'&&!e.director)e.director='Doğrulanamadı'
- const key=[e.c,e.v,e.d,e.t,e.n.toLowerCase()].join('|')
+ const key=[e.c,e.v,e.d,e.t,e.k==='F'?e.n.toLowerCase().replace(/\s*\(\d{4}\)$/,'').trim():e.n.toLowerCase()].join('|')
  if(!unique.has(key))unique.set(key,e)
  }
  db.events=[...unique.values()]

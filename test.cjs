@@ -49,3 +49,12 @@ assert(grid.length===3&&grid[2].d===week.dates[2]&&grid.every(x=>x.c===0))
 const filmGrid=require('./extra.cjs').filmGrid
 const filmLines=new Function('document','return ('+filmGrid+')()')({querySelectorAll:()=>[{tagName:'H3',innerText:'Rotterdam'},{tagName:'H4',innerText:'Pathé de Kuip',parentElement:{innerText:'Pathé de Kuip\nvandaag\n20:10 \n\t\nmorgen\n20:10'}}]})
 assert(cinema(filmLines,week.dates,'u','n').length===2)
+const direct=require('./direct.cjs')
+const future=['2026-12-30','2027-01-02','2027-01-07']
+assert(!direct.haug({n:'Best of Stand-Up',text:'WOE 30 DEC. 2026\n20:30 - 22:30\nNLD\nMC [EN]',u:'https://comedyclubhaug.com/'},future))
+assert(direct.haug({n:'Open Mic',text:'DON 7 JAN. 2027\n20:15 - 22:15\nENG\nOpen Mic',u:'https://comedyclubhaug.com/'},future).d==='2027-01-07')
+assert(direct.when('za 2 jan 27',future)==='2027-01-02')
+assert(!direct.when('za 2 jan 26',future))
+assert(direct.when('wo 30 dec ’26\n19:45',future)==='2026-12-30')
+assert(direct.item({c:0,v:'Dokhuis',k:'O'},'Lino Printing','https://dokhuis.org','2 jan\n15:00',future).k==='W')
+assert(agenda({...row,text:'20:00 workshop'},0,week.dates).k==='W')
