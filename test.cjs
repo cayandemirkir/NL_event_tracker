@@ -46,3 +46,6 @@ assert(cinema(['Rotterdam','Pathé de Kuip','vandaag ma','20:10','morgen di','20
 assert(cinema(['Rotterdam','Pathé de Kuip','vandaag di','20:10'],week.dates,'u','n').length===0)
 const grid=cinema(['@Rotterdam','#Pathé de Kuip','vandaag','20:10','morgen','20:10','woensdag','20:10','@Tilburg','#Pathé Euroscoop','vandaag','20:20'],week.dates,'u','n')
 assert(grid.length===3&&grid[2].d===week.dates[2]&&grid.every(x=>x.c===0))
+const filmGrid=require('./extra.cjs').filmGrid
+const filmLines=new Function('document','return ('+filmGrid+')()')({querySelectorAll:()=>[{tagName:'H3',innerText:'Rotterdam'},{tagName:'H4',innerText:'Pathé de Kuip',parentElement:{innerText:'Pathé de Kuip\nvandaag\n20:10 \n\t\nmorgen\n20:10'}}]})
+assert(cinema(filmLines,week.dates,'u','n').length===2)

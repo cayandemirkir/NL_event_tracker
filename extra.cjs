@@ -25,6 +25,7 @@ function rows(){
  return {n:a?.innerText.trim(),u:a?.href,v,text}
  })
 }
+function filmGrid(){return [...document.querySelectorAll('h3,h4')].flatMap(h=>h.tagName==='H3'?['@'+h.innerText.trim()]:['#'+h.innerText.trim(),...h.parentElement.innerText.trim().split('\n').slice(1)])}
 function cinema(lines,dates,u,n){
  const out=[],days='zo ma di wo do vr za'.split(' ')
  let c=-1,v,d
@@ -115,8 +116,10 @@ async function extra(browser,db,dates){
  const film=url+'/bioscopen'
  try{
  await visit(p,film)
- const lines=await p.evaluate(()=>[...document.querySelectorAll('h3,h4')].flatMap(h=>h.tagName==='H3'?['@'+h.innerText.trim()]:['#'+h.innerText.trim(),...h.parentElement.innerText.trim().split('\\n').slice(1)]))
- if(!lines.some(l=>l.trim()==='vandaag'))continue
+ const lines=await p.evaluate(filmGrid)
+ if(!lines.some(l=>/^vandaag/i.test(l.trim())))console.warn('Film grid',n,lines.slice(0,8))
+
+ if(!lines.some(l=>/^vandaag/i.test(l.trim())))continue
  const known=n==='Aile Arasında 2'?{director:'Ozan Açıktan',genre:'Komedi'}:{lang:'EN altyazı teyitsiz',tr:'Turksagenda'}
  out.push(...cinema(lines,dates,film,n).map(x=>({...x,year:url.slice(-4),...known})))
  }catch(err){console.warn(n,err.message.slice(0,70))}
@@ -141,4 +144,4 @@ async function extra(browser,db,dates){
  for(const e of events)merge(e.unknown?db.leads:db.events,{...e,source:url,via:name.split(' · ')[0]})
  }
 }
-module.exports={extra,agenda,cinema,merge}
+module.exports={filmGrid,extra,agenda,cinema,merge}
