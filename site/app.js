@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id), db=window.program, labels={X:'Tümü',F:'Sinema',M:'Konser',A:'Sergi',S:'Sahne',C:'Stand-up'}
+const $=id=>document.getElementById(id), db=window.program, labels={X:'Tümü',F:'Sinema',M:'Konser',A:'Sergi',S:'Sahne',C:'Stand-up',O:'Diğer'}
 const selected=new Set(['0'])
 let day=0,cat='X',free=false,fav=false,stars=new Set()
 try{stars=new Set(JSON.parse(localStorage.akStars||'[]'))}catch{}
@@ -44,12 +44,22 @@ function meta(e){
  const fields=[e.year,e.genre,e.origin,e.director?'Yönetmen · '+e.director:'',e.language?'Dil · '+e.language:'',e.start&&e.until?rangeDate(e.start)+' – '+rangeDate(e.until):''].filter(Boolean)
  return '<div class="meta">'+fields.map(t=>'<span>'+esc(t)+'</span>').join('')+(e.tr?'<span class="tr">Türkiye · '+esc(e.tr)+'</span>':'')+(e.info?link(e.info,'Film bilgisi ↗'):'')+'</div>'
 }
+function classify(raw){
+ const e={...raw}
+ if(!e.tr)e.tr=e.n.match(/(?:^|\s)(Yılbaşı|Dostlarıyla|Gecesi|Şarkıları|Türküler|Konseri|Buluşması|Türkçe|Anadolu|İstanbul|Türk Sanat Müziği|Müziği|Kültür)(?=\s|$|[.,!])/iu)?.[1]||''
+ if(['M','S'].includes(e.k)&&/pub\s?quiz|pop\s?quiz|getijdengebed|\bquizavond\b/i.test(e.n)){
+ e.k='O';e.genre='';e.b=/quiz/i.test(e.n)?'Bilgi yarışması':'Dua buluşması'
+ }
+ if(e.v==='Rotown'&&!e.via){e.sold=false;delete e.price;e.genre='';e.b='Saat ve bilet durumunu mekândan kontrol et.'}
+ if(e.k==='S'&&/\b(nye|party|club|nightlife|new year.s eve)\b/i.test(e.n))e.k='O'
+ return e
+}
 // VIEW
 function render(){
  const {dates,clock}=calendar(new Date()),q=$('query').value.toLowerCase().trim()
  const match=e=>inRegion(e,selected)&&(!fav||stars.has(key(e)))
  const fresh=recent(db)
- const safe=fresh?db.events.filter(e=>db.status[e.source]?.ok&&!e.manual):[]
+ const safe=fresh?db.events.filter(e=>db.status[e.source]?.ok&&!e.manual).map(classify):[]
  const eligible=e=>(!e.trOnly||selected.has('tr'))&&match(e)&&(!free||e.price===0)&&[e.v,e.n,e.b,e.genre,e.director,e.origin,e.year,e.tr].join(' ').toLowerCase().includes(q)
  const all=group(safe.filter(eligible),dates,clock,day)
  const rows=all.filter(e=>cat==='X'||cat===e.k)
@@ -68,9 +78,10 @@ function render(){
  const feeds=Object.entries(db.status).filter(([,x])=>x.feed)
  const weekly=group(safe.filter(e=>!e.trOnly),dates,clock,3)
  const extra=weekly.filter(e=>e.via).length
+ const supported=new Set(venues.filter(x=>x.k!=='F'&&db.status[x.u]&&!db.status[x.u].ok&&weekly.some(e=>e.via&&key(e)===key(x))).map(x=>x.u)).size
  const miss=states.filter(x=>!x.ok)
  const stamp=new Date(db.updated).toLocaleString('tr-TR',{timeZone:'Europe/Amsterdam'})
- $('note').innerHTML=(fresh?'Son tarama '+stamp+' · '+weekly.length+' etkinlik · '+new Set(weekly.map(key)).size+' mekân · '+extra+' ek ajanda kaydı (7 gün, tüm şehirler). <br>'+miss.length+'/'+states.length+' ana kaynakta kayıt doğrulanamadı. ':'Güncel veri yok. Eski kayıtlar gizlendi. Son tarama '+stamp+'. ')+'<button id="warnings">Mekânları kontrol et ↘</button>'+(selected.has('tr')?' <br>Türkiye · Tüm şehirler taranır. Türkçe seanslarda altyazı bilgisini kontrol et.':'')
+ $('note').innerHTML=(fresh?'Son tarama '+stamp+' · '+weekly.length+' etkinlik · '+new Set(weekly.map(key)).size+' mekân · '+extra+' ek ajanda kaydı (7 gün, tüm şehirler). <br>'+miss.length+'/'+states.length+' ana kaynaktan doğrudan kayıt alınamadı. Bunların '+supported+' tanesi için ek ajandada etkinlik bulundu. ':'Güncel veri yok. Eski kayıtlar gizlendi. Son tarama '+stamp+'. ')+'<button id="warnings">Mekânları kontrol et ↘</button>'+(selected.has('tr')?' <br>Türkiye · Tüm şehirler taranır. Türkçe seanslarda altyazı bilgisini kontrol et.':'')
  const rank=e=>e.c*4-(stars.has(key(e))?40:0)-(priority.has(key(e))?2:0)
  const picks=[],seen=new Set()
  for(const e of rows.filter(e=>!e.sold).sort((a,b)=>a.d.localeCompare(b.d)||rank(a)-rank(b))){
@@ -92,7 +103,7 @@ function render(){
  const visible=e=>eligible(e)&&(cat==='X'||e.k===cat)
  const later=group(safe.filter(visible),horizon,clock,3).filter(e=>!rows.some(x=>x.d===e.d&&key(x)===key(e)&&x.n===e.n))
  const leads=fresh?(db.leads||[]).filter(e=>e.d>dates[0]&&db.status[e.source]?.ok&&visible(e)):[]
- const links=a=>a.map(e=>link(e.u,fmt(e.d)+' · '+(e.slots?.map(x=>x.t).join(' / ')||'Saat teyitsiz')+' · '+e.n+' — '+e.v+', '+cities[e.c]+' · '+e.via+' ↗')).join('')
+ const links=a=>a.map(e=>link(e.u,fmt(e.d)+' · '+(e.slots?.map(x=>x.t).join(' / ')||'Saat teyitsiz')+' · '+e.n+' — '+e.v+', '+cities[e.c]+' · '+(e.via||'Mekân')+' ↗')).join('')
  $('out').innerHTML+='<div class="moreTR">'+(later.length?'<h2>Türkiye · Diğer tarihler</h2>'+links(later):'')+(leads.length?'<h2>Hafta sonu · Saati kontrol et</h2>'+links(leads):'')+link('https://www.turksagenda.nl/','Turksagenda programı ↗')+'</div>'
  }
  let vs=venues.filter(e=>(selected.has('tr')||match(e))&&(cat==='X'||cat===e.k))
