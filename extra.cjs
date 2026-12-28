@@ -31,9 +31,14 @@ function cinema(lines,dates,u,n){
  for(const raw of lines){
  const s=raw.trim()
  if(!s)continue
- if(cities.includes(s)){c=cities.indexOf(s);v=d=null;continue}
+ if(s.startsWith('@')||cities.includes(s)){c=cities.indexOf(s.replace(/^@/,''));v=d=null;continue}
  if(c<0)continue
+ if(s.startsWith('#')){v=s.slice(1);d=null;continue}
  if(/^(pathé|pathe|vue |kinepolis|cinema |kinopolis|the movies|kriterion|filmhuis|bioscoop |cinemajestic)/i.test(s)){v=s;d=null;continue}
+ const token=s.toLowerCase()
+ if(token==='vandaag'||token==='morgen'){d=dates[Number(token==='morgen')];continue}
+ const idx=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'].indexOf(token)
+ if(idx>=0){d=dates.find(x=>new Date(x).getUTCDay()===idx);continue}
  const day=s.toLowerCase().match(/^(vandaag|morgen|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)?\s*(ma|di|wo|do|vr|za|zo)\b/)
  if(day){
  d=dates.find(x=>days[new Date(x).getUTCDay()]===day[2])
@@ -90,11 +95,33 @@ async function extra(browser,db,dates){
  const ym=dt.toISOString().slice(0,7)
  jobs.push({name:'Turksagenda · '+ym,url:'https://www.turksagenda.nl/uitgaan/'+months[dt.getUTCMonth()]+'/'+ym.slice(0,4),read:p=>turks(p,ym,dates)})
  }
- const film='https://www.filmladder.nl/film/aile-arasinda-2-2026/bioscopen'
- jobs.push({name:'Filmladder · Aile Arasında 2',url:film,read:async p=>{
- const body=await p.innerText('body')
- if(!/aile aras/i.test(body))return []
- return cinema(body.split('\n'),dates,film,'Aile Arasında 2').map(x=>({...x,year:'2026',director:'Ozan Açıktan',genre:'Komedi'}))
+ const catalog='https://www.filmladder.nl/films/nu-in-de-bioscoop'
+ jobs.push({name:'Filmladder · Türk filmleri',url:catalog,read:async p=>{
+ const links=await p.evaluate(()=>[...new Set([...document.links].map(a=>a.href).filter(u=>/^https:\/\/www\.filmladder\.nl\/film\/[^/]+-\d{4}$/.test(u)))])
+ const titles=['Aile Arasında 2']
+ try{
+ await visit(p,'https://www.turksagenda.nl/turkse-films')
+ titles.push(...await p.evaluate(()=>[...document.querySelectorAll('h3')].map(a=>a.innerText.trim())))
+ }catch(err){console.warn('Film catalog',err.message.slice(0,60))}
+ const matches=new Map([['https://www.filmladder.nl/film/aile-arasinda-2-2026','Aile Arasında 2']])
+ for(const n of titles){
+ const slug=norm(n.replaceAll('ı','i'))
+ if(slug.length<6)continue
+ const found=links.filter(u=>norm(u.split('/').pop().slice(0,-5))===slug)
+ if(found.length===1)matches.set(found[0],n)
+ }
+ const out=[]
+ for(const [url,n] of matches){
+ const film=url+'/bioscopen'
+ try{
+ await visit(p,film)
+ const lines=await p.evaluate(()=>[...document.querySelectorAll('h3,h4')].flatMap(h=>h.tagName==='H3'?['@'+h.innerText.trim()]:['#'+h.innerText.trim(),...h.parentElement.innerText.trim().split('\\n').slice(1)]))
+ if(!lines.some(l=>l.trim()==='vandaag'))continue
+ const known=n==='Aile Arasında 2'?{director:'Ozan Açıktan',genre:'Komedi'}:{lang:'EN altyazı teyitsiz',tr:'Turksagenda'}
+ out.push(...cinema(lines,dates,film,n).map(x=>({...x,year:url.slice(-4),...known})))
+ }catch(err){console.warn(n,err.message.slice(0,70))}
+ }
+ return out
  }})
  const queue=jobs.slice()
  async function work(){
