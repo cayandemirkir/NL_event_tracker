@@ -1,6 +1,6 @@
 window.program={
  "version": 2,
- "updated": "2026-12-28T18:50:27.291Z",
+ "updated": "2026-12-29T12:52:12.939Z",
  "events": [
   {
    "n": "English Open Mic",
@@ -457,6 +457,20 @@ window.program={
    "source": "https://dokhuis.org"
   },
   {
+   "n": "Dokhuis Dialoog: Societal Healing X Stichting Gelijkwaardig Herstel",
+   "u": "https://dokhuis.org/programma/dokhuis-dialoog-societal-healing/",
+   "c": 0,
+   "v": "Dokhuis",
+   "d": "2027-01-25",
+   "t": "19:00",
+   "k": "O",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "source": "https://dokhuis.org"
+  },
+  {
    "tr": "",
    "genre": "Hip-hop · Funk · R&B",
    "c": 0,
@@ -472,24 +486,6 @@ window.program={
    "d": "2026-12-31",
    "t": "23:00",
    "source": "https://bird-rotterdam.nl/agenda/"
-  },
-  {
-   "tr": "",
-   "genre": "Elektronik",
-   "c": 0,
-   "k": "M",
-   "v": "Rotown",
-   "place": "Rotown",
-   "n": "Rotown Pubquiz",
-   "u": "https://www.rotown.nl/agenda/rotown-pubquiz-1/",
-   "img": "https://www.rotown.nl/wp-content/uploads/2026/11/unnamed-file-10.jpg",
-   "lang": "",
-   "sold": true,
-   "price": 0,
-   "b": "",
-   "d": "2026-12-28",
-   "t": "20:00",
-   "source": "https://www.rotown.nl/agenda/"
   },
   {
    "tr": "",
@@ -580,115 +576,19 @@ window.program={
    "source": "https://www.rotown.nl/agenda/"
   },
   {
-   "start": "2026-11-03",
-   "until": "2027-02-07",
-   "n": "Manual Labour",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/manual-labour/",
-   "d": "2027-01-02",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Emek ve sınıf",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
-   "start": "2026-11-03",
-   "until": "2027-02-07",
-   "n": "Manual Labour",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/manual-labour/",
-   "d": "2027-01-03",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Emek ve sınıf",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
-   "start": "2026-12-11",
-   "until": "2027-04-11",
-   "n": "Dag Nederland",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/dag-nederland/",
-   "d": "2027-01-02",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Kimlik",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
-   "start": "2026-12-11",
-   "until": "2027-04-11",
-   "n": "Dag Nederland",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/dag-nederland/",
-   "d": "2027-01-03",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Kimlik",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
-   "start": "2026-11-20",
-   "until": "2027-02-28",
-   "n": "Violette Cornelius herontdekt",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/violette-cornelius-herontdekt/",
-   "d": "2027-01-02",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Arşiv",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
-   "start": "2026-11-20",
-   "until": "2027-02-28",
-   "n": "Violette Cornelius herontdekt",
-   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/violette-cornelius-herontdekt/",
-   "d": "2027-01-03",
-   "v": "Nederlands Fotomuseum",
-   "c": 0,
-   "k": "A",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Arşiv",
-   "source": "https://nederlandsfotomuseum.nl/"
-  },
-  {
    "tr": "",
    "genre": "",
    "c": 0,
    "k": "W",
    "v": "Melly",
    "place": "Melly",
-   "n": "Gratis zaterdagworkshop #3: De Poëzie van het Geheugen met Giu Di Dato",
-   "u": "https://www.kunstinstituutmelly.nl/nl/programs/10651-gratis-zaterdagworkshop-3-de-poezie-van-het-geheugen-met-giu",
+   "n": "Gratis zaterdagworkshop #5: Collectieve Stemmen met Giu Di Dato",
+   "u": "https://www.kunstinstituutmelly.nl/nl/programs/10655-gratis-zaterdagworkshop-5-collectieve-stemmen-met-giu-di-dato",
    "lang": "",
    "sold": false,
    "b": "",
-   "d": "2026-12-28",
-   "t": "19:48",
+   "d": "2026-12-29",
+   "t": "13:49",
    "source": "https://www.kunstinstituutmelly.nl/"
   },
   {
@@ -1172,6 +1072,22 @@ window.program={
    "source": "https://www.oudeennieuwekerkdelft.nl/"
   },
   {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 2,
+   "k": "M",
+   "v": "Oude & Nieuwe Kerk",
+   "place": "Oude & Nieuwe Kerk",
+   "n": "04-01-2027",
+   "u": "https://www.oudeennieuwekerkdelft.nl/actuele-evenementen/nieuwe-kerk-gesloten-voor-toeristisch-bezoek-van-4-tm-8-januari-2027/?from=events",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-04",
+   "t": "10:00",
+   "source": "https://www.oudeennieuwekerkdelft.nl/"
+  },
+  {
    "start": "2026-10-10",
    "until": "2027-03-14",
    "n": "Broodnodig*",
@@ -1586,6 +1502,55 @@ window.program={
    "b": "Tema · Resim · Fotoğraf · Portre",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.km21.nl/"
+  },
+  {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 4,
+   "k": "M",
+   "v": "Stadsgehoorzaal",
+   "place": "Stadsgehoorzaal",
+   "n": "aangepaste openingstijden",
+   "u": "https://leidseschouwburg-stadsgehoorzaal.nl/aangepaste-openingstijden/",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-04",
+   "t": "14:00",
+   "source": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda"
+  },
+  {
+   "tr": "",
+   "genre": "Tür belirtilmemiş",
+   "c": 4,
+   "k": "M",
+   "v": "Stadsgehoorzaal",
+   "place": "Stadsgehoorzaal",
+   "n": "Overige contactinformatie",
+   "u": "https://leidseschouwburg-stadsgehoorzaal.nl/contact/",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-04",
+   "t": "14:00",
+   "source": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda"
+  },
+  {
+   "tr": "",
+   "genre": "Pop · Koro",
+   "c": 4,
+   "k": "M",
+   "v": "Nobel",
+   "place": "Nobel",
+   "n": "STILL ROCKIN'!",
+   "u": "https://nobel.nl/agenda/still-rockin-07-mar-2027",
+   "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/Still%20Rockin%27%204-3.png.webp?itok=fyZ0dp43",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "10:14",
+   "source": "https://nobel.nl/agenda/"
   },
   {
    "start": "2026-09-26",
@@ -1812,151 +1777,6 @@ window.program={
    "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Dil",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Dil",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Çiçekler · Resim · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Çiçekler · Resim · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "The Story: Lisztomania",
-   "u": "https://www.concertgebouw.nl/concerten/46355971-the-story-lisztomania",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/TheStory_Lisztomania_Web_2026-11-17-093831_jqkr.jpg?stamp=2611171038&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-28",
-   "t": "20:15",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
    "tr": "",
    "genre": "Tür belirtilmemiş",
    "c": 6,
@@ -2001,7 +1821,7 @@ window.program={
    "u": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6",
    "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/lunchconcert-2025.png?stamp=2507301539&tag=sm",
    "lang": "",
-   "sold": false,
+   "sold": true,
    "b": "",
    "d": "2026-12-30",
    "t": "12:30",
@@ -2076,6 +1896,134 @@ window.program={
    "source": "https://www.concertgebouw.nl/concerten"
   },
   {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Dil",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Dil",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
    "tr": "",
    "genre": "Koro",
    "c": 6,
@@ -2150,22 +2098,6 @@ window.program={
    "c": 6,
    "v": "Huis Marseille",
    "k": "A",
-   "d": "2026-12-28",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
    "d": "2026-12-29",
    "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
    "t": "17:30",
@@ -2225,17 +2157,17 @@ window.program={
   },
   {
    "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
+   "until": "2027-02-14",
+   "n": "Adolphe de Meyer",
    "c": 6,
    "v": "Huis Marseille",
    "k": "A",
-   "d": "2026-12-28",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
+   "d": "2027-01-04",
+   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
    "t": "17:30",
    "end": "18:00",
    "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
+   "b": "Tema · Portre",
    "lang": "Normal ziyaret saatleri",
    "source": "https://huismarseille.nl/"
   },
@@ -2305,17 +2237,17 @@ window.program={
   },
   {
    "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
+   "until": "2027-02-07",
+   "n": "Andrzej Steinbach",
    "c": 6,
    "v": "Huis Marseille",
    "k": "A",
-   "d": "2026-12-28",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "d": "2027-01-04",
+   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
    "t": "17:30",
    "end": "18:00",
    "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
+   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
    "lang": "Normal ziyaret saatleri",
    "source": "https://huismarseille.nl/"
   },
@@ -2384,19 +2316,20 @@ window.program={
    "source": "https://huismarseille.nl/"
   },
   {
-   "n": "Kerstvakantie - Kunsthal",
-   "u": "https://www.uitagendarotterdam.nl/agenda/kerstvakantie-kunsthal/",
-   "c": 0,
-   "v": "Kunsthal Rotterdam",
-   "d": "2026-12-28",
-   "t": "10:00",
-   "k": "W",
+   "start": "2026-10-24",
+   "until": "2027-02-14",
+   "n": "Maya Inès Touam",
+   "c": 6,
+   "v": "Huis Marseille",
+   "k": "A",
+   "d": "2027-01-04",
+   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
+   "t": "17:30",
+   "end": "18:00",
    "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+   "b": "Tema · Doğa · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://huismarseille.nl/"
   },
   {
    "n": "Kerstvakantie - Kunsthal",
@@ -2465,21 +2398,6 @@ window.program={
    "v": "Kunsthal Rotterdam",
    "d": "2027-01-03",
    "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Boksworkshop | Queer Gym 6+",
-   "u": "https://www.uitagendarotterdam.nl/agenda/boksworkshop-queer-gym-6plus/",
-   "c": 0,
-   "v": "Studio de Bakkerij",
-   "d": "2026-12-29",
-   "t": "10:30",
    "k": "W",
    "tr": "",
    "genre": "",
@@ -2684,47 +2602,32 @@ window.program={
    "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
   },
   {
-   "n": "Glen Faria, ZO! Gospel Choir - MAN @ Theater Rotterdam",
-   "v": "Theater Rotterdam",
+   "n": "Keramiekavond",
+   "u": "https://www.uitagendarotterdam.nl/agenda/keramiekavond/",
    "c": 0,
-   "u": "https://showradar.nl/concert/glen-faria-zo-gospel-choir-man-at-theater-rotterdam-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "M",
+   "v": "Studio Fantastica",
+   "d": "2027-01-04",
+   "t": "19:30",
+   "k": "W",
    "tr": "",
-   "lang": "",
+   "genre": "",
    "sold": false,
-   "genre": "Hip-hop · Soul · Funk",
-   "source": "https://showradar.nl/agenda/rotterdam",
-   "via": "ShowRadar"
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
   },
   {
-   "n": "Pink Project The Band",
-   "v": "Luxor Theater",
+   "n": "Boksworkshop | Queer Gym (6+)",
+   "v": "Studio de Bakkerij",
    "c": 0,
-   "u": "https://showradar.nl/concert/pink-project-the-band-luxor-theater-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "M",
+   "u": "https://showradar.nl/theater/boksworkshop-queer-gym-6-plus-studio-de-bakkerij-2026-12-29",
+   "t": "10:30",
+   "d": "2026-12-29",
+   "k": "W",
    "tr": "",
    "lang": "",
    "sold": false,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/rotterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Blowin session",
-   "v": "Jazzcafé Dizzy",
-   "c": 0,
-   "u": "https://showradar.nl/concert/blowin-session-jazzcafe-dizzy-2026-12-28",
-   "t": "21:30",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Caz",
+   "genre": "",
    "source": "https://showradar.nl/agenda/rotterdam",
    "via": "ShowRadar"
   },
@@ -3209,63 +3112,18 @@ window.program={
    "via": "ShowRadar"
   },
   {
-   "n": "Haagse Hogeschool repetities",
-   "v": "Het Zeeheldentheater",
-   "c": 3,
-   "u": "https://showradar.nl/theater/haagse-hogeschool-repetities-het-zeeheldentheater-2026-12-28",
-   "t": "14:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/den-haag",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Mees Kees - De Husselrace",
-   "v": "AFAS Circustheater",
-   "c": 3,
-   "u": "https://showradar.nl/theater/mees-kees-de-husselrace-afas-circustheater-2026-12-28",
-   "t": "14:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/den-haag",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "40UP",
-   "v": "PAARD",
-   "c": 3,
-   "u": "https://showradar.nl/concert/40up-paard-2026-12-28",
+   "n": "Board Game Basement",
+   "v": "Koornbeurs Delft",
+   "c": 2,
+   "u": "https://showradar.nl/concert/board-game-basement-koornbeurs-delft-2027-01-04",
    "t": "20:00",
-   "d": "2026-12-28",
+   "d": "2027-01-04",
    "k": "M",
    "tr": "",
    "lang": "",
    "sold": false,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/den-haag",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Kunst voor het Volk",
-   "v": "Theater De Vaillant",
-   "c": 3,
-   "u": "https://showradar.nl/theater/kunst-voor-het-volk-theater-de-vaillant-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/den-haag",
+   "genre": "Koro",
+   "source": "https://showradar.nl/agenda/delft",
    "via": "ShowRadar"
   },
   {
@@ -3374,33 +3232,33 @@ window.program={
    "via": "ShowRadar"
   },
   {
-   "n": "Andries Tunru & Stefan Hendrikx – De nogal hyperbijzondere Oudejaarsimprovisatie-extravaganza 2026",
-   "v": "Leidse Schouwburg - Stadsgehoorzaal",
-   "c": 4,
-   "u": "https://showradar.nl/cabaret/andries-tunru-en-stefan-hendrikx-de-nogal-hyperbijzondere-oudejaarsimprovisatie-leidse-schouwburg-stadsgehoorzaal-2026-12-28",
-   "t": "20:15",
-   "d": "2026-12-28",
+   "n": "Sanatolia",
+   "v": "Theater De Vaillant",
+   "c": 3,
+   "u": "https://showradar.nl/theater/sanatolia-theater-de-vaillant-2027-01-04",
+   "t": "15:00",
+   "d": "2027-01-04",
    "k": "S",
    "tr": "",
    "lang": "",
    "sold": false,
    "genre": "",
-   "source": "https://showradar.nl/agenda/leiden",
+   "source": "https://showradar.nl/agenda/den-haag",
    "via": "ShowRadar"
   },
   {
-   "n": "Jamsession by Yiska",
-   "v": "Jazz- en wijncafé De Twee Spieghels",
-   "c": 4,
-   "u": "https://showradar.nl/concert/jamsession-by-yiska-jazz-en-wijncafe-de-twee-spieghels-2026-12-28",
-   "t": "21:00",
-   "d": "2026-12-28",
-   "k": "M",
+   "n": "Kunst voor het Volk",
+   "v": "Theater De Vaillant",
+   "c": 3,
+   "u": "https://showradar.nl/theater/kunst-voor-het-volk-theater-de-vaillant-2027-01-04",
+   "t": "20:00",
+   "d": "2027-01-04",
+   "k": "S",
    "tr": "",
    "lang": "",
    "sold": false,
-   "genre": "Caz",
-   "source": "https://showradar.nl/agenda/leiden",
+   "genre": "",
+   "source": "https://showradar.nl/agenda/den-haag",
    "via": "ShowRadar"
   },
   {
@@ -3509,183 +3367,18 @@ window.program={
    "via": "ShowRadar"
   },
   {
-   "n": "De Gelaarsde Kat (5+)",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/de-gelaarsde-kat-5-plus-tivolivredenburg-2026-12-28",
-   "t": "11:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "My First Festival 2026",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/my-first-festival-2026-tivolivredenburg-2026-12-28",
-   "t": "11:30",
-   "d": "2026-12-28",
+   "n": "Jamsession by Pascal Janssen",
+   "v": "Jazz- en wijncafé De Twee Spieghels",
+   "c": 4,
+   "u": "https://showradar.nl/concert/jamsession-by-pascal-janssen-jazz-en-wijncafe-de-twee-spieghels-2027-01-04",
+   "t": "21:00",
+   "d": "2027-01-04",
    "k": "M",
    "tr": "",
    "lang": "",
    "sold": false,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Lister",
-   "v": "Café Averechts",
-   "c": 5,
-   "u": "https://showradar.nl/evenement/lister-cafe-averechts-2026-12-28",
-   "t": "13:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Verborgen Juwelen: Viride Kwartet",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/verborgen-juwelen-viride-kwartet-tivolivredenburg-2026-12-28",
-   "t": "13:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Verborgen Juwelen: Rebecca Roozeman & Seán Morgan-Rooney",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/verborgen-juwelen-rebecca-roozeman-en-sean-morgan-rooney-tivolivredenburg-2026-12-28",
-   "t": "14:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Appeltaartconcert: Karin Strobos & friends",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/appeltaartconcert-karin-strobos-en-friends-tivolivredenburg-2026-12-28",
-   "t": "14:30",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Lutherse kerk: Sjostakovitsj Sonate voor viool en piano in G",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/lutherse-kerk-sjostakovitsj-sonate-voor-viool-en-piano-in-g-tivolivredenburg-2026-12-28",
-   "t": "17:40",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Kerkenmarathon | Start 18:00 uur",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/kerkenmarathon-start-18-00-uur-tivolivredenburg-2026-12-28",
-   "t": "18:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Domkerk: Nationaal Gemengd Jeugdkoor",
-   "v": "Domkerk Utrecht",
-   "c": 5,
-   "u": "https://showradar.nl/concert/domkerk-nationaal-gemengd-jeugdkoor-domkerk-utrecht-2026-12-28",
-   "t": "19:40",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik · Koro",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Lutherse kerk: Schubert Arpeggione-sonate in a",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/lutherse-kerk-schubert-arpeggione-sonate-in-a-tivolivredenburg-2026-12-28",
-   "t": "19:40",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Kerkenmarathon | Start 20:00 uur",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/kerkenmarathon-start-20-00-uur-tivolivredenburg-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "SPINVIS Presenteert: We Vieren Het Toch",
-   "v": "TivoliVredenburg",
-   "c": 5,
-   "u": "https://showradar.nl/concert/spinvis-presenteert-we-vieren-het-toch-tivolivredenburg-2026-12-28",
-   "t": "20:15",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Indie",
-   "source": "https://showradar.nl/agenda/utrecht",
+   "genre": "Caz",
+   "source": "https://showradar.nl/agenda/leiden",
    "via": "ShowRadar"
   },
   {
@@ -4604,231 +4297,6 @@ window.program={
    "via": "ShowRadar"
   },
   {
-   "n": "Het verhaal van prinsesje Reutemeteut en de onbedwingbare Wirwar (4+)",
-   "v": "Plein Theater",
-   "c": 6,
-   "u": "https://showradar.nl/theater/het-verhaal-van-prinsesje-reutemeteut-en-de-onbedwingbare-wirwar-4-plus-plein-theater-2026-12-28",
-   "t": "15:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "40e Wereldkerstcircus",
-   "v": "Koninklijk Theater Carré",
-   "c": 6,
-   "u": "https://showradar.nl/theater/40e-wereldkerstcircus-koninklijk-theater-carre-2026-12-28",
-   "t": "16:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Kinderen voor Kinderen 16:00",
-   "v": "AFAS Live",
-   "c": 6,
-   "u": "https://showradar.nl/concert/kinderen-voor-kinderen-16-00-afas-live-2026-12-28",
-   "t": "16:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Fiber Factory",
-   "v": "De Nieuwe Anita",
-   "c": 6,
-   "u": "https://showradar.nl/evenement/fiber-factory-de-nieuwe-anita-2026-12-28",
-   "t": "18:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Cinemanita",
-   "v": "De Nieuwe Anita",
-   "c": 6,
-   "u": "https://showradar.nl/evenement/cinemanita-de-nieuwe-anita-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Freek de Jonge",
-   "v": "DeLaMar Theater",
-   "c": 6,
-   "u": "https://showradar.nl/cabaret/freek-de-jonge-delamar-theater-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Strijktrio Laag",
-   "v": "Theater De Roode Bioscoop",
-   "c": 6,
-   "u": "https://showradar.nl/theater/strijktrio-laag-theater-de-roode-bioscoop-2026-12-28",
-   "t": "20:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "The Story: Lisztomania",
-   "v": "Het Koninklijk Concertgebouw",
-   "c": 6,
-   "u": "https://showradar.nl/concert/the-story-lisztomania-het-koninklijk-concertgebouw-2026-12-28",
-   "t": "20:15",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Amsterdam Jam Collective",
-   "v": "The Waterhole",
-   "c": 6,
-   "u": "https://showradar.nl/evenement/amsterdam-jam-collective-the-waterhole-2026-12-28",
-   "t": "20:30",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Caesar + Trio Henk Koorn",
-   "v": "Tolhuistuin",
-   "c": 6,
-   "u": "https://showradar.nl/concert/caesar-plus-trio-henk-koorn-tolhuistuin-2026-12-28",
-   "t": "20:30",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Rock · Koro",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Mo van der Does’ Motet",
-   "v": "BIMHUIS",
-   "c": 6,
-   "u": "https://showradar.nl/concert/mo-van-der-does-motet-bimhuis-2026-12-28",
-   "t": "20:30",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Funk",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Cheeky Monday: JESSEE!",
-   "v": "Melkweg",
-   "c": 6,
-   "u": "https://showradar.nl/clubnacht/cheeky-monday-jessee-melkweg-2026-12-28",
-   "t": "23:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Hard Mondays Amsterdam - Hard Techno Night",
-   "v": "Club John Doe",
-   "c": 6,
-   "u": "https://showradar.nl/clubnacht/hard-mondays-amsterdam-hard-techno-night-club-john-doe-2026-12-28",
-   "t": "23:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Mondays are Epic!",
-   "v": "Escape",
-   "c": 6,
-   "u": "https://showradar.nl/clubnacht/mondays-are-epic-escape-2026-12-28",
-   "t": "23:00",
-   "d": "2026-12-28",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Kinderen voor Kinderen 13:00",
-   "v": "AFAS Live",
-   "c": 6,
-   "u": "https://showradar.nl/concert/kinderen-voor-kinderen-13-00-afas-live-2026-12-28",
-   "t": "13:00",
-   "d": "2026-12-28",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
    "n": "Zeezucht",
    "v": "CC Amstel",
    "c": 6,
@@ -5519,21 +4987,6 @@ window.program={
    "via": "ShowRadar"
   },
   {
-   "n": "HNDRD FataMorganisch",
-   "v": "Toekomstmuziek",
-   "c": 6,
-   "u": "https://showradar.nl/clubnacht/hndrd-fatamorganisch-toekomstmuziek-2026-12-31",
-   "t": "19:00",
-   "d": "2026-12-31",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
    "c": 6,
    "d": "2027-01-09",
    "t": "20:30",
@@ -5587,563 +5040,6 @@ window.program={
   },
   {
    "c": 6,
-   "d": "2026-12-28",
-   "t": "10:00",
-   "v": "Lab111",
-   "n": "Yi Yi",
-   "u": "https://www.lab111.nl/movie/yi-yi-4k-restoration/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/yi-yi",
-   "year": "2000",
-   "source": "film",
-   "director": "Edward Yang",
-   "genre": "Dram",
-   "language": "Çince",
-   "origin": ""
-  },
-  {
-   "c": 0,
-   "d": "2026-12-28",
-   "t": "10:00",
-   "v": "LantarenVenster",
-   "n": "Het Geheim Van Hotel New York",
-   "u": "https://www.lantarenvenster.nl/programma/het-geheim-van-hotel-new-york/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/het-geheim-van-hotel-new-york",
-   "year": "2026",
-   "source": "film",
-   "director": "Boudewijn van Eijck",
-   "genre": "Belgesel",
-   "language": "Felemenkçe",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "12:00",
-   "v": "Lab111",
-   "n": "Persona",
-   "u": "https://www.lab111.nl/movie/persona/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/persona",
-   "year": "1966",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram",
-   "language": "İsveççe",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "12:15",
-   "v": "De Uitkijk",
-   "n": "Minotaur",
-   "u": "https://uitkijk.nl/film/minotaur-2026",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/minotaur",
-   "year": "2026",
-   "source": "film",
-   "director": "Andrei Zvyagintsev",
-   "genre": "Dram · Gerilim · Suç",
-   "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
-  },
-  {
-   "c": 0,
-   "d": "2026-12-28",
-   "t": "13:05",
-   "v": "KINO",
-   "n": "Minotaur",
-   "u": "https://kinorotterdam.nl/films/minotaur/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/minotaur",
-   "year": "2026",
-   "source": "film",
-   "director": "Andrei Zvyagintsev",
-   "genre": "Dram · Gerilim · Suç",
-   "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "13:45",
-   "v": "Lab111",
-   "n": "Minotaur",
-   "u": "https://www.lab111.nl/movie/minotaur/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/minotaur",
-   "year": "2026",
-   "source": "film",
-   "director": "Andrei Zvyagintsev",
-   "genre": "Dram · Gerilim · Suç",
-   "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
-  },
-  {
-   "c": 3,
-   "d": "2026-12-28",
-   "t": "14:00",
-   "v": "Filmhuis Den Haag",
-   "n": "Le Fabuleux Destin D'amélie Poulain",
-   "u": "https://filmhuisdenhaag.nl/films/amelie-25th-anniversary",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/le-fabuleux-destin-d-amelie-poulain",
-   "year": "2001",
-   "source": "film",
-   "director": "Jean-Pierre Jeunet",
-   "genre": "Komedi · Romantik",
-   "language": "Fransızca",
-   "origin": "Avrupa · Fransa"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "14:30",
-   "v": "Eye",
-   "n": "Persona",
-   "u": "https://www.eyefilm.nl/en/whats-on/persona/1646041/1748643",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/persona",
-   "year": "1966",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram",
-   "language": "İsveççe",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "15:00",
-   "v": "De Uitkijk",
-   "n": "Naza",
-   "u": "https://uitkijk.nl/film/naza-2026",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/naza",
-   "year": "2026",
-   "source": "film",
-   "director": "Yuval Abraham, Rachel Szor",
-   "genre": "Belgesel",
-   "language": "İngilizce",
-   "origin": "Avrupa · Birleşik Krallık"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "15:35",
-   "v": "Studio/K",
-   "n": "La Bola Negra",
-   "u": "https://studio-k.nu/film/la-bola-negra-eng-subs/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/la-bola-negra",
-   "year": "2026",
-   "source": "film",
-   "director": "Javier Ambrossi, Javier Calvo",
-   "genre": "Dram · Savaş",
-   "language": "İspanyolca",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "15:40",
-   "v": "Lab111",
-   "n": "Fanny and Alexander",
-   "u": "https://www.lab111.nl/movie/fanny-and-alexander/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fanny-and-alexander",
-   "year": "1982",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram · Fantastik · Gizem",
-   "language": "İsveççe",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "16:30",
-   "v": "Lab111",
-   "n": "Incendies",
-   "u": "https://www.lab111.nl/movie/incendies/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/incendies",
-   "year": "2010",
-   "source": "film",
-   "director": "Denis Villeneuve",
-   "genre": "Dram · Gizem · Savaş",
-   "language": "Fransızca",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "16:45",
-   "v": "De Uitkijk",
-   "n": "Incendies",
-   "u": "https://uitkijk.nl/film/incendies-2010",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/incendies",
-   "year": "2010",
-   "source": "film",
-   "director": "Denis Villeneuve",
-   "genre": "Dram · Gizem · Savaş",
-   "language": "Fransızca",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "16:45",
-   "v": "Eye",
-   "n": "Through a Glass Darkly",
-   "u": "https://www.eyefilm.nl/en/whats-on/through-a-glass-darkly/1730004/1730037",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/through-a-glass-darkly",
-   "year": "1961",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram",
-   "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "16:45",
-   "v": "Kriterion",
-   "n": "Fjord",
-   "u": "https://kriterion.nl/films/fjord-eng-subs",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fjord",
-   "year": "2026",
-   "source": "film",
-   "director": "Cristian Mungiu",
-   "genre": "Dram",
-   "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "16:45",
-   "v": "Rialto VU",
-   "n": "Fjord",
-   "u": "https://griffioen.vu.nl/film/fjord-2/28-12-2026-16-45",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fjord",
-   "year": "2026",
-   "source": "film",
-   "director": "Cristian Mungiu",
-   "genre": "Dram",
-   "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "17:30",
-   "v": "Rialto De Pijp",
-   "n": "The Diary of a Chambermaid",
-   "u": "https://depijp.rialtofilm.nl/en/films/the-diary-of-a-chambermaid",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/the-diary-of-a-chambermaid",
-   "year": "2026",
-   "source": "film",
-   "director": "Radu Jude",
-   "genre": "Dram · Komedi",
-   "language": "Fransızca",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "18:30",
-   "v": "Eye",
-   "n": "Import/Export",
-   "u": "https://www.eyefilm.nl/en/whats-on/import-export/1662388/1734485",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/import-export",
-   "year": "2007",
-   "source": "film",
-   "director": "Ulrich Seidl",
-   "genre": "Dram",
-   "language": "Almanca",
-   "origin": "Avrupa · Avusturya"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "18:30",
-   "v": "Rialto VU",
-   "n": "La Vie D'une Femme",
-   "u": "https://griffioen.vu.nl/film/la-vie-dune-femme/28-12-2026-18-30",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/la-vie-d-une-femme",
-   "year": "2026",
-   "source": "film",
-   "director": "Charline Bourgeois-Tacquet",
-   "genre": "Dram · Komedi",
-   "language": "Fransızca",
-   "origin": "Avrupa · Fransa"
-  },
-  {
-   "c": 0,
-   "d": "2026-12-28",
-   "t": "19:20",
-   "v": "KINO",
-   "n": "The Seventh Seal",
-   "u": "https://kinorotterdam.nl/films/the-seventh-seal/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/the-seventh-seal",
-   "year": "1957",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram · Fantastik",
-   "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "19:30",
-   "v": "Rialto De Pijp",
-   "n": "Everybody to Kenmure Street",
-   "u": "https://depijp.rialtofilm.nl/en/films/everybody-to-kenmure-street",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/everybody-to-kenmure-street",
-   "year": "2026",
-   "source": "film",
-   "director": "Felipe Bustos Sierra",
-   "genre": "Belgesel",
-   "language": "İngilizce",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "20:15",
-   "v": "Cinecenter",
-   "n": "La Bola Negra",
-   "u": "https://cinecenter.nl/films/eng-subs-la-bola-negra/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/la-bola-negra",
-   "year": "2026",
-   "source": "film",
-   "director": "Javier Ambrossi, Javier Calvo",
-   "genre": "Dram · Savaş",
-   "language": "İspanyolca",
-   "origin": ""
-  },
-  {
-   "c": 0,
-   "d": "2026-12-28",
-   "t": "20:45",
-   "v": "KINO",
-   "n": "Wild Strawberries",
-   "u": "https://kinorotterdam.nl/films/wild-strawberries/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/wild-strawberries",
-   "year": "1957",
-   "source": "film",
-   "director": "Ingmar Bergman",
-   "genre": "Dram",
-   "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "20:45",
-   "v": "Rialto De Pijp",
-   "n": "Fjord",
-   "u": "https://depijp.rialtofilm.nl/en/films/fjord",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fjord",
-   "year": "2026",
-   "source": "film",
-   "director": "Cristian Mungiu",
-   "genre": "Dram",
-   "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "21:00",
-   "v": "De Uitkijk",
-   "n": "Fishmans: Otokotachi No Wakare 98.12.28 @ Akasaka Blitz",
-   "u": "https://uitkijk.nl/film/98-12-25-otokotachi-no-wakare-2005",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fishmans-otokotachi-no-wakare-98-12-28-akasaka-blitz",
-   "year": "2005",
-   "source": "film",
-   "director": "Kensuke Kawamura",
-   "genre": "Belgesel · Müzik",
-   "language": "Japonca",
-   "origin": "Asya · Japonya"
-  },
-  {
-   "c": 3,
-   "d": "2026-12-28",
-   "t": "21:00",
-   "v": "Filmhuis Den Haag",
-   "n": "Incendies",
-   "u": "https://filmhuisdenhaag.nl/films/incendies-re-release",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/incendies",
-   "year": "2010",
-   "source": "film",
-   "director": "Denis Villeneuve",
-   "genre": "Dram · Gizem · Savaş",
-   "language": "Fransızca",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "21:00",
-   "v": "Kriterion",
-   "n": "Pearls of the Deep",
-   "u": "https://kriterion.nl/films/pearls-of-the-deep-1965-eng-subs",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/pearls-of-the-deep",
-   "year": "1966",
-   "source": "film",
-   "director": "Věra Chytilová, Jaromil Jireš, Jan Němec, Evald Schorm, Jiří Menzel",
-   "genre": "Komedi",
-   "language": "Çekçe",
-   "origin": ""
-  },
-  {
-   "c": 5,
-   "d": "2026-12-28",
-   "t": "21:00",
-   "v": "Slachtstraat",
-   "n": "3×3 Eyes",
-   "u": "https://slachtstraat.nl/films/3x3-eyes-1991/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "year": "1991",
-   "source": "film",
-   "director": "Daisuke Nishio (1, 3, 4), Kazuhisa Takenouchi (2)",
-   "genre": "Animasyon",
-   "language": "Japonca",
-   "origin": "Asya · Japonya"
-  },
-  {
-   "c": 5,
-   "d": "2026-12-28",
-   "t": "21:00",
-   "v": "Springhaver",
-   "n": "Fatherland",
-   "u": "https://springhaver.nl/films/fatherland/",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/fatherland",
-   "year": "2026",
-   "source": "film",
-   "director": "Paweł Pawlikowski",
-   "genre": "Dram · Tarih",
-   "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "21:15",
-   "v": "Rialto De Pijp",
-   "n": "The Five Venoms",
-   "u": "https://depijp.rialtofilm.nl/en/films/five-deadly-venoms-rumble-in-hong-kong",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/the-five-venoms",
-   "year": "1978",
-   "source": "film",
-   "director": "Chang Cheh",
-   "genre": "Dram · Aksiyon · Fantastik · Gizem",
-   "language": "Çince",
-   "origin": ""
-  },
-  {
-   "c": 6,
-   "d": "2026-12-28",
-   "t": "21:15",
-   "v": "Rialto VU",
-   "n": "Incendies",
-   "u": "https://griffioen.vu.nl/film/incendies/28-12-2026-21-15",
-   "k": "F",
-   "lang": "EN altyazı",
-   "tr": "",
-   "info": "https://www.expatcinema.com/movie/incendies",
-   "year": "2010",
-   "source": "film",
-   "director": "Denis Villeneuve",
-   "genre": "Dram · Gizem · Savaş",
-   "language": "Fransızca",
-   "origin": ""
-  },
-  {
-   "c": 6,
    "d": "2026-12-29",
    "t": "10:00",
    "v": "Lab111",
@@ -6158,7 +5054,7 @@ window.program={
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
    "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6212,7 +5108,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · Almanya, Fransa, İsveç"
   },
   {
    "c": 3,
@@ -6248,7 +5144,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6266,7 +5162,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -6284,7 +5180,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -6338,7 +5234,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -6356,7 +5252,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6392,7 +5288,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 0,
@@ -6446,7 +5342,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6500,7 +5396,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 0,
@@ -6518,7 +5414,7 @@ window.program={
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
    "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6536,7 +5432,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 0,
@@ -6572,7 +5468,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 3,
@@ -6590,7 +5486,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 0,
@@ -6626,7 +5522,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 5,
@@ -6680,7 +5576,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -6698,7 +5594,7 @@ window.program={
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
    "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
+   "origin": ""
   },
   {
    "c": 6,
@@ -6752,7 +5648,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · Almanya, Fransa, İsveç"
   },
   {
    "c": 6,
@@ -6824,7 +5720,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -6860,7 +5756,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -6914,7 +5810,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 6,
@@ -6932,7 +5828,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 3,
@@ -6968,7 +5864,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -7040,7 +5936,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -7076,7 +5972,7 @@ window.program={
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
    "language": "İngilizce",
-   "origin": ""
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 3,
@@ -7094,7 +5990,7 @@ window.program={
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
    "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
+   "origin": ""
   },
   {
    "c": 6,
@@ -7184,7 +6080,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -7202,7 +6098,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik · Gizem",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · Almanya, Fransa, İsveç"
   },
   {
    "c": 6,
@@ -7220,7 +6116,7 @@ window.program={
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
    "language": "İngilizce",
-   "origin": ""
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -7238,7 +6134,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 6,
@@ -7256,7 +6152,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 3,
@@ -7310,7 +6206,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 3,
@@ -7328,7 +6224,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 6,
@@ -7346,6 +6242,24 @@ window.program={
    "director": "Edward Yang",
    "genre": "Dram",
    "language": "Çince",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2026-12-31",
+   "t": "10:30",
+   "v": "LantarenVenster",
+   "n": "Het Geheim Van Hotel New York",
+   "u": "https://www.lantarenvenster.nl/programma/het-geheim-van-hotel-new-york/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/het-geheim-van-hotel-new-york",
+   "year": "2026",
+   "source": "film",
+   "director": "Boudewijn van Eijck",
+   "genre": "Belgesel",
+   "language": "Felemenkçe",
    "origin": ""
   },
   {
@@ -7423,6 +6337,24 @@ window.program={
   {
    "c": 6,
    "d": "2026-12-31",
+   "t": "14:10",
+   "v": "Kriterion",
+   "n": "Wild Strawberries",
+   "u": "https://kriterion.nl/films/wild-strawberries-eng-subs-restauratie",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/wild-strawberries",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 6,
+   "d": "2026-12-31",
    "t": "16:15",
    "v": "Eye",
    "n": "Wild Strawberries",
@@ -7490,7 +6422,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -7562,7 +6494,25 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-01",
+   "t": "15:50",
+   "v": "Studio/K",
+   "n": "La Bola Negra",
+   "u": "https://studio-k.nu/film/la-bola-negra-eng-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/la-bola-negra",
+   "year": "2026",
+   "source": "film",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "genre": "Dram · Savaş",
+   "language": "İspanyolca",
+   "origin": ""
   },
   {
    "c": 6,
@@ -7637,6 +6587,24 @@ window.program={
    "origin": "Avrupa · FRANCE, BELGIUM"
   },
   {
+   "c": 0,
+   "d": "2027-01-01",
+   "t": "18:30",
+   "v": "KINO",
+   "n": "Summer with Monika",
+   "u": "https://kinorotterdam.nl/films/summer-with-monika/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/summer-with-monika",
+   "year": "1953",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
    "c": 6,
    "d": "2027-01-01",
    "t": "18:45",
@@ -7670,7 +6638,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 6,
@@ -7742,7 +6710,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -7760,7 +6728,43 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-01",
+   "t": "21:15",
+   "v": "Studio/K",
+   "n": "Werwulf",
+   "u": "https://studio-k.nu/film/werwulf-eng-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
+  },
+  {
+   "c": 0,
+   "d": "2027-01-01",
+   "t": "21:30",
+   "v": "KINO",
+   "n": "Werwulf",
+   "u": "https://kinorotterdam.nl/films/werwulf/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
   },
   {
    "c": 3,
@@ -7778,7 +6782,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -7797,6 +6801,24 @@ window.program={
    "genre": "Komedi · Romantik",
    "language": "Fransızca",
    "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 0,
+   "d": "2027-01-02",
+   "t": "10:10",
+   "v": "KINO",
+   "n": "Fatherland",
+   "u": "https://kinorotterdam.nl/films/fatherland/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fatherland",
+   "year": "2026",
+   "source": "film",
+   "director": "Paweł Pawlikowski",
+   "genre": "Dram · Tarih",
+   "language": "İngilizce",
+   "origin": ""
   },
   {
    "c": 6,
@@ -7832,7 +6854,7 @@ window.program={
    "director": "Béla Tarr",
    "genre": "Dram",
    "language": "Macarca",
-   "origin": "Avrupa · Macaristan, Almanya, İsviçre"
+   "origin": ""
   },
   {
    "c": 5,
@@ -7886,7 +6908,25 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
-   "origin": ""
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 0,
+   "d": "2027-01-02",
+   "t": "12:15",
+   "v": "KINO",
+   "n": "Wild Strawberries",
+   "u": "https://kinorotterdam.nl/films/wild-strawberries/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/wild-strawberries",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -7907,6 +6947,24 @@ window.program={
    "origin": ""
   },
   {
+   "c": 0,
+   "d": "2027-01-02",
+   "t": "13:25",
+   "v": "KINO",
+   "n": "Werwulf",
+   "u": "https://kinorotterdam.nl/films/werwulf/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
+  },
+  {
    "c": 6,
    "d": "2027-01-02",
    "t": "13:45",
@@ -7922,7 +6980,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 6,
@@ -7940,7 +6998,7 @@ window.program={
    "director": "Felipe Bustos Sierra",
    "genre": "Belgesel",
    "language": "İngilizce",
-   "origin": ""
+   "origin": "Avrupa · Birleşik Krallık"
   },
   {
    "c": 6,
@@ -7958,7 +7016,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8017,6 +7075,24 @@ window.program={
   {
    "c": 6,
    "d": "2027-01-02",
+   "t": "14:30",
+   "v": "Kriterion",
+   "n": "Fatherland",
+   "u": "https://kriterion.nl/films/fatherland-eng-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fatherland",
+   "year": "2026",
+   "source": "film",
+   "director": "Paweł Pawlikowski",
+   "genre": "Dram · Tarih",
+   "language": "İngilizce",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-02",
    "t": "15:35",
    "v": "Lab111",
    "n": "Yi Yi",
@@ -8048,7 +7124,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -8066,7 +7142,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8084,6 +7160,24 @@ window.program={
    "director": "Ross McElwee",
    "genre": "Belgesel",
    "language": "İngilizce",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-02",
+   "t": "16:15",
+   "v": "Kriterion",
+   "n": "Minotaur",
+   "u": "https://kriterion.nl/films/minotaur-eng-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/minotaur",
+   "year": "2026",
+   "source": "film",
+   "director": "Andrei Zvyagintsev",
+   "genre": "Dram · Gerilim · Suç",
+   "language": "Fransızca",
    "origin": ""
   },
   {
@@ -8120,7 +7214,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -8174,7 +7268,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -8192,7 +7286,25 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-02",
+   "t": "18:30",
+   "v": "KINO",
+   "n": "Summer with Monika",
+   "u": "https://kinorotterdam.nl/films/summer-with-monika/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/summer-with-monika",
+   "year": "1953",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
+   "origin": ""
   },
   {
    "c": 6,
@@ -8282,7 +7394,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 3,
@@ -8300,7 +7412,7 @@ window.program={
    "director": "Paweł Pawlikowski",
    "genre": "Dram · Tarih",
    "language": "İngilizce",
-   "origin": "Avrupa · Almanya"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8336,7 +7448,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 3,
@@ -8354,7 +7466,61 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-02",
+   "t": "21:15",
+   "v": "Studio/K",
+   "n": "Werwulf",
+   "u": "https://studio-k.nu/film/werwulf-eng-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "00:00",
+   "v": "Kriterion",
+   "n": "The Machine Girl",
+   "u": "https://kriterion.nl/films/the-machine-girl-2008-eng-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/the-machine-girl",
+   "year": "2008",
+   "source": "film",
+   "director": "Noboru Iguchi",
+   "genre": "Komedi · Aksiyon · Macera · Gerilim",
+   "language": "Japonca",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-03",
+   "t": "10:00",
+   "v": "LantarenVenster",
+   "n": "Het Geheim Van Hotel New York",
+   "u": "https://www.lantarenvenster.nl/programma/het-geheim-van-hotel-new-york/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/het-geheim-van-hotel-new-york",
+   "year": "2026",
+   "source": "film",
+   "director": "Boudewijn van Eijck",
+   "genre": "Belgesel",
+   "language": "Felemenkçe",
+   "origin": ""
   },
   {
    "c": 6,
@@ -8372,6 +7538,24 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram",
    "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 0,
+   "d": "2027-01-03",
+   "t": "10:15",
+   "v": "KINO",
+   "n": "Fatherland",
+   "u": "https://kinorotterdam.nl/films/fatherland/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fatherland",
+   "year": "2026",
+   "source": "film",
+   "director": "Paweł Pawlikowski",
+   "genre": "Dram · Tarih",
+   "language": "İngilizce",
    "origin": ""
   },
   {
@@ -8390,6 +7574,24 @@ window.program={
    "director": "Andrei Tarkovsky",
    "genre": "Dram · Tarih",
    "language": "Rusça",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-03",
+   "t": "10:30",
+   "v": "KINO",
+   "n": "Summer with Monika",
+   "u": "https://kinorotterdam.nl/films/summer-with-monika/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/summer-with-monika",
+   "year": "1953",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
    "origin": ""
   },
   {
@@ -8444,7 +7646,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8498,7 +7700,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -8517,6 +7719,42 @@ window.program={
    "genre": "Dram · Fantastik",
    "language": "Thai",
    "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-03",
+   "t": "12:40",
+   "v": "KINO",
+   "n": "La Bola Negra",
+   "u": "https://kinorotterdam.nl/films/la-bola-negra/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/la-bola-negra",
+   "year": "2026",
+   "source": "film",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "genre": "Dram · Savaş",
+   "language": "İspanyolca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "12:45",
+   "v": "Kriterion",
+   "n": "Wild Strawberries",
+   "u": "https://kriterion.nl/films/wild-strawberries-eng-subs-restauratie",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/wild-strawberries",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
   },
   {
    "c": 6,
@@ -8593,6 +7831,24 @@ window.program={
   {
    "c": 6,
    "d": "2027-01-03",
+   "t": "15:40",
+   "v": "Kriterion",
+   "n": "Fanny and Alexander",
+   "u": "https://kriterion.nl/films/fanny-and-alexander-eng-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fanny-and-alexander",
+   "year": "1982",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Fantastik · Gizem",
+   "language": "İsveççe",
+   "origin": "Avrupa · Almanya, Fransa, İsveç"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
    "t": "16:00",
    "v": "Het Documentaire Paviljoen",
    "n": "I Want Her Dead",
@@ -8624,7 +7880,7 @@ window.program={
    "director": "Cristian Mungiu",
    "genre": "Dram",
    "language": "Rumence",
-   "origin": "Avrupa · Romanya, Norveç"
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 5,
@@ -8642,7 +7898,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8678,7 +7934,7 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8714,7 +7970,7 @@ window.program={
    "director": "Radu Jude",
    "genre": "Dram · Komedi",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Avrupa · Fransa, Romanya"
   },
   {
    "c": 6,
@@ -8733,6 +7989,24 @@ window.program={
    "genre": "Belgesel",
    "language": "İngilizce",
    "origin": "Avrupa · Birleşik Krallık"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "18:15",
+   "v": "Cinecenter",
+   "n": "Fatherland",
+   "u": "https://cinecenter.nl/films/eng-subs-fatherland/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fatherland",
+   "year": "2026",
+   "source": "film",
+   "director": "Paweł Pawlikowski",
+   "genre": "Dram · Tarih",
+   "language": "İngilizce",
+   "origin": ""
   },
   {
    "c": 3,
@@ -8858,7 +8132,7 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
   },
   {
    "c": 0,
@@ -8894,7 +8168,43 @@ window.program={
    "director": "Andrei Zvyagintsev",
    "genre": "Dram · Gerilim · Suç",
    "language": "Fransızca",
-   "origin": "Avrupa · Fransa, Letland"
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "20:30",
+   "v": "Ketelhuis",
+   "n": "Fjord",
+   "u": "https://www.ketelhuis.nl/films/fjord-english-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fjord",
+   "year": "2026",
+   "source": "film",
+   "director": "Cristian Mungiu",
+   "genre": "Dram",
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "20:40",
+   "v": "Kriterion",
+   "n": "Fjord",
+   "u": "https://kriterion.nl/films/fjord-eng-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fjord",
+   "year": "2026",
+   "source": "film",
+   "director": "Cristian Mungiu",
+   "genre": "Dram",
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
   },
   {
    "c": 5,
@@ -8912,7 +8222,7 @@ window.program={
    "director": "Denis Villeneuve",
    "genre": "Dram · Gizem · Savaş",
    "language": "Fransızca",
-   "origin": ""
+   "origin": "Kuzey Amerika · Kanada"
   },
   {
    "c": 6,
@@ -8930,7 +8240,43 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
-   "origin": "Avrupa · İsveç"
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-03",
+   "t": "21:15",
+   "v": "KINO",
+   "n": "Le Fabuleux Destin D'amélie Poulain",
+   "u": "https://kinorotterdam.nl/films/amelie/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/le-fabuleux-destin-d-amelie-poulain",
+   "year": "2001",
+   "source": "film",
+   "director": "Jean-Pierre Jeunet",
+   "genre": "Komedi · Romantik",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-03",
+   "t": "21:15",
+   "v": "Studio/K",
+   "n": "Werwulf",
+   "u": "https://studio-k.nu/film/werwulf-eng-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
   },
   {
    "c": 6,
@@ -8948,14 +8294,680 @@ window.program={
    "director": "Ingmar Bergman",
    "genre": "Dram · Fantastik",
    "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "10:05",
+   "v": "Lab111",
+   "n": "Le Fabuleux Destin D'amélie Poulain",
+   "u": "https://www.lab111.nl/movie/amelie/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/le-fabuleux-destin-d-amelie-poulain",
+   "year": "2001",
+   "source": "film",
+   "director": "Jean-Pierre Jeunet",
+   "genre": "Komedi · Romantik",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "10:45",
+   "v": "Eye",
+   "n": "Amsterdam Wildlife by Night",
+   "u": "https://www.eyefilm.nl/en/whats-on/amsterdam-wildlife-by-night/1632508/1748231",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/amsterdam-wildlife-by-night",
+   "year": "2026",
+   "source": "film",
+   "director": "Merel Westrik, Martin Melchers",
+   "genre": "Tür belirtilmemiş",
+   "language": "İngilizce",
+   "origin": "Avrupa · Hollanda"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "10:45",
+   "v": "Lab111",
+   "n": "Yi Yi",
+   "u": "https://www.lab111.nl/movie/yi-yi-4k-restoration/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/yi-yi",
+   "year": "2000",
+   "source": "film",
+   "director": "Edward Yang",
+   "genre": "Dram",
+   "language": "Çince",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-04",
+   "t": "11:30",
+   "v": "LantarenVenster",
+   "n": "Het Geheim Van Hotel New York",
+   "u": "https://www.lantarenvenster.nl/programma/het-geheim-van-hotel-new-york/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/het-geheim-van-hotel-new-york",
+   "year": "2026",
+   "source": "film",
+   "director": "Boudewijn van Eijck",
+   "genre": "Belgesel",
+   "language": "Felemenkçe",
+   "origin": ""
+  },
+  {
+   "c": 5,
+   "d": "2027-01-04",
+   "t": "11:45",
+   "v": "Springhaver",
+   "n": "Le Fabuleux Destin D'amélie Poulain",
+   "u": "https://springhaver.nl/films/amelie-25th-anniversary/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/le-fabuleux-destin-d-amelie-poulain",
+   "year": "2001",
+   "source": "film",
+   "director": "Jean-Pierre Jeunet",
+   "genre": "Komedi · Romantik",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "12:00",
+   "v": "Lab111",
+   "n": "Persona",
+   "u": "https://www.lab111.nl/movie/persona/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/persona",
+   "year": "1966",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "12:30",
+   "v": "Lab111",
+   "n": "Scenes from a Marriage",
+   "u": "https://www.lab111.nl/movie/scenes-from-a-marriage/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/scenes-from-a-marriage",
+   "year": "1974",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "13:45",
+   "v": "Lab111",
+   "n": "Minotaur",
+   "u": "https://www.lab111.nl/movie/minotaur/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/minotaur",
+   "year": "2026",
+   "source": "film",
+   "director": "Andrei Zvyagintsev",
+   "genre": "Dram · Gerilim · Suç",
+   "language": "Fransızca",
+   "origin": ""
+  },
+  {
+   "c": 3,
+   "d": "2027-01-04",
+   "t": "14:15",
+   "v": "Filmhuis Den Haag",
+   "n": "Everybody to Kenmure Street",
+   "u": "https://filmhuisdenhaag.nl/films/everybody-to-kenmure-street-met-nagesprek-en-subs",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/everybody-to-kenmure-street",
+   "year": "2026",
+   "source": "film",
+   "director": "Felipe Bustos Sierra",
+   "genre": "Belgesel",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "15:00",
+   "v": "Eye",
+   "n": "All of a Sudden",
+   "u": "https://www.eyefilm.nl/en/whats-on/all-of-a-sudden/1681074/1748219",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/all-of-a-sudden",
+   "year": "2026",
+   "source": "film",
+   "director": "of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents",
+   "genre": "Dram",
+   "language": "Japonca",
+   "origin": "Avrupa · Asya · Fransa, Japonya, Almanya, Belçika"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "15:45",
+   "v": "Lab111",
+   "n": "Summer with Monika",
+   "u": "https://www.lab111.nl/movie/summer-with-monika/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/summer-with-monika",
+   "year": "1953",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "16:00",
+   "v": "Rialto VU",
+   "n": "La Vie D'une Femme",
+   "u": "https://griffioen.vu.nl/film/la-vie-dune-femme/04-01-2027-16-00",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/la-vie-d-une-femme",
+   "year": "2026",
+   "source": "film",
+   "director": "Charline Bourgeois-Tacquet",
+   "genre": "Dram · Komedi",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 5,
+   "d": "2027-01-04",
+   "t": "16:15",
+   "v": "Springhaver",
+   "n": "Incendies",
+   "u": "https://springhaver.nl/films/incendies-2010/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/incendies",
+   "year": "2010",
+   "source": "film",
+   "director": "Denis Villeneuve",
+   "genre": "Dram · Gizem · Savaş",
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "16:20",
+   "v": "Lab111",
+   "n": "Mirror",
+   "u": "https://www.lab111.nl/movie/mirror/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/mirror",
+   "year": "1975",
+   "source": "film",
+   "director": "Andrei Tarkovsky",
+   "genre": "Dram · Tarih",
+   "language": "Rusça",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "16:30",
+   "v": "Lab111",
+   "n": "Incendies",
+   "u": "https://www.lab111.nl/movie/incendies/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/incendies",
+   "year": "2010",
+   "source": "film",
+   "director": "Denis Villeneuve",
+   "genre": "Dram · Gizem · Savaş",
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "17:00",
+   "v": "De Uitkijk",
+   "n": "Summer with Monika",
+   "u": "https://uitkijk.nl/film/summer-with-monika-1953",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/summer-with-monika",
+   "year": "1953",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Romantik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "17:45",
+   "v": "Lab111",
+   "n": "Jeanne Dielman, 23, Quai Du Commerce, 1080 Bruxelles",
+   "u": "https://www.lab111.nl/movie/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/jeanne-dielman-23-quai-du-commerce-1080-bruxelles",
+   "year": "1976",
+   "source": "film",
+   "director": "Chantal Akerman",
+   "genre": "Dram",
+   "language": "Fransızca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "17:45",
+   "v": "Rialto De Pijp",
+   "n": "Incendies",
+   "u": "https://depijp.rialtofilm.nl/en/films/incendies",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/incendies",
+   "year": "2010",
+   "source": "film",
+   "director": "Denis Villeneuve",
+   "genre": "Dram · Gizem · Savaş",
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "18:00",
+   "v": "Rialto VU",
+   "n": "Incendies",
+   "u": "https://griffioen.vu.nl/film/incendies/04-01-2027-18-00",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/incendies",
+   "year": "2010",
+   "source": "film",
+   "director": "Denis Villeneuve",
+   "genre": "Dram · Gizem · Savaş",
+   "language": "Fransızca",
+   "origin": "Kuzey Amerika · Kanada"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "18:15",
+   "v": "Eye",
+   "n": "Werckmeister Harmóniák",
+   "u": "https://www.eyefilm.nl/en/whats-on/werckmeister-harmoniak/1744568/1745076",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werckmeister-harmoniak",
+   "year": "2001",
+   "source": "film",
+   "director": "Béla Tarr",
+   "genre": "Dram",
+   "language": "Macarca",
+   "origin": "Avrupa · Macaristan, Fransa, Almanya"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "18:45",
+   "v": "Lab111",
+   "n": "The Seventh Seal",
+   "u": "https://www.lab111.nl/movie/the-seventh-seal/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/the-seventh-seal",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Fantastik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "19:00",
+   "v": "De Uitkijk",
+   "n": "In Bloom",
+   "u": "https://uitkijk.nl/film/in-bloom-2013",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/in-bloom",
+   "year": "2013",
+   "source": "film",
+   "director": "Nana Ekvtimishvili, Simon Groß",
+   "genre": "Dram",
+   "language": "Georgian",
+   "origin": "Georgië"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "19:00",
+   "v": "Eye",
+   "n": "Merlusse",
+   "u": "https://www.eyefilm.nl/en/whats-on/merlusse/1705631/1705861",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/merlusse",
+   "year": "1935",
+   "source": "film",
+   "director": "Marcel Pagnol",
+   "genre": "Dram · Komedi",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 3,
+   "d": "2027-01-04",
+   "t": "19:00",
+   "v": "Filmhuis Den Haag",
+   "n": "Wild Strawberries",
+   "u": "https://filmhuisdenhaag.nl/films/wild-strawberries-digitale-restauratie",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/wild-strawberries",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 0,
+   "d": "2027-01-04",
+   "t": "19:15",
+   "v": "LantarenVenster",
+   "n": "Het Geheim Van Hotel New York",
+   "u": "https://www.lantarenvenster.nl/programma/het-geheim-van-hotel-new-york/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/het-geheim-van-hotel-new-york",
+   "year": "2026",
+   "source": "film",
+   "director": "Boudewijn van Eijck",
+   "genre": "Belgesel",
+   "language": "Felemenkçe",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "20:30",
+   "v": "Rialto De Pijp",
+   "n": "Minotaur",
+   "u": "https://depijp.rialtofilm.nl/en/films/minotaur",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/minotaur",
+   "year": "2026",
+   "source": "film",
+   "director": "Andrei Zvyagintsev",
+   "genre": "Dram · Gerilim · Suç",
+   "language": "Fransızca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "20:45",
+   "v": "Cinecenter",
+   "n": "Violette",
+   "u": "https://cinecenter.nl/films/eng-subs-violette/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/violette",
+   "year": "2026",
+   "source": "film",
+   "director": "Jean-Pierre Jeunet",
+   "genre": "Dram",
+   "language": "Fransızca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "20:45",
+   "v": "Eye",
+   "n": "Persona",
+   "u": "https://www.eyefilm.nl/en/whats-on/persona/1646041/1740852",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/persona",
+   "year": "1966",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
+   "origin": "Avrupa · İsveç"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "20:45",
+   "v": "Studio/K",
+   "n": "La Bola Negra",
+   "u": "https://studio-k.nu/film/la-bola-negra-eng-subs/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/la-bola-negra",
+   "year": "2026",
+   "source": "film",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "genre": "Dram · Savaş",
+   "language": "İspanyolca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "21:00",
+   "v": "De Uitkijk",
+   "n": "A Heart in Winter",
+   "u": "https://uitkijk.nl/film/a-heart-in-winter-1992",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/a-heart-in-winter",
+   "year": "1992",
+   "source": "film",
+   "director": "Claude Sautet",
+   "genre": "Dram · Romantik",
+   "language": "Fransızca",
+   "origin": "Avrupa · Fransa"
+  },
+  {
+   "c": 3,
+   "d": "2027-01-04",
+   "t": "21:00",
+   "v": "Filmhuis Den Haag",
+   "n": "The Seventh Seal",
+   "u": "https://filmhuisdenhaag.nl/films/the-seventh-seal-digitale-restauratie",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/the-seventh-seal",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Fantastik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 5,
+   "d": "2027-01-04",
+   "t": "21:00",
+   "v": "Springhaver",
+   "n": "Fjord",
+   "u": "https://springhaver.nl/films/fjord/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/fjord",
+   "year": "2026",
+   "source": "film",
+   "director": "Cristian Mungiu",
+   "genre": "Dram",
+   "language": "Rumence",
+   "origin": "Avrupa · Romanya, Fransa, Norveç, Danimarka, Finlandiya"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "21:05",
+   "v": "Cinema The Pulse",
+   "n": "Minotaur",
+   "u": "https://www.cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaurenglishsubtitles",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/minotaur",
+   "year": "2026",
+   "source": "film",
+   "director": "Andrei Zvyagintsev",
+   "genre": "Dram · Gerilim · Suç",
+   "language": "Fransızca",
+   "origin": ""
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "21:15",
+   "v": "Rialto De Pijp",
+   "n": "Five Fingers of Death",
+   "u": "https://depijp.rialtofilm.nl/en/films/king-boxer-rumble-in-hong-kong",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/five-fingers-of-death",
+   "year": "1972",
+   "source": "film",
+   "director": "Jeong Chang-hwa",
+   "genre": "Dram · Aksiyon",
+   "language": "Çince",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-04",
+   "t": "21:30",
+   "v": "KINO",
+   "n": "The Seventh Seal",
+   "u": "https://kinorotterdam.nl/films/the-seventh-seal/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/the-seventh-seal",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram · Fantastik",
+   "language": "İsveççe",
+   "origin": ""
+  },
+  {
+   "c": 0,
+   "d": "2027-01-04",
+   "t": "21:30",
+   "v": "KINO",
+   "n": "Werwulf",
+   "u": "https://kinorotterdam.nl/films/werwulf/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/werwulf",
+   "year": "2026",
+   "source": "film",
+   "director": "Robert Eggers",
+   "genre": "Korku",
+   "language": "İngilizce",
+   "origin": "Avrupa · Birleşik Krallık, Amerika Birleşik Devletleri"
+  },
+  {
+   "c": 6,
+   "d": "2027-01-04",
+   "t": "21:30",
+   "v": "Lab111",
+   "n": "Wild Strawberries",
+   "u": "https://www.lab111.nl/movie/wild-strawberries/",
+   "k": "F",
+   "lang": "EN altyazı",
+   "tr": "",
+   "info": "https://www.expatcinema.com/movie/wild-strawberries",
+   "year": "1957",
+   "source": "film",
+   "director": "Ingmar Bergman",
+   "genre": "Dram",
+   "language": "İsveççe",
    "origin": "Avrupa · İsveç"
   }
  ],
  "status": {
-  "https://www.filmvandaag.nl/filmladder/198-cinerama-filmtheater-rotterdam": {
+  "https://www.theater.nl/rotterdam/de-doelen-rotterdam": {
    "ok": false,
-   "feed": "FilmVandaag",
-   "url": "https://cineramabios.nl/?main_section=today",
+   "feed": "Theater.nl",
+   "url": "https://www.dedoelen.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
@@ -8973,17 +8985,10 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.theater.nl/rotterdam/de-doelen-rotterdam": {
+  "https://www.filmvandaag.nl/filmladder/198-cinerama-filmtheater-rotterdam": {
    "ok": false,
-   "feed": "Theater.nl",
-   "url": "https://www.dedoelen.nl/nl/agenda",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.uitagendarotterdam.nl/locaties/locatie/de-doelen/": {
-   "ok": false,
-   "feed": "Uitagenda",
-   "url": "https://www.dedoelen.nl/nl/agenda",
+   "feed": "FilmVandaag",
+   "url": "https://cineramabios.nl/?main_section=today",
    "reason": "HTTP 403",
    "last": null
   },
@@ -8994,6 +8999,13 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://www.uitagendarotterdam.nl/locaties/locatie/de-doelen/": {
+   "ok": false,
+   "feed": "Uitagenda",
+   "url": "https://www.dedoelen.nl/nl/agenda",
+   "reason": "HTTP 403",
+   "last": null
+  },
   "https://denhaag.com/nl/amare": {
    "ok": false,
    "feed": "DenHaag.com",
@@ -9001,21 +9013,27 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague": {
+   "ok": false,
+   "url": "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague",
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
+  },
   "film": {
    "ok": true,
    "url": "https://www.expatcinema.com/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://comedyclubhaug.com/": {
    "ok": true,
    "url": "https://comedyclubhaug.com/shows#english",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
-  "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague": {
+  "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
    "ok": false,
-   "url": "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague",
+   "url": "https://www.knockoutcomedy.nl/comedy-club-utrecht",
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
@@ -9031,29 +9049,23 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
-   "ok": false,
-   "url": "https://www.knockoutcomedy.nl/comedy-club-utrecht",
-   "reason": "İngilizce gösteri teyit edilemedi",
-   "last": null
-  },
   "https://www.dedoelen.nl/nl/agenda": {
    "ok": false,
    "url": "https://www.dedoelen.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
+  "https://thatcomedything.com/shows": {
+   "ok": true,
+   "url": "https://thatcomedything.com/shows",
+   "reason": "",
+   "last": "2026-12-29"
+  },
   "https://comedyhuis.nl/": {
    "ok": false,
    "url": "https://comedyhuis.nl/",
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
-  },
-  "https://thatcomedything.com/shows": {
-   "ok": true,
-   "url": "https://thatcomedything.com/shows",
-   "reason": "",
-   "last": "2026-12-28"
   },
   "https://www.lantarenvenster.nl/muziek/": {
    "ok": false,
@@ -9065,13 +9077,13 @@ window.program={
    "ok": true,
    "url": "https://dokhuis.org/programma/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://bird-rotterdam.nl/agenda/": {
    "ok": true,
    "url": "https://bird-rotterdam.nl/agenda/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://www.ahoy.nl/agenda": {
    "ok": false,
@@ -9079,27 +9091,9 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.rotown.nl/agenda/": {
-   "ok": true,
-   "url": "https://www.rotown.nl/agenda/",
-   "reason": "",
-   "last": "2026-12-28"
-  },
   "https://www.maassilo.com/agenda/": {
    "ok": false,
    "url": "https://www.maassilo.com/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://www.boijmans.nl/": {
-   "ok": false,
-   "url": "https://www.boijmans.nl/",
-   "reason": "HTTP 429",
-   "last": null
-  },
-  "https://worm.org/agenda/": {
-   "ok": false,
-   "url": "https://worm.org/agenda/",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9109,29 +9103,35 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.rotown.nl/agenda/": {
+   "ok": true,
+   "url": "https://www.rotown.nl/agenda/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://worm.org/agenda/": {
+   "ok": false,
+   "url": "https://worm.org/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.boijmans.nl/": {
+   "ok": false,
+   "url": "https://www.boijmans.nl/",
+   "reason": "HTTP 429",
+   "last": null
+  },
   "https://fenix.nl/": {
    "ok": false,
    "url": "https://fenix.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://nederlandsfotomuseum.nl/": {
-   "ok": true,
-   "url": "https://nederlandsfotomuseum.nl/nu-te-zien/",
-   "reason": "",
-   "last": "2026-12-28"
-  },
   "https://www.kunstinstituutmelly.nl/": {
    "ok": true,
    "url": "https://www.kunstinstituutmelly.nl/",
    "reason": "",
-   "last": "2026-12-28"
-  },
-  "https://rotterdam.wereldmuseum.nl/": {
-   "ok": false,
-   "url": "https://rotterdam.wereldmuseum.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+   "last": "2026-12-29"
   },
   "https://chabotmuseum.nl/": {
    "ok": false,
@@ -9143,19 +9143,31 @@ window.program={
    "ok": true,
    "url": "https://kunsthal.nl/nl/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
+  },
+  "https://rotterdam.wereldmuseum.nl/": {
+   "ok": false,
+   "url": "https://rotterdam.wereldmuseum.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
   },
   "https://nieuweinstituut.nl/": {
    "ok": true,
    "url": "https://nieuweinstituut.nl/pages/now-on-display",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://theateraandeschie.nl/voorstellingen": {
    "ok": true,
    "url": "https://theateraandeschie.nl/voorstellingen",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
+  },
+  "https://www.wennekercinema.nl/": {
+   "ok": false,
+   "url": "https://www.wennekercinema.nl/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
   },
   "https://www.theaterdeveste.nl/programma": {
    "ok": false,
@@ -9163,9 +9175,9 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.wennekercinema.nl/": {
+  "https://www.popdelft.nl/podia/hal015": {
    "ok": false,
-   "url": "https://www.wennekercinema.nl/",
+   "url": "https://www.popdelft.nl/podia/hal015",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9175,22 +9187,22 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.oudeennieuwekerkdelft.nl/": {
-   "ok": true,
-   "url": "https://www.oudeennieuwekerkdelft.nl/",
-   "reason": "",
-   "last": "2026-12-28"
-  },
-  "https://www.popdelft.nl/podia/hal015": {
-   "ok": false,
-   "url": "https://www.popdelft.nl/podia/hal015",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://museum.royaldelft.com/": {
    "ok": false,
    "url": "https://museum.royaldelft.com/",
    "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.oudeennieuwekerkdelft.nl/": {
+   "ok": true,
+   "url": "https://www.oudeennieuwekerkdelft.nl/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://www.vermeerdelft.nl/": {
+   "ok": false,
+   "url": "https://www.vermeerdelft.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.amare.nl/nl/agenda": {
@@ -9199,17 +9211,23 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.vermeerdelft.nl/": {
-   "ok": false,
-   "url": "https://www.vermeerdelft.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+   "ok": true,
+   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "reason": "",
+   "last": "2026-12-29"
   },
   "https://www.museumprinsenhofdelft.nl/": {
    "ok": false,
    "url": "https://www.museumprinsenhofdelft.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
+  },
+  "https://nederlandsfotomuseum.nl/": {
+   "ok": false,
+   "url": "https://nederlandsfotomuseum.nl/nu-te-zien/",
+   "reason": "Zaman aşımı",
+   "last": "2026-12-28"
   },
   "https://www.paard.nl/agenda/": {
    "ok": false,
@@ -9228,12 +9246,6 @@ window.program={
    "url": "https://www.mauritshuis.nl/",
    "reason": "HTTP 403",
    "last": null
-  },
-  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
-   "ok": true,
-   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
-   "reason": "",
-   "last": "2026-12-28"
   },
   "https://www.musicon.nl/agenda/": {
    "ok": false,
@@ -9257,23 +9269,29 @@ window.program={
    "ok": true,
    "url": "https://www.beeldenaanzee.nl/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
+  },
+  "https://www.escherinhetpaleis.nl/": {
+   "ok": false,
+   "url": "https://www.escherinhetpaleis.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
   },
   "https://www.kunstmuseum.nl/": {
    "ok": true,
    "url": "https://www.kunstmuseum.nl/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://www.km21.nl/": {
    "ok": true,
    "url": "https://www.km21.nl/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
-  "https://www.escherinhetpaleis.nl/": {
+  "https://www.panorama-mesdag.nl/": {
    "ok": false,
-   "url": "https://www.escherinhetpaleis.nl/",
+   "url": "https://www.panorama-mesdag.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
@@ -9283,34 +9301,22 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://museumbredius.nl/": {
-   "ok": false,
-   "url": "https://museumbredius.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.voorlinden.nl/": {
    "ok": false,
    "url": "https://www.voorlinden.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.panorama-mesdag.nl/": {
-   "ok": false,
-   "url": "https://www.panorama-mesdag.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
-   "ok": false,
+   "ok": true,
    "url": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
+   "reason": "",
+   "last": "2026-12-29"
   },
-  "https://nobel.nl/agenda/": {
+  "https://museumbredius.nl/": {
    "ok": false,
-   "url": "https://nobel.nl/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://museumbredius.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.de-x.nl/": {
@@ -9318,6 +9324,12 @@ window.program={
    "url": "https://www.de-x.nl/",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
+  },
+  "https://nobel.nl/agenda/": {
+   "ok": true,
+   "url": "https://nobel.nl/agenda/",
+   "reason": "",
+   "last": "2026-12-29"
   },
   "https://www.rmo.nl/": {
    "ok": false,
@@ -9331,27 +9343,15 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
-   "ok": false,
-   "url": "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://leiden.wereldmuseum.nl/": {
    "ok": false,
    "url": "https://leiden.wereldmuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://ekko.nl/agenda/": {
+  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
    "ok": false,
-   "url": "https://ekko.nl/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://dehelling.nl/agenda/": {
-   "ok": false,
-   "url": "https://dehelling.nl/agenda/",
+   "url": "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9359,7 +9359,13 @@ window.program={
    "ok": true,
    "url": "https://www.lakenhal.nl/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
+  },
+  "https://dehelling.nl/agenda/": {
+   "ok": false,
+   "url": "https://dehelling.nl/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
   },
   "https://acu.nl/": {
    "ok": false,
@@ -9367,11 +9373,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://stadsschouwburg-utrecht.nl/agenda": {
-   "ok": true,
-   "url": "https://stadsschouwburg-utrecht.nl/agenda",
-   "reason": "",
-   "last": "2026-12-28"
+  "https://ekko.nl/agenda/": {
+   "ok": false,
+   "url": "https://ekko.nl/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
   },
   "https://www.rietveldschroderhuis.nl/": {
    "ok": false,
@@ -9385,33 +9391,39 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
+  "https://stadsschouwburg-utrecht.nl/agenda": {
+   "ok": true,
+   "url": "https://stadsschouwburg-utrecht.nl/agenda",
+   "reason": "",
+   "last": "2026-12-29"
+  },
   "https://www.muziekgebouw.nl/nl/agenda": {
    "ok": false,
    "url": "https://www.muziekgebouw.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.centraalmuseum.nl/": {
-   "ok": true,
-   "url": "https://www.centraalmuseum.nl/",
-   "reason": "",
-   "last": "2026-12-28"
-  },
   "https://www.concertgebouw.nl/concerten": {
    "ok": true,
    "url": "https://www.concertgebouw.nl/concerten",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
-  "https://www.paradiso.nl/programma": {
-   "ok": false,
-   "url": "https://www.paradiso.nl/programma",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
+  "https://www.centraalmuseum.nl/": {
+   "ok": true,
+   "url": "https://www.centraalmuseum.nl/",
+   "reason": "",
+   "last": "2026-12-29"
   },
   "https://www.bimhuis.nl/agenda/": {
    "ok": false,
    "url": "https://www.bimhuis.nl/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.paradiso.nl/programma": {
+   "ok": false,
+   "url": "https://www.paradiso.nl/programma",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9431,7 +9443,7 @@ window.program={
    "ok": true,
    "url": "https://www.afaslive.nl/agenda",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://www.ziggodome.nl/agenda": {
    "ok": false,
@@ -9463,16 +9475,16 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.stedelijk.nl/": {
-   "ok": false,
-   "url": "https://www.stedelijk.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.foam.org/": {
    "ok": false,
    "url": "https://www.foam.org/",
    "reason": "HTTP 429",
+   "last": null
+  },
+  "https://www.stedelijk.nl/": {
+   "ok": false,
+   "url": "https://www.stedelijk.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.hartmuseum.nl/": {
@@ -9499,15 +9511,15 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://amsterdam.wereldmuseum.nl/": {
-   "ok": false,
-   "url": "https://amsterdam.wereldmuseum.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.eyefilm.nl/": {
    "ok": false,
    "url": "https://www.eyefilm.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://amsterdam.wereldmuseum.nl/": {
+   "ok": false,
+   "url": "https://amsterdam.wereldmuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
@@ -9521,13 +9533,7 @@ window.program={
    "ok": true,
    "url": "https://huismarseille.nl/",
    "reason": "",
-   "last": "2026-12-28"
-  },
-  "https://www.amsterdammuseum.nl/": {
-   "ok": false,
-   "url": "https://www.amsterdammuseum.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+   "last": "2026-12-29"
   },
   "https://www.museumvanloon.nl/": {
    "ok": false,
@@ -9541,12 +9547,18 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
+  "https://www.amsterdammuseum.nl/": {
+   "ok": false,
+   "url": "https://www.amsterdammuseum.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
   "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/": {
    "ok": true,
    "feed": "Uitagenda · Workshops",
    "url": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/",
    "reason": "",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "https://sonusmag.nl/live/stad/rotterdam/": {
    "feed": "Sonus · Rotterdam",
