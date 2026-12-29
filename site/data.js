@@ -1,6 +1,6 @@
 window.program={
  "version": 2,
- "updated": "2026-12-29T12:52:12.939Z",
+ "updated": "2026-12-29T20:55:12.005Z",
  "events": [
   {
    "n": "English Open Mic",
@@ -141,26 +141,26 @@ window.program={
    "lang": "İngilizce",
    "sold": false,
    "b": "",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "t": "20:30",
    "source": "https://thatcomedything.com/shows"
   },
   {
    "tr": "",
-   "genre": "",
-   "c": 6,
-   "k": "C",
-   "v": "That Comedy Thing",
-   "place": "Café de Buurvrouw",
-   "n": "English Comedy at de Buurvrouw",
-   "u": "https://thatcomedything.com/shows",
-   "img": "https://thatcomedything.com/images/shows/cafe-de-buurvrouw-english-comedy-show-amsterdam.webp",
-   "lang": "İngilizce",
-   "sold": false,
+   "genre": "Hip-hop · Funk · R&B",
+   "c": 0,
+   "k": "M",
+   "v": "BIRD",
+   "place": "BIRD",
+   "n": "BIRD NYE: ONE LOVE",
+   "u": "https://bird-rotterdam.nl/event/bird-nye-one-love-31-12-2026/",
+   "img": "https://images.prismic.io/bird-rotterdam/vuOETbaY8Jd0XNsH_NYEBANNER.png?auto=format%2Ccompress&fit=max&w=3840",
+   "lang": "",
+   "sold": true,
    "b": "",
-   "d": "2026-12-30",
-   "t": "20:30",
-   "source": "https://thatcomedything.com/shows"
+   "d": "2026-12-31",
+   "t": "23:00",
+   "source": "https://bird-rotterdam.nl/agenda/"
   },
   {
    "n": "Forgotten Crafts – Lino Printing",
@@ -472,23 +472,6 @@ window.program={
   },
   {
    "tr": "",
-   "genre": "Hip-hop · Funk · R&B",
-   "c": 0,
-   "k": "M",
-   "v": "BIRD",
-   "place": "BIRD",
-   "n": "BIRD NYE: ONE LOVE",
-   "u": "https://bird-rotterdam.nl/event/bird-nye-one-love-31-12-2026/",
-   "img": "https://images.prismic.io/bird-rotterdam/vuOETbaY8Jd0XNsH_NYEBANNER.png?auto=format%2Ccompress&fit=max&w=3840",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-31",
-   "t": "23:00",
-   "source": "https://bird-rotterdam.nl/agenda/"
-  },
-  {
-   "tr": "",
    "genre": "Elektronik",
    "c": 0,
    "k": "M",
@@ -576,6 +559,102 @@ window.program={
    "source": "https://www.rotown.nl/agenda/"
   },
   {
+   "start": "2026-11-03",
+   "until": "2027-02-07",
+   "n": "Manual Labour",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/manual-labour/",
+   "d": "2027-01-02",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Emek ve sınıf",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
+   "start": "2026-11-03",
+   "until": "2027-02-07",
+   "n": "Manual Labour",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/manual-labour/",
+   "d": "2027-01-03",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Emek ve sınıf",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
+   "start": "2026-12-11",
+   "until": "2027-04-11",
+   "n": "Dag Nederland",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/dag-nederland/",
+   "d": "2027-01-02",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Kimlik",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
+   "start": "2026-12-11",
+   "until": "2027-04-11",
+   "n": "Dag Nederland",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/dag-nederland/",
+   "d": "2027-01-03",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Kimlik",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
+   "start": "2026-11-20",
+   "until": "2027-02-28",
+   "n": "Violette Cornelius herontdekt",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/violette-cornelius-herontdekt/",
+   "d": "2027-01-02",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Arşiv",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
+   "start": "2026-11-20",
+   "until": "2027-02-28",
+   "n": "Violette Cornelius herontdekt",
+   "u": "https://nederlandsfotomuseum.nl/nu-te-zien/violette-cornelius-herontdekt/",
+   "d": "2027-01-03",
+   "v": "Nederlands Fotomuseum",
+   "c": 0,
+   "k": "A",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Arşiv",
+   "source": "https://nederlandsfotomuseum.nl/"
+  },
+  {
    "tr": "",
    "genre": "",
    "c": 0,
@@ -588,7 +667,7 @@ window.program={
    "sold": false,
    "b": "",
    "d": "2026-12-29",
-   "t": "13:49",
+   "t": "21:52",
    "source": "https://www.kunstinstituutmelly.nl/"
   },
   {
@@ -816,228 +895,20 @@ window.program={
    "source": "https://kunsthal.nl/nl/"
   },
   {
-   "start": "2026-12-13",
-   "until": "2027-09-19",
-   "n": "Worldglimpsing. Rollenspel en het ontwerp van alternatieve werelden",
-   "u": "https://nieuweinstituut.nl/projects/worldglimpsing",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
    "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Rol yapma oyunları · Tasarım",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-12-13",
-   "until": "2027-09-19",
-   "n": "Worldglimpsing. Rollenspel en het ontwerp van alternatieve werelden",
-   "u": "https://nieuweinstituut.nl/projects/worldglimpsing",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Rol yapma oyunları · Tasarım",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-12-04",
-   "until": "2027-06-27",
-   "n": "Prix de Rome Architectuur 2026",
-   "u": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Mimari",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-12-04",
-   "until": "2027-06-27",
-   "n": "Prix de Rome Architectuur 2026",
-   "u": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Mimari",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-05-21",
-   "until": "2029-05-27",
-   "n": "Collection Gallery",
-   "u": "https://nieuweinstituut.nl/projects/collection-gallery",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Mimari · Tasarım · Dijital kültür",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-05-21",
-   "until": "2029-05-27",
-   "n": "Collection Gallery",
-   "u": "https://nieuweinstituut.nl/projects/collection-gallery",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Mimari · Tasarım · Dijital kültür",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-07-10",
-   "until": "2027-01-31",
-   "n": "SIDELINED. Ruimte voor anders samenzijn",
-   "u": "https://nieuweinstituut.nl/projects/sidelined",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Spor",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-07-10",
-   "until": "2027-01-31",
-   "n": "SIDELINED. Ruimte voor anders samenzijn",
-   "u": "https://nieuweinstituut.nl/projects/sidelined",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Spor",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2025-12-05",
-   "until": "2027-02-07",
-   "n": "Another Island",
-   "u": "https://nieuweinstituut.nl/projects/another-island",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Onder de titel Another Island presenteert onderzoeker en audiovisueel kunstenaar Janilda Bartolomeu een filminstallatie die de dromen van de Kaap",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2025-12-05",
-   "until": "2027-02-07",
-   "n": "Another Island",
-   "u": "https://nieuweinstituut.nl/projects/another-island",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Onder de titel Another Island presenteert onderzoeker en audiovisueel kunstenaar Janilda Bartolomeu een filminstallatie die de dromen van de Kaap",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2024-12-15",
-   "until": "2027-09-19",
-   "n": "Toekomstmakers!",
-   "u": "https://nieuweinstituut.nl/projects/toekomstmakers",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Oproep aan alle kinderen: kom toekomstmaken in het Nieuwe Instituut! Speciaal voor jullie staat een tentoonstelling klaar waar je heeel veeel zel",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2024-12-15",
-   "until": "2027-09-19",
-   "n": "Toekomstmakers!",
-   "u": "https://nieuweinstituut.nl/projects/toekomstmakers",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Oproep aan alle kinderen: kom toekomstmaken in het Nieuwe Instituut! Speciaal voor jullie staat een tentoonstelling klaar waar je heeel veeel zel",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-11-03",
-   "until": "2027-01-31",
-   "n": "Gebouw in beweging. Van schets tot schatkamer",
-   "u": "https://nieuweinstituut.nl/projects/gebouw-in-beweging",
-   "d": "2027-01-02",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Mimari · Tasarım",
-   "source": "https://nieuweinstituut.nl/"
-  },
-  {
-   "start": "2026-11-03",
-   "until": "2027-01-31",
-   "n": "Gebouw in beweging. Van schets tot schatkamer",
-   "u": "https://nieuweinstituut.nl/projects/gebouw-in-beweging",
-   "d": "2027-01-03",
-   "v": "Nieuwe Instituut",
-   "c": 0,
-   "k": "A",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "lang": "Normal ziyaret saatleri",
-   "b": "Tema · Fotoğraf · Mimari · Tasarım",
-   "source": "https://nieuweinstituut.nl/"
+   "genre": "",
+   "c": 1,
+   "k": "S",
+   "v": "Theater aan de Schie",
+   "place": "Theater aan de Schie",
+   "n": "SLÄPSTICK",
+   "u": "https://theateraandeschie.nl/voorstelling/slapstick-ho-ho",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "20:15",
+   "source": "https://theateraandeschie.nl/voorstellingen"
   },
   {
    "tr": "",
@@ -1054,6 +925,230 @@ window.program={
    "d": "2026-12-30",
    "t": "20:15",
    "source": "https://theateraandeschie.nl/voorstellingen"
+  },
+  {
+   "start": "2026-12-13",
+   "until": "2027-09-19",
+   "n": "Worldglimpsing. Rollenspel en het ontwerp van alternatieve werelden",
+   "u": "https://nieuweinstituut.nl/projects/worldglimpsing",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Rol yapma oyunları · Tasarım",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-12-13",
+   "until": "2027-09-19",
+   "n": "Worldglimpsing. Rollenspel en het ontwerp van alternatieve werelden",
+   "u": "https://nieuweinstituut.nl/projects/worldglimpsing",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Rol yapma oyunları · Tasarım",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-12-04",
+   "until": "2027-06-27",
+   "n": "Prix de Rome Architectuur 2026",
+   "u": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Mimari",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-12-04",
+   "until": "2027-06-27",
+   "n": "Prix de Rome Architectuur 2026",
+   "u": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Mimari",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-05-21",
+   "until": "2029-05-27",
+   "n": "Collection Gallery",
+   "u": "https://nieuweinstituut.nl/projects/collection-gallery",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Mimari · Tasarım · Dijital kültür",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-05-21",
+   "until": "2029-05-27",
+   "n": "Collection Gallery",
+   "u": "https://nieuweinstituut.nl/projects/collection-gallery",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Mimari · Tasarım · Dijital kültür",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-07-10",
+   "until": "2027-01-31",
+   "n": "SIDELINED. Ruimte voor anders samenzijn",
+   "u": "https://nieuweinstituut.nl/projects/sidelined",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Spor",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-07-10",
+   "until": "2027-01-31",
+   "n": "SIDELINED. Ruimte voor anders samenzijn",
+   "u": "https://nieuweinstituut.nl/projects/sidelined",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Spor",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2025-12-05",
+   "until": "2027-02-07",
+   "n": "Another Island",
+   "u": "https://nieuweinstituut.nl/projects/another-island",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Onder de titel Another Island presenteert onderzoeker en audiovisueel kunstenaar Janilda Bartolomeu een filminstallatie die de dromen van de Kaap",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2025-12-05",
+   "until": "2027-02-07",
+   "n": "Another Island",
+   "u": "https://nieuweinstituut.nl/projects/another-island",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Onder de titel Another Island presenteert onderzoeker en audiovisueel kunstenaar Janilda Bartolomeu een filminstallatie die de dromen van de Kaap",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2024-12-15",
+   "until": "2027-09-19",
+   "n": "Toekomstmakers!",
+   "u": "https://nieuweinstituut.nl/projects/toekomstmakers",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Oproep aan alle kinderen: kom toekomstmaken in het Nieuwe Instituut! Speciaal voor jullie staat een tentoonstelling klaar waar je heeel veeel zel",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2024-12-15",
+   "until": "2027-09-19",
+   "n": "Toekomstmakers!",
+   "u": "https://nieuweinstituut.nl/projects/toekomstmakers",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Oproep aan alle kinderen: kom toekomstmaken in het Nieuwe Instituut! Speciaal voor jullie staat een tentoonstelling klaar waar je heeel veeel zel",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-11-03",
+   "until": "2027-01-31",
+   "n": "Gebouw in beweging. Van schets tot schatkamer",
+   "u": "https://nieuweinstituut.nl/projects/gebouw-in-beweging",
+   "d": "2027-01-02",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Mimari · Tasarım",
+   "source": "https://nieuweinstituut.nl/"
+  },
+  {
+   "start": "2026-11-03",
+   "until": "2027-01-31",
+   "n": "Gebouw in beweging. Van schets tot schatkamer",
+   "u": "https://nieuweinstituut.nl/projects/gebouw-in-beweging",
+   "d": "2027-01-03",
+   "v": "Nieuwe Instituut",
+   "c": 0,
+   "k": "A",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "lang": "Normal ziyaret saatleri",
+   "b": "Tema · Fotoğraf · Mimari · Tasarım",
+   "source": "https://nieuweinstituut.nl/"
   },
   {
    "tr": "",
@@ -1216,134 +1311,6 @@ window.program={
    "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
   },
   {
-   "start": "2026-06-27",
-   "until": "2027-01-10",
-   "n": "Rui Chafes X Alberto Giacometti",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-01-10",
-   "n": "Rui Chafes X Alberto Giacometti",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-11-04",
-   "until": "2027-01-10",
-   "n": "Laura Dzelzytė",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Göç · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-11-04",
-   "until": "2027-01-10",
-   "n": "Laura Dzelzytė",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Göç · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-10-31",
-   "until": "2027-04-11",
-   "n": "Jakob Grosse-Ophoff",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-10-31",
-   "until": "2027-04-11",
-   "n": "Jakob Grosse-Ophoff",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-10-01",
-   "n": "Telcs en zijn leerling Brinkgreve",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-10-01",
-   "n": "Telcs en zijn leerling Brinkgreve",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
    "start": "2026-07-04",
    "until": "2027-01-03",
    "n": "Reflections on Fashion",
@@ -1502,6 +1469,151 @@ window.program={
    "b": "Tema · Resim · Fotoğraf · Portre",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.km21.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-01-10",
+   "n": "Rui Chafes X Alberto Giacometti",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-01-10",
+   "n": "Rui Chafes X Alberto Giacometti",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel · Enstalasyon",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-11-04",
+   "until": "2027-01-10",
+   "n": "Laura Dzelzytė",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Göç · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-11-04",
+   "until": "2027-01-10",
+   "n": "Laura Dzelzytė",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Göç · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-10-31",
+   "until": "2027-04-11",
+   "n": "Jakob Grosse-Ophoff",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-10-31",
+   "until": "2027-04-11",
+   "n": "Jakob Grosse-Ophoff",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-10-01",
+   "n": "Telcs en zijn leerling Brinkgreve",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "start": "2026-06-27",
+   "until": "2027-10-01",
+   "n": "Telcs en zijn leerling Brinkgreve",
+   "c": 3,
+   "v": "Beelden aan Zee",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
+   "t": "10:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Heykel",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.beeldenaanzee.nl/"
+  },
+  {
+   "tr": "",
+   "genre": "Pop · Koro",
+   "c": 4,
+   "k": "M",
+   "v": "Nobel",
+   "place": "Nobel",
+   "n": "STILL ROCKIN'!",
+   "u": "https://nobel.nl/agenda/still-rockin-07-mar-2027",
+   "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/Still%20Rockin%27%204-3.png.webp?itok=fyZ0dp43",
+   "lang": "",
+   "sold": false,
+   "b": "",
+   "d": "2026-12-29",
+   "t": "10:14",
+   "source": "https://nobel.nl/agenda/"
   },
   {
    "tr": "",
@@ -1536,23 +1648,6 @@ window.program={
    "source": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda"
   },
   {
-   "tr": "",
-   "genre": "Pop · Koro",
-   "c": 4,
-   "k": "M",
-   "v": "Nobel",
-   "place": "Nobel",
-   "n": "STILL ROCKIN'!",
-   "u": "https://nobel.nl/agenda/still-rockin-07-mar-2027",
-   "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/Still%20Rockin%27%204-3.png.webp?itok=fyZ0dp43",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "10:14",
-   "source": "https://nobel.nl/agenda/"
-  },
-  {
    "start": "2026-09-26",
    "until": "2027-03-29",
    "n": "Tuin der lusten – De zeventiende eeuw in bloei",
@@ -1615,22 +1710,6 @@ window.program={
    "b": "Tema · Resim",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.lakenhal.nl/"
-  },
-  {
-   "tr": "",
-   "genre": "",
-   "c": 5,
-   "k": "S",
-   "v": "Stadsschouwburg Utrecht",
-   "place": "Stadsschouwburg Utrecht",
-   "n": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
-   "u": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx",
-   "lang": "",
-   "sold": false,
-   "b": "Kabare",
-   "d": "2026-12-29",
-   "t": "20:00",
-   "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
    "tr": "",
@@ -1775,40 +1854,6 @@ window.program={
    "d": "2027-01-03",
    "t": "19:00",
    "source": "https://stadsschouwburg-utrecht.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Familieconcert: De Wonderhoorn (5+)",
-   "u": "https://www.concertgebouw.nl/concerten/45840312-familieconcert-de-wonderhoorn-5",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "13:30",
-   "source": "https://www.concertgebouw.nl/concerten"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Familieconcert: De Wonderhoorn (5+)",
-   "u": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/De-Wonderhoorn-c-Caroline-Ellerbeck-illustratie.png?stamp=2606041318&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "15:30",
-   "source": "https://www.concertgebouw.nl/concerten"
   },
   {
    "tr": "",
@@ -2036,40 +2081,6 @@ window.program={
    "lang": "",
    "sold": true,
    "b": "",
-   "d": "2026-12-29",
-   "t": "13:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 16:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-29",
-   "t": "16:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 13:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
    "d": "2026-12-30",
    "t": "13:00",
    "source": "https://www.afaslive.nl/agenda"
@@ -2398,51 +2409,6 @@ window.program={
    "v": "Kunsthal Rotterdam",
    "d": "2027-01-03",
    "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Workshop - Blikvangers",
-   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
-   "c": 0,
-   "v": "Museum Rotterdam Het Steiger",
-   "d": "2026-12-29",
-   "t": "13:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Workshop - Blikvangers",
-   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
-   "c": 0,
-   "v": "Museum Rotterdam Het Steiger",
-   "d": "2026-12-31",
-   "t": "13:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Workshop - Blikvangers",
-   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
-   "c": 0,
-   "v": "Museum Rotterdam Het Steiger",
-   "d": "2027-01-02",
-   "t": "13:00",
    "k": "W",
    "tr": "",
    "genre": "",
@@ -2557,6 +2523,51 @@ window.program={
    "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
   },
   {
+   "n": "Workshop - Blikvangers",
+   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
+   "c": 0,
+   "v": "Museum Rotterdam Het Steiger",
+   "d": "2026-12-29",
+   "t": "13:00",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
+   "n": "Workshop - Blikvangers",
+   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
+   "c": 0,
+   "v": "Museum Rotterdam Het Steiger",
+   "d": "2026-12-31",
+   "t": "13:00",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
+   "n": "Workshop - Blikvangers",
+   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-blikvangers/",
+   "c": 0,
+   "v": "Museum Rotterdam Het Steiger",
+   "d": "2027-01-02",
+   "t": "13:00",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
    "n": "DoeJeDingDonderdag",
    "u": "https://www.uitagendarotterdam.nl/agenda/doejedingdonderdag/",
    "c": 0,
@@ -2615,21 +2626,6 @@ window.program={
    "lang": "",
    "via": "Uitagenda · Workshops",
    "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Boksworkshop | Queer Gym (6+)",
-   "v": "Studio de Bakkerij",
-   "c": 0,
-   "u": "https://showradar.nl/theater/boksworkshop-queer-gym-6-plus-studio-de-bakkerij-2026-12-29",
-   "t": "10:30",
-   "d": "2026-12-29",
-   "k": "W",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/rotterdam",
-   "via": "ShowRadar"
   },
   {
    "n": "Stapelgek l Valentijn Productiehuis (4+)",
@@ -3187,6 +3183,21 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "Essentia - Een vrouwencirkel in beweging",
+   "v": "Het Zeeheldentheater",
+   "c": 3,
+   "u": "https://showradar.nl/theater/essentia-een-vrouwencirkel-in-beweging-het-zeeheldentheater-2027-01-02",
+   "t": "10:00",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/den-haag",
+   "via": "ShowRadar"
+  },
+  {
    "n": "Rachmaninoff – Russische passie voor twee piano’s",
    "v": "Nieuwe Kerk Den Haag",
    "c": 3,
@@ -3566,6 +3577,21 @@ window.program={
    "v": "Theater Kikker",
    "c": 5,
    "u": "https://showradar.nl/theater/de-dolle-koster-van-de-domtoren-theater-kikker-2026-12-29",
+   "t": "20:00",
+   "d": "2026-12-29",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
+   "v": "Stadsschouwburg Utrecht",
+   "c": 5,
+   "u": "https://showradar.nl/theater/de-nogal-hyperbijzondere-oudejaars-improvisatie-extravaganza-2026-stadsschouwburg-utrecht-2026-12-29",
    "t": "20:00",
    "d": "2026-12-29",
    "k": "S",
@@ -4297,6 +4323,81 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "2027 Reset",
+   "v": "dB’s",
+   "c": 5,
+   "u": "https://showradar.nl/concert/2027-reset-dbs-2027-01-03",
+   "t": "16:00",
+   "d": "2027-01-03",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Eetcafé",
+   "v": "Café Averechts",
+   "c": 5,
+   "u": "https://showradar.nl/evenement/eetcafe-cafe-averechts-2027-01-03",
+   "t": "18:00",
+   "d": "2027-01-03",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "The Barricade",
+   "v": "ACU",
+   "c": 5,
+   "u": "https://showradar.nl/evenement/the-barricade-acu-2027-01-03",
+   "t": "19:00",
+   "d": "2027-01-03",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Tranny Jackass",
+   "v": "ACU",
+   "c": 5,
+   "u": "https://showradar.nl/evenement/tranny-jackass-acu-2027-01-03",
+   "t": "20:30",
+   "d": "2027-01-03",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Kinderen voor Kinderen 13:00",
+   "v": "AFAS Live",
+   "c": 6,
+   "u": "https://showradar.nl/concert/kinderen-voor-kinderen-13-00-afas-live-2026-12-29",
+   "t": "13:00",
+   "d": "2026-12-29",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
    "n": "Zeezucht",
    "v": "CC Amstel",
    "c": 6,
@@ -4368,6 +4469,21 @@ window.program={
    "lang": "",
    "sold": true,
    "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Kinderen voor Kinderen 16:00",
+   "v": "AFAS Live",
+   "c": 6,
+   "u": "https://showradar.nl/concert/kinderen-voor-kinderen-16-00-afas-live-2026-12-29",
+   "t": "16:00",
+   "d": "2026-12-29",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Tür belirtilmemiş",
    "source": "https://showradar.nl/agenda/amsterdam",
    "via": "ShowRadar"
   },
@@ -4977,6 +5093,246 @@ window.program={
    "c": 6,
    "u": "https://showradar.nl/evenement/oud-en-nieuw-2026-pllek-2026-12-31",
    "t": "18:30",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "HNDRD FataMorganisch",
+   "v": "Toekomstmuziek",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/hndrd-fatamorganisch-toekomstmuziek-2026-12-31",
+   "t": "19:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "New Year's Eve Party ★ Tropical Mezquerade",
+   "v": "Mezrab",
+   "c": 6,
+   "u": "https://showradar.nl/theater/new-years-eve-party-tropical-mezquerade-mezrab-2026-12-31",
+   "t": "20:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "TAFKAMP invites Deetron pres. Soulmate, Decka, Lamique",
+   "v": "BRET",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/tafkamp-invites-deetron-pres-soulmate-decka-lamique-bret-2026-12-31",
+   "t": "20:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Live Shows to be announced",
+   "v": "The Waterhole",
+   "c": 6,
+   "u": "https://showradar.nl/evenement/live-shows-to-be-announced-the-waterhole-2026-12-31",
+   "t": "20:30",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "De beurskrach van 2027",
+   "v": "De Nieuwe Anita",
+   "c": 6,
+   "u": "https://showradar.nl/evenement/de-beurskrach-van-2027-de-nieuwe-anita-2026-12-31",
+   "t": "21:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "NYE 2026-2027",
+   "v": "Escape",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/nye-2026-2027-escape-2026-12-31",
+   "t": "21:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Oud & Nieuw op De Kring",
+   "v": "De Kring",
+   "c": 6,
+   "u": "https://showradar.nl/concert/oud-en-nieuw-op-de-kring-2026-12-31",
+   "t": "21:00",
+   "d": "2026-12-31",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Palet × Lofi • New Year’s Eve",
+   "v": "Lofi",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/palet-lofi-new-years-eve-2026-12-31",
+   "t": "21:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "We All Love 90's 00's 10's",
+   "v": "Panama",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/we-all-love-90s-00s-10s-panama-2026-12-31",
+   "t": "21:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "CLUB John Doe PRESENTS: DMS1N3RGY INVITES: NEW YEAR'S EVE 2026 - HARD TECHNO RAVE",
+   "v": "Club John Doe",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/club-john-doe-presents-dms1n3rgy-invites-new-years-eve-2026-hard-techno-rave-2026-12-31",
+   "t": "21:30",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Amsterdam's Biggest Indoor New Year's Eve Festival",
+   "v": "Q-factory",
+   "c": 6,
+   "u": "https://showradar.nl/concert/amsterdams-biggest-indoor-new-years-eve-festival-q-factory-2026-12-31",
+   "t": "22:00",
+   "d": "2026-12-31",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Encore New Years Eve 2026",
+   "v": "Melkweg",
+   "c": 6,
+   "u": "https://showradar.nl/concert/encore-new-years-eve-2026-melkweg-2026-12-31",
+   "t": "22:00",
+   "d": "2026-12-31",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Elektronik",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Fiesta Macumba New Year's eve Xl Edition",
+   "v": "Warehouse Elementenstraat",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/fiesta-macumba-new-years-eve-xl-edition-warehouse-elementenstraat-2026-12-31",
+   "t": "22:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Gashouder presents: New Year",
+   "v": "Westergas",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/gashouder-presents-new-year-westergas-2026-12-31",
+   "t": "22:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Happy Feelings NYE Amsterdam - THE OTHER SIDE W/ Mr. Belt & Wezol & More",
+   "v": "THE OTHER SIDE",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/happy-feelings-nye-amsterdam-the-other-side-w-mr-belt-en-wezol-en-more-2026-12-31",
+   "t": "22:00",
+   "d": "2026-12-31",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Madam by Night: NYE 2026/2027",
+   "v": "Shelter",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/madam-by-night-nye-2026-2027-shelter-2026-12-31",
+   "t": "22:00",
    "d": "2026-12-31",
    "k": "S",
    "tr": "",
@@ -6854,7 +7210,7 @@ window.program={
    "director": "Béla Tarr",
    "genre": "Dram",
    "language": "Macarca",
-   "origin": ""
+   "origin": "Avrupa · Macaristan, Almanya, İsviçre"
   },
   {
    "c": 5,
@@ -8964,9 +9320,9 @@ window.program={
   }
  ],
  "status": {
-  "https://www.theater.nl/rotterdam/de-doelen-rotterdam": {
+  "https://www.uitagendarotterdam.nl/agenda/nieuwjaarsconcert/": {
    "ok": false,
-   "feed": "Theater.nl",
+   "feed": "Uitagenda · Nieuwjaarsconcert",
    "url": "https://www.dedoelen.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
@@ -8978,24 +9334,10 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.uitagendarotterdam.nl/agenda/nieuwjaarsconcert/": {
-   "ok": false,
-   "feed": "Uitagenda · Nieuwjaarsconcert",
-   "url": "https://www.dedoelen.nl/nl/agenda",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.filmvandaag.nl/filmladder/198-cinerama-filmtheater-rotterdam": {
-   "ok": false,
-   "feed": "FilmVandaag",
-   "url": "https://cineramabios.nl/?main_section=today",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.theater.nl/den-haag/amare": {
+  "https://www.theater.nl/rotterdam/de-doelen-rotterdam": {
    "ok": false,
    "feed": "Theater.nl",
-   "url": "https://www.amare.nl/nl/agenda",
+   "url": "https://www.dedoelen.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
@@ -9006,10 +9348,24 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://www.theater.nl/den-haag/amare": {
+   "ok": false,
+   "feed": "Theater.nl",
+   "url": "https://www.amare.nl/nl/agenda",
+   "reason": "HTTP 403",
+   "last": null
+  },
   "https://denhaag.com/nl/amare": {
    "ok": false,
    "feed": "DenHaag.com",
    "url": "https://www.amare.nl/nl/agenda",
+   "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.filmvandaag.nl/filmladder/198-cinerama-filmtheater-rotterdam": {
+   "ok": false,
+   "feed": "FilmVandaag",
+   "url": "https://cineramabios.nl/?main_section=today",
    "reason": "HTTP 403",
    "last": null
   },
@@ -9025,6 +9381,12 @@ window.program={
    "reason": "",
    "last": "2026-12-29"
   },
+  "https://www.comedyclubdeburcht.nl/": {
+   "ok": false,
+   "url": "https://www.comedyclubdeburcht.nl/",
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
+  },
   "https://comedyclubhaug.com/": {
    "ok": true,
    "url": "https://comedyclubhaug.com/shows#english",
@@ -9034,12 +9396,6 @@ window.program={
   "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
    "ok": false,
    "url": "https://www.knockoutcomedy.nl/comedy-club-utrecht",
-   "reason": "İngilizce gösteri teyit edilemedi",
-   "last": null
-  },
-  "https://www.comedyclubdeburcht.nl/": {
-   "ok": false,
-   "url": "https://www.comedyclubdeburcht.nl/",
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
@@ -9055,12 +9411,6 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://thatcomedything.com/shows": {
-   "ok": true,
-   "url": "https://thatcomedything.com/shows",
-   "reason": "",
-   "last": "2026-12-29"
-  },
   "https://comedyhuis.nl/": {
    "ok": false,
    "url": "https://comedyhuis.nl/",
@@ -9073,15 +9423,21 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://dokhuis.org": {
+  "https://thatcomedything.com/shows": {
    "ok": true,
-   "url": "https://dokhuis.org/programma/",
+   "url": "https://thatcomedything.com/shows",
    "reason": "",
    "last": "2026-12-29"
   },
   "https://bird-rotterdam.nl/agenda/": {
    "ok": true,
    "url": "https://bird-rotterdam.nl/agenda/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://dokhuis.org": {
+   "ok": true,
+   "url": "https://dokhuis.org/programma/",
    "reason": "",
    "last": "2026-12-29"
   },
@@ -9094,12 +9450,6 @@ window.program={
   "https://www.maassilo.com/agenda/": {
    "ok": false,
    "url": "https://www.maassilo.com/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://annabel.nu/agenda/": {
-   "ok": false,
-   "url": "https://annabel.nu/agenda/",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9121,17 +9471,35 @@ window.program={
    "reason": "HTTP 429",
    "last": null
   },
+  "https://annabel.nu/agenda/": {
+   "ok": false,
+   "url": "https://annabel.nu/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://fenix.nl/": {
    "ok": false,
    "url": "https://fenix.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
+  "https://nederlandsfotomuseum.nl/": {
+   "ok": true,
+   "url": "https://nederlandsfotomuseum.nl/nu-te-zien/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
   "https://www.kunstinstituutmelly.nl/": {
    "ok": true,
    "url": "https://www.kunstinstituutmelly.nl/",
    "reason": "",
    "last": "2026-12-29"
+  },
+  "https://rotterdam.wereldmuseum.nl/": {
+   "ok": false,
+   "url": "https://rotterdam.wereldmuseum.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
   },
   "https://chabotmuseum.nl/": {
    "ok": false,
@@ -9145,21 +9513,21 @@ window.program={
    "reason": "",
    "last": "2026-12-29"
   },
-  "https://rotterdam.wereldmuseum.nl/": {
+  "https://theateraandeschie.nl/voorstellingen": {
+   "ok": true,
+   "url": "https://theateraandeschie.nl/voorstellingen",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://www.theaterdeveste.nl/programma": {
    "ok": false,
-   "url": "https://rotterdam.wereldmuseum.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "url": "https://www.theaterdeveste.nl/programma",
+   "reason": "HTTP 403",
    "last": null
   },
   "https://nieuweinstituut.nl/": {
    "ok": true,
    "url": "https://nieuweinstituut.nl/pages/now-on-display",
-   "reason": "",
-   "last": "2026-12-29"
-  },
-  "https://theateraandeschie.nl/voorstellingen": {
-   "ok": true,
-   "url": "https://theateraandeschie.nl/voorstellingen",
    "reason": "",
    "last": "2026-12-29"
   },
@@ -9169,9 +9537,15 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.theaterdeveste.nl/programma": {
+  "https://www.oudeennieuwekerkdelft.nl/": {
+   "ok": true,
+   "url": "https://www.oudeennieuwekerkdelft.nl/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://museum.royaldelft.com/": {
    "ok": false,
-   "url": "https://www.theaterdeveste.nl/programma",
+   "url": "https://museum.royaldelft.com/",
    "reason": "HTTP 403",
    "last": null
   },
@@ -9187,17 +9561,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://museum.royaldelft.com/": {
+  "https://www.amare.nl/nl/agenda": {
    "ok": false,
-   "url": "https://museum.royaldelft.com/",
+   "url": "https://www.amare.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
-  },
-  "https://www.oudeennieuwekerkdelft.nl/": {
-   "ok": true,
-   "url": "https://www.oudeennieuwekerkdelft.nl/",
-   "reason": "",
-   "last": "2026-12-29"
   },
   "https://www.vermeerdelft.nl/": {
    "ok": false,
@@ -9205,29 +9573,11 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.amare.nl/nl/agenda": {
-   "ok": false,
-   "url": "https://www.amare.nl/nl/agenda",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
-   "ok": true,
-   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
-   "reason": "",
-   "last": "2026-12-29"
-  },
   "https://www.museumprinsenhofdelft.nl/": {
    "ok": false,
    "url": "https://www.museumprinsenhofdelft.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
-  },
-  "https://nederlandsfotomuseum.nl/": {
-   "ok": false,
-   "url": "https://nederlandsfotomuseum.nl/nu-te-zien/",
-   "reason": "Zaman aşımı",
-   "last": "2026-12-28"
   },
   "https://www.paard.nl/agenda/": {
    "ok": false,
@@ -9247,6 +9597,12 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+   "ok": true,
+   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
   "https://www.musicon.nl/agenda/": {
    "ok": false,
    "url": "https://www.musicon.nl/agenda/",
@@ -9265,12 +9621,6 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.beeldenaanzee.nl/": {
-   "ok": true,
-   "url": "https://www.beeldenaanzee.nl/",
-   "reason": "",
-   "last": "2026-12-29"
-  },
   "https://www.escherinhetpaleis.nl/": {
    "ok": false,
    "url": "https://www.escherinhetpaleis.nl/",
@@ -9286,6 +9636,12 @@ window.program={
   "https://www.km21.nl/": {
    "ok": true,
    "url": "https://www.km21.nl/",
+   "reason": "",
+   "last": "2026-12-29"
+  },
+  "https://www.beeldenaanzee.nl/": {
+   "ok": true,
+   "url": "https://www.beeldenaanzee.nl/",
    "reason": "",
    "last": "2026-12-29"
   },
@@ -9307,17 +9663,11 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
+  "https://nobel.nl/agenda/": {
    "ok": true,
-   "url": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda",
+   "url": "https://nobel.nl/agenda/",
    "reason": "",
    "last": "2026-12-29"
-  },
-  "https://museumbredius.nl/": {
-   "ok": false,
-   "url": "https://museumbredius.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
   },
   "https://www.de-x.nl/": {
    "ok": false,
@@ -9325,23 +9675,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://nobel.nl/agenda/": {
+  "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda": {
    "ok": true,
-   "url": "https://nobel.nl/agenda/",
+   "url": "https://www.leidseschouwburg-stadsgehoorzaal.nl/agenda",
    "reason": "",
    "last": "2026-12-29"
-  },
-  "https://www.rmo.nl/": {
-   "ok": false,
-   "url": "https://www.rmo.nl/",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.tivolivredenburg.nl/agenda/": {
-   "ok": false,
-   "url": "https://www.tivolivredenburg.nl/agenda/",
-   "reason": "HTTP 403",
-   "last": null
   },
   "https://leiden.wereldmuseum.nl/": {
    "ok": false,
@@ -9353,6 +9691,18 @@ window.program={
    "ok": false,
    "url": "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus",
    "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.rmo.nl/": {
+   "ok": false,
+   "url": "https://www.rmo.nl/",
+   "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.tivolivredenburg.nl/agenda/": {
+   "ok": false,
+   "url": "https://www.tivolivredenburg.nl/agenda/",
+   "reason": "HTTP 403",
    "last": null
   },
   "https://www.lakenhal.nl/": {
@@ -9379,11 +9729,11 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.rietveldschroderhuis.nl/": {
-   "ok": false,
-   "url": "https://www.rietveldschroderhuis.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+  "https://stadsschouwburg-utrecht.nl/agenda": {
+   "ok": true,
+   "url": "https://stadsschouwburg-utrecht.nl/agenda",
+   "reason": "",
+   "last": "2026-12-29"
   },
   "https://www.catharijneconvent.nl/": {
    "ok": false,
@@ -9391,11 +9741,11 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://stadsschouwburg-utrecht.nl/agenda": {
-   "ok": true,
-   "url": "https://stadsschouwburg-utrecht.nl/agenda",
-   "reason": "",
-   "last": "2026-12-29"
+  "https://www.rietveldschroderhuis.nl/": {
+   "ok": false,
+   "url": "https://www.rietveldschroderhuis.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
   },
   "https://www.muziekgebouw.nl/nl/agenda": {
    "ok": false,
@@ -9421,6 +9771,12 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.melkweg.nl/nl/agenda/": {
+   "ok": false,
+   "url": "https://www.melkweg.nl/nl/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.paradiso.nl/programma": {
    "ok": false,
    "url": "https://www.paradiso.nl/programma",
@@ -9433,10 +9789,10 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.melkweg.nl/nl/agenda/": {
+  "https://museumbredius.nl/": {
    "ok": false,
-   "url": "https://www.melkweg.nl/nl/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://museumbredius.nl/",
+   "reason": "Zaman aşımı",
    "last": null
   },
   "https://www.afaslive.nl/agenda": {
@@ -9493,12 +9849,6 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.p60.nl/agenda": {
-   "ok": false,
-   "url": "https://www.p60.nl/agenda",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://straatmuseum.com/": {
    "ok": false,
    "url": "https://straatmuseum.com/",
@@ -9509,6 +9859,18 @@ window.program={
    "ok": false,
    "url": "https://www.mocomuseum.com/",
    "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.p60.nl/agenda": {
+   "ok": false,
+   "url": "https://www.p60.nl/agenda",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.rembrandthuis.nl/": {
+   "ok": false,
+   "url": "https://www.rembrandthuis.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.eyefilm.nl/": {
@@ -9522,18 +9884,6 @@ window.program={
    "url": "https://amsterdam.wereldmuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
-  },
-  "https://www.rembrandthuis.nl/": {
-   "ok": false,
-   "url": "https://www.rembrandthuis.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://huismarseille.nl/": {
-   "ok": true,
-   "url": "https://huismarseille.nl/",
-   "reason": "",
-   "last": "2026-12-29"
   },
   "https://www.museumvanloon.nl/": {
    "ok": false,
@@ -9552,6 +9902,12 @@ window.program={
    "url": "https://www.amsterdammuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
+  },
+  "https://huismarseille.nl/": {
+   "ok": true,
+   "url": "https://huismarseille.nl/",
+   "reason": "",
+   "last": "2026-12-29"
   },
   "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/": {
    "ok": true,
