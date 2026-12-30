@@ -1,7 +1,24 @@
 window.program={
  "version": 2,
- "updated": "2026-12-30T12:02:37.635Z",
+ "updated": "2026-12-30T20:22:45.654Z",
  "events": [
+  {
+   "tr": "",
+   "genre": "",
+   "c": 6,
+   "k": "C",
+   "v": "That Comedy Thing",
+   "place": "Café de Buurvrouw",
+   "n": "English Comedy at de Buurvrouw",
+   "u": "https://thatcomedything.com/shows",
+   "img": "https://thatcomedything.com/images/shows/cafe-de-buurvrouw-english-comedy-show-amsterdam.webp",
+   "lang": "İngilizce",
+   "sold": false,
+   "b": "",
+   "d": "2027-01-05",
+   "t": "20:00",
+   "source": "https://thatcomedything.com/shows"
+  },
   {
    "n": "English Open Mic",
    "u": "https://comedyclubhaug.com/shows/english-open-mic-111724590",
@@ -130,40 +147,6 @@ window.program={
   },
   {
    "tr": "",
-   "genre": "",
-   "c": 6,
-   "k": "C",
-   "v": "That Comedy Thing",
-   "place": "Café de Buurvrouw",
-   "n": "English Comedy at de Buurvrouw",
-   "u": "https://thatcomedything.com/shows",
-   "img": "https://thatcomedything.com/images/shows/cafe-de-buurvrouw-english-comedy-show-amsterdam.webp",
-   "lang": "İngilizce",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "20:30",
-   "source": "https://thatcomedything.com/shows"
-  },
-  {
-   "tr": "",
-   "genre": "",
-   "c": 6,
-   "k": "C",
-   "v": "That Comedy Thing",
-   "place": "Café de Buurvrouw",
-   "n": "English Comedy at de Buurvrouw",
-   "u": "https://thatcomedything.com/shows",
-   "img": "https://thatcomedything.com/images/shows/cafe-de-buurvrouw-english-comedy-show-amsterdam.webp",
-   "lang": "İngilizce",
-   "sold": false,
-   "b": "",
-   "d": "2027-01-05",
-   "t": "20:00",
-   "source": "https://thatcomedything.com/shows"
-  },
-  {
-   "tr": "",
    "genre": "Hip-hop · Funk · R&B",
    "c": 0,
    "k": "M",
@@ -180,342 +163,6 @@ window.program={
    "source": "https://bird-rotterdam.nl/agenda/"
   },
   {
-   "n": "Forgotten Crafts – Lino Printing",
-   "u": "https://dokhuis.org/programma/forgotten-crafts-lino-printing-2/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-05",
-   "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Stichting Mano x Dokhuis: Textile Repair Café",
-   "u": "https://dokhuis.org/programma/stichting-mano-x-dokhuis-textile-repair-cafe-23/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-06",
-   "t": "13:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Kinder Wijkatelier – Knuffel monster!",
-   "u": "https://dokhuis.org/programma/kinder-wijkatelier-knuffel-monster/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-06",
-   "t": "15:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé voor jongeren",
-   "u": "https://dokhuis.org/programma/taalcafe-voor-jongeren/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-06",
-   "t": "18:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé",
-   "u": "https://dokhuis.org/programma/taalcafe-34/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-06",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Social Made – Creatief verbinden in Rotterdam",
-   "u": "https://dokhuis.org/programma/social-made/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-08",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Forgotten Crafts – Lino Printing",
-   "u": "https://dokhuis.org/programma/forgotten-crafts-lino-printing-3/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-12",
-   "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Prompt Café – AI RT Sessie 1",
-   "u": "https://dokhuis.org/programma/prompt-cafe/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-12",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Stichting Mano x Dokhuis: Textile Repair Café",
-   "u": "https://dokhuis.org/programma/stichting-mano-x-dokhuis-textile-repair-cafe-24/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-13",
-   "t": "13:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Kinder Wijkatelier – Kijkdoos: Een wereld om in weg te kruipen",
-   "u": "https://dokhuis.org/programma/kinder-wijkatelier-kijkdoos-een-wereld-om-in-weg-te-kruipen/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-13",
-   "t": "15:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé voor jongeren",
-   "u": "https://dokhuis.org/programma/taalcafe-voor-jongeren-2/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-13",
-   "t": "18:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé",
-   "u": "https://dokhuis.org/programma/taalcafe-35/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-13",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Forgotten Crafts – Lino Printing",
-   "u": "https://dokhuis.org/programma/forgotten-crafts-lino-printing-4/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-19",
-   "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Prompt Café – AI RT Sessie 2",
-   "u": "https://dokhuis.org/programma/prompt-cafe-ai-rt-sessie-2/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-19",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Stichting Mano x Dokhuis: Textile Repair Café",
-   "u": "https://dokhuis.org/programma/stichting-mano-x-dokhuis-textile-repair-cafe-25/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-20",
-   "t": "13:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Kinder Wijkatelier – Dream Zine: Hibernation",
-   "u": "https://dokhuis.org/programma/kinder-wijkatelier-dream-zine-hibernation/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-20",
-   "t": "15:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "NIVOZ Masterclass Sense of Belonging: Door de ogen van de ander",
-   "u": "https://dokhuis.org/programma/nivoz-masterclass-sense-of-belonging-door-de-ogen-van-de-ander/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-20",
-   "t": "17:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé voor jongeren",
-   "u": "https://dokhuis.org/programma/taalcafe-voor-jongeren-3/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-20",
-   "t": "18:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Taalcafé",
-   "u": "https://dokhuis.org/programma/taalcafe-36/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-20",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Philosophy Eve: The Non-Human Other X ERA",
-   "u": "https://dokhuis.org/programma/philosophy-eve-the-other-the-non-human/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-22",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Face the Culture: Cultural Identity & Artistic Expression",
-   "u": "https://dokhuis.org/programma/face-the-culture-cultural-identity-artistic-expression/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-23",
-   "t": "15:30",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Dokhuis Dialoog: Societal Healing X Stichting Gelijkwaardig Herstel",
-   "u": "https://dokhuis.org/programma/dokhuis-dialoog-societal-healing/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-25",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Forgotten Crafts – Lino Printing",
-   "u": "https://dokhuis.org/programma/forgotten-crafts-lino-printing/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-26",
-   "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
-   "n": "Prompt Café – AI RT Sessie 3",
-   "u": "https://dokhuis.org/programma/prompt-cafe-ai-rt-sessie-3/",
-   "c": 0,
-   "v": "Dokhuis",
-   "d": "2027-01-26",
-   "t": "19:00",
-   "k": "O",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "source": "https://dokhuis.org"
-  },
-  {
    "start": "2026-11-03",
    "until": "2027-02-07",
    "n": "Manual Labour",
@@ -655,7 +302,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Ses sanatı · Tasarım · Mimari",
+   "b": "Tema · Tasarım · Mimari · Heykel",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -671,7 +318,7 @@ window.program={
    "t": "10:00",
    "end": "17:00",
    "tr": "",
-   "b": "Tema · Ses sanatı · Tasarım · Mimari",
+   "b": "Tema · Tasarım · Mimari · Heykel",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
   },
@@ -834,76 +481,6 @@ window.program={
    "b": "Tema · İllüstrasyon · Toplumsal tarih",
    "lang": "Normal ziyaret saatleri",
    "source": "https://kunsthal.nl/nl/"
-  },
-  {
-   "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 0,
-   "k": "M",
-   "v": "Rotown",
-   "place": "Rotown",
-   "n": "The Big Blowout",
-   "u": "https://www.rotown.nl/agenda/the-big-blowout-1/",
-   "img": "https://www.rotown.nl/wp-content/uploads/2026/11/The-Big-Blowout-2026-website-V2-2.jpg",
-   "lang": "",
-   "sold": true,
-   "price": 10,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "20:15",
-   "source": "https://www.rotown.nl/agenda/"
-  },
-  {
-   "tr": "",
-   "genre": "Pop · Elektronik · Koro",
-   "c": 0,
-   "k": "M",
-   "v": "Rotown",
-   "place": "Rotown",
-   "n": "Going Out With a Bang!",
-   "u": "https://www.rotown.nl/agenda/going-out-with-a-bang/",
-   "img": "https://www.rotown.nl/wp-content/uploads/2026/12/unnamed-file.jpg",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "23:30",
-   "source": "https://www.rotown.nl/agenda/"
-  },
-  {
-   "tr": "",
-   "genre": "Klasik · Rock",
-   "c": 0,
-   "k": "M",
-   "v": "Rotown",
-   "place": "LantarenVenster",
-   "n": "Raymond van het Groenewoud",
-   "u": "https://www.rotown.nl/agenda/raymond-van-het-groenewoud/",
-   "img": "https://www.rotown.nl/wp-content/uploads/2026/06/Raymond-Groenewoud-Photo-Credit-Fotono-Photography_kl3.jpg",
-   "lang": "",
-   "sold": true,
-   "price": 33,
-   "b": "",
-   "d": "2027-01-02",
-   "t": "20:30",
-   "source": "https://www.rotown.nl/agenda/"
-  },
-  {
-   "tr": "",
-   "genre": "Indie · Pop · Elektronik",
-   "c": 0,
-   "k": "M",
-   "v": "Rotown",
-   "place": "Rotown",
-   "n": "FREE BANGERS",
-   "u": "https://www.rotown.nl/agenda/free-bangers/",
-   "img": "https://www.rotown.nl/wp-content/uploads/2026/12/unnamed-file-6.jpg",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2027-01-02",
-   "t": "23:00",
-   "source": "https://www.rotown.nl/agenda/"
   },
   {
    "start": "2026-12-13",
@@ -1178,294 +755,6 @@ window.program={
    "source": "https://www.oudeennieuwekerkdelft.nl/"
   },
   {
-   "start": "2026-10-10",
-   "until": "2027-03-14",
-   "n": "Broodnodig*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Portre · Yemek kültürü",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-14",
-   "n": "Broodnodig*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/van-het-land-naar-de-keuken-en-de-tafel/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Portre · Yemek kültürü",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-14",
-   "n": "Mijn eten, mijn thuis*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/mijn-eten-mijn-thuis/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Göç · Yemek kültürü",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-14",
-   "n": "Mijn eten, mijn thuis*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/mijn-eten-mijn-thuis/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Göç · Yemek kültürü",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-11-14",
-   "until": "2027-05-23",
-   "n": "Susanne Khalil Yusef*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/susanne-khalil-yusef/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Kaynak · Vanaf 14 november presenteert Stedelijk Museum Schiedam een solotentoonstelling van de Palestijnse…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-11-14",
-   "until": "2027-05-23",
-   "n": "Susanne Khalil Yusef*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/susanne-khalil-yusef/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Kaynak · Vanaf 14 november presenteert Stedelijk Museum Schiedam een solotentoonstelling van de Palestijnse…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-11-14",
-   "until": "2027-05-17",
-   "n": "Armando radicaal*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-11-14",
-   "until": "2027-05-17",
-   "n": "Armando radicaal*",
-   "c": 1,
-   "v": "Stedelijk Museum Schiedam",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://stedelijkmuseumschiedam.nl/tentoonstelling/de-nul-installaties-van-armando/",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-01-10",
-   "n": "Rui Chafes X Alberto Giacometti",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-01-10",
-   "n": "Rui Chafes X Alberto Giacometti",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/chafes-giacometti",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-11-04",
-   "until": "2027-01-10",
-   "n": "Laura Dzelzytė",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Göç · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-11-04",
-   "until": "2027-01-10",
-   "n": "Laura Dzelzytė",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/laura-dzelzyte",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Göç · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-10-31",
-   "until": "2027-04-11",
-   "n": "Jakob Grosse-Ophoff",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-10-31",
-   "until": "2027-04-11",
-   "n": "Jakob Grosse-Ophoff",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/jakob-grosse-ophoff",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-10-01",
-   "n": "Telcs en zijn leerling Brinkgreve",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-06-27",
-   "until": "2027-10-01",
-   "n": "Telcs en zijn leerling Brinkgreve",
-   "c": 3,
-   "v": "Beelden aan Zee",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.beeldenaanzee.nl/tentoonstellingen/telcs-en-leerling-brinkgreve",
-   "t": "10:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Heykel",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.beeldenaanzee.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-04-11",
-   "n": "Karimah Ashadu",
-   "c": 3,
-   "v": "KM21",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Fotoğraf · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.km21.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-04-11",
-   "n": "Karimah Ashadu",
-   "c": 3,
-   "v": "KM21",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Resim · Fotoğraf · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.km21.nl/"
-  },
-  {
    "start": "2026-07-04",
    "until": "2027-01-03",
    "n": "Reflections on Fashion",
@@ -1592,6 +881,38 @@ window.program={
    "b": "Tema · Portre · Heykel",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.kunstmuseum.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-04-11",
+   "n": "Karimah Ashadu",
+   "c": 3,
+   "v": "KM21",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Fotoğraf · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.km21.nl/"
+  },
+  {
+   "start": "2026-10-24",
+   "until": "2027-04-11",
+   "n": "Karimah Ashadu",
+   "c": 3,
+   "v": "KM21",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.km21.nl/nl/tentoonstellingen/karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Resim · Fotoğraf · Portre",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.km21.nl/"
   },
   {
    "tr": "",
@@ -1688,22 +1009,6 @@ window.program={
    "b": "Tema · Resim",
    "lang": "Normal ziyaret saatleri",
    "source": "https://www.lakenhal.nl/"
-  },
-  {
-   "tr": "",
-   "genre": "",
-   "c": 5,
-   "k": "S",
-   "v": "Stadsschouwburg Utrecht",
-   "place": "Stadsschouwburg Utrecht",
-   "n": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
-   "u": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx",
-   "lang": "",
-   "sold": false,
-   "b": "Kabare",
-   "d": "2026-12-30",
-   "t": "15:00",
-   "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
    "tr": "",
@@ -1850,21 +1155,132 @@ window.program={
    "source": "https://stadsschouwburg-utrecht.nl/agenda"
   },
   {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
+   "end": "17:00",
    "tr": "",
-   "genre": "Tür belirtilmemiş",
-   "c": 6,
-   "k": "M",
-   "v": "Concertgebouw",
-   "place": "Concertgebouw",
-   "n": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam (6+)",
-   "u": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6",
-   "img": "https://d35w1qwxagl33g.cloudfront.net/production/_908x545_crop_center-center_none/lunchconcert-2025.png?stamp=2507301539&tag=sm",
-   "lang": "",
-   "sold": false,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "12:30",
-   "source": "https://www.concertgebouw.nl/concerten"
+   "b": "Tema · Grafiti · Dil",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Graffiti",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Dil",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-12-12",
+   "until": "2027-05-17",
+   "n": "Tess van Zalinge: keurslijf",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Fotoğraf · Tasarım · Moda",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-10-10",
+   "until": "2027-03-29",
+   "n": "Annex: Karimah Ashadu",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-02",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
+  },
+  {
+   "start": "2026-02-21",
+   "until": "2027-06-01",
+   "n": "Blik op bloemen",
+   "c": 5,
+   "v": "Centraal Museum",
+   "k": "A",
+   "d": "2027-01-03",
+   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
+   "t": "11:00",
+   "end": "17:00",
+   "tr": "",
+   "b": "Tema · Çiçekler · Resim · Doğa",
+   "lang": "Normal ziyaret saatleri",
+   "source": "https://www.centraalmuseum.nl/"
   },
   {
    "tr": "",
@@ -1952,408 +1368,6 @@ window.program={
    "source": "https://www.concertgebouw.nl/concerten"
   },
   {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Dil",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Graffiti",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/graffiti",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Dil",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-12-12",
-   "until": "2027-05-17",
-   "n": "Tess van Zalinge: keurslijf",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/tess-van-zalinge-keurslijf",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Fotoğraf · Tasarım · Moda",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-10-10",
-   "until": "2027-03-29",
-   "n": "Annex: Karimah Ashadu",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/annex-karimah-ashadu",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Grafiti · Ses sanatı · Kimlik",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Çiçekler · Resim · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "start": "2026-02-21",
-   "until": "2027-06-01",
-   "n": "Blik op bloemen",
-   "c": 5,
-   "v": "Centraal Museum",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://www.centraalmuseum.nl/tentoonstellingen/blik-op-bloemen",
-   "t": "11:00",
-   "end": "17:00",
-   "tr": "",
-   "b": "Tema · Çiçekler · Resim · Doğa",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://www.centraalmuseum.nl/"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 13:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "13:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "tr": "",
-   "genre": "Koro",
-   "c": 6,
-   "k": "M",
-   "v": "AFAS Live",
-   "place": "AFAS Live",
-   "n": "KINDEREN VOOR KINDEREN 16:00",
-   "u": "https://www.afaslive.nl/agenda/kinderenvoorkinderen",
-   "img": "https://www.afaslive.nl/files/Agenda/2026/december/Kinderen-voor-Kinderen.jpg",
-   "lang": "",
-   "sold": true,
-   "b": "",
-   "d": "2026-12-30",
-   "t": "16:00",
-   "source": "https://www.afaslive.nl/agenda"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2026-12-30",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-04",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Adolphe de Meyer",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-05",
-   "u": "https://huismarseille.nl/tentoonstellingen/venetiaanse-droom/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Portre",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2026-12-30",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-04",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-07",
-   "n": "Andrzej Steinbach",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-05",
-   "u": "https://huismarseille.nl/tentoonstellingen/andrzej-steinbach/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Kaynak · Ohne Titel (Bauarbeiterin, nach Alexander Michailowitsch Rodtschenko), 2019…",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2026-12-30",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-02",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-03",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
-   "t": "10:00",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-04",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
-   "start": "2026-10-24",
-   "until": "2027-02-14",
-   "n": "Maya Inès Touam",
-   "c": 6,
-   "v": "Huis Marseille",
-   "k": "A",
-   "d": "2027-01-05",
-   "u": "https://huismarseille.nl/tentoonstellingen/maya-ines-touam/",
-   "t": "17:30",
-   "end": "18:00",
-   "tr": "",
-   "b": "Tema · Doğa · Enstalasyon",
-   "lang": "Normal ziyaret saatleri",
-   "source": "https://huismarseille.nl/"
-  },
-  {
    "n": "Kerstvakantie - Kunsthal",
    "u": "https://www.uitagendarotterdam.nl/agenda/kerstvakantie-kunsthal/",
    "c": 0,
@@ -2405,96 +1419,6 @@ window.program={
    "v": "Kunsthal Rotterdam",
    "d": "2027-01-03",
    "t": "10:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Kinderworkshop Portlantis",
-   "u": "https://www.uitagendarotterdam.nl/agenda/kinderworkshop-portlantis/",
-   "c": 0,
-   "v": "Portlantis",
-   "d": "2026-12-30",
-   "t": "11:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Kinderworkshop Portlantis",
-   "u": "https://www.uitagendarotterdam.nl/agenda/kinderworkshop-portlantis/",
-   "c": 0,
-   "v": "Portlantis",
-   "d": "2027-01-03",
-   "t": "11:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Ontdek de spectaculaire wereld van planten door een microscoop",
-   "u": "https://www.uitagendarotterdam.nl/agenda/ontdek-de-spectaculaire-wereld-van-planten-door-een-microscoop/",
-   "c": 0,
-   "v": "Natuurhistorisch Museum Rotterdam",
-   "d": "2026-12-30",
-   "t": "13:30",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Ontdek de spectaculaire wereld van planten door een microscoop",
-   "u": "https://www.uitagendarotterdam.nl/agenda/ontdek-de-spectaculaire-wereld-van-planten-door-een-microscoop/",
-   "c": 0,
-   "v": "Natuurhistorisch Museum Rotterdam",
-   "d": "2026-12-30",
-   "t": "15:00",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Workshop Minecraft 8+",
-   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-minecraft-8plus-3/",
-   "c": 0,
-   "v": "Centrale Bibliotheek",
-   "d": "2026-12-30",
-   "t": "10:30",
-   "k": "W",
-   "tr": "",
-   "genre": "",
-   "sold": false,
-   "lang": "",
-   "via": "Uitagenda · Workshops",
-   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
-  },
-  {
-   "n": "Workshop Minecraft 8+",
-   "u": "https://www.uitagendarotterdam.nl/agenda/workshop-minecraft-8plus-3/",
-   "c": 0,
-   "v": "Centrale Bibliotheek",
-   "d": "2026-12-30",
-   "t": "14:30",
    "k": "W",
    "tr": "",
    "genre": "",
@@ -2594,12 +1518,57 @@ window.program={
    "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
   },
   {
+   "n": "Kinderworkshop Portlantis",
+   "u": "https://www.uitagendarotterdam.nl/agenda/kinderworkshop-portlantis/",
+   "c": 0,
+   "v": "Portlantis",
+   "d": "2026-12-30",
+   "t": "11:00",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
+   "n": "Kinderworkshop Portlantis",
+   "u": "https://www.uitagendarotterdam.nl/agenda/kinderworkshop-portlantis/",
+   "c": 0,
+   "v": "Portlantis",
+   "d": "2027-01-03",
+   "t": "11:00",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
    "n": "Keramiekavond",
    "u": "https://www.uitagendarotterdam.nl/agenda/keramiekavond/",
    "c": 0,
    "v": "Studio Fantastica",
    "d": "2027-01-04",
    "t": "19:30",
+   "k": "W",
+   "tr": "",
+   "genre": "",
+   "sold": false,
+   "lang": "",
+   "via": "Uitagenda · Workshops",
+   "source": "https://www.uitagendarotterdam.nl/ontdek/workshops-in-rotterdam/"
+  },
+  {
+   "n": "Forgotten Crafts – Lino Printing",
+   "u": "https://www.uitagendarotterdam.nl/agenda/forgotten-crafts-lino-printing/",
+   "c": 0,
+   "v": "Dokhuis Rotterdam",
+   "d": "2027-01-05",
+   "t": "10:00",
    "k": "W",
    "tr": "",
    "genre": "",
@@ -2639,6 +1608,21 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "The Big Blowout",
+   "v": "Rotown",
+   "c": 0,
+   "u": "https://showradar.nl/concert/the-big-blowout-rotown-2026-12-30",
+   "t": "20:15",
+   "d": "2026-12-30",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/rotterdam",
+   "via": "ShowRadar"
+  },
+  {
    "n": "Rembrandt Trio",
    "v": "LantarenVenster",
    "c": 0,
@@ -2665,6 +1649,21 @@ window.program={
    "lang": "",
    "sold": false,
    "genre": "Caz",
+   "source": "https://showradar.nl/agenda/rotterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Going Out With a Bang!",
+   "v": "Rotown",
+   "c": 0,
+   "u": "https://showradar.nl/concert/going-out-with-a-bang-rotown-2026-12-30",
+   "t": "23:30",
+   "d": "2026-12-30",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
    "source": "https://showradar.nl/agenda/rotterdam",
    "via": "ShowRadar"
   },
@@ -2995,6 +1994,21 @@ window.program={
    "lang": "",
    "sold": false,
    "genre": "Caz",
+   "source": "https://showradar.nl/agenda/rotterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Free Bangers",
+   "v": "Rotown",
+   "c": 0,
+   "u": "https://showradar.nl/concert/free-bangers-rotown-2027-01-02",
+   "t": "23:00",
+   "d": "2027-01-02",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
    "source": "https://showradar.nl/agenda/rotterdam",
    "via": "ShowRadar"
   },
@@ -3389,11 +2403,56 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "Appeltaartconcert: Karin Strobos & friends",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/appeltaartconcert-karin-strobos-en-friends-tivolivredenburg-2026-12-30",
+   "t": "10:30",
+   "d": "2026-12-30",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
    "n": "Sterre Decru & Jean Petit",
    "v": "TivoliVredenburg",
    "c": 5,
    "u": "https://showradar.nl/concert/sterre-decru-en-jean-petit-tivolivredenburg-2026-12-30",
    "t": "10:40",
+   "d": "2026-12-30",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Bibliothekentour - Feest (4+)",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/bibliothekentour-feest-4-plus-tivolivredenburg-2026-12-30",
+   "t": "11:00",
+   "d": "2026-12-30",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": true,
+   "genre": "Klasik",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Huiskamerconcert: Viride Kwartet & Eline Hensels",
+   "v": "TivoliVredenburg",
+   "c": 5,
+   "u": "https://showradar.nl/concert/huiskamerconcert-viride-kwartet-en-eline-hensels-tivolivredenburg-2026-12-30",
+   "t": "11:00",
    "d": "2026-12-30",
    "k": "M",
    "tr": "",
@@ -3445,6 +2504,21 @@ window.program={
    "lang": "",
    "sold": false,
    "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/utrecht",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
+   "v": "Stadsschouwburg Utrecht",
+   "c": 5,
+   "u": "https://showradar.nl/theater/de-nogal-hyperbijzondere-oudejaars-improvisatie-extravaganza-2026-stadsschouwburg-utrecht-2026-12-30",
+   "t": "15:00",
+   "d": "2026-12-30",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
    "source": "https://showradar.nl/agenda/utrecht",
    "via": "ShowRadar"
   },
@@ -4106,171 +3180,6 @@ window.program={
    "sold": false,
    "genre": "Tür belirtilmemiş",
    "source": "https://showradar.nl/agenda/utrecht",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "De Kersthaas",
-   "v": "Theater de Krakeling",
-   "c": 6,
-   "u": "https://showradar.nl/theater/de-kersthaas-theater-de-krakeling-2026-12-30",
-   "t": "11:00",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Het Meisje dat de Wereld Schreef (Turks gesproken) - Cézanne Tegelberg & Company",
-   "v": "Meervaart",
-   "c": 6,
-   "u": "https://showradar.nl/theater/het-meisje-dat-de-wereld-schreef-turks-gesproken-cezanne-tegelberg-en-company-meervaart-2026-12-30",
-   "t": "11:00",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "Turks",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam (6+)",
-   "v": "Het Koninklijk Concertgebouw",
-   "c": 6,
-   "u": "https://showradar.nl/concert/gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6-plus-het-koninklijk-concertgebouw-2026-12-30",
-   "t": "12:30",
-   "d": "2026-12-30",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": true,
-   "genre": "Tür belirtilmemiş",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Geen lunchconcert i.v.m. Avondconcert ‘Met Bach het jaar uit’",
-   "v": "Westerkerk",
-   "c": 6,
-   "u": "https://showradar.nl/concert/geen-lunchconcert-i-v-m-avondconcert-met-bach-het-jaar-uit-westerkerk-2026-12-30",
-   "t": "13:00",
-   "d": "2026-12-30",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Sneeuwwitje",
-   "v": "CC Amstel",
-   "c": 6,
-   "u": "https://showradar.nl/evenement/sneeuwwitje-cc-amstel-2026-12-30",
-   "t": "13:30",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "De Kersthaas (4+)",
-   "v": "Theater de Krakeling",
-   "c": 6,
-   "u": "https://showradar.nl/theater/de-kersthaas-4-plus-theater-de-krakeling-2026-12-30",
-   "t": "14:30",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "All over the world",
-   "v": "Splendor Amsterdam",
-   "c": 6,
-   "u": "https://showradar.nl/concert/all-over-the-world-splendor-amsterdam-2026-12-30",
-   "t": "15:00",
-   "d": "2026-12-30",
-   "k": "M",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "Klasik · Caz",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Het verhaal van prinsesje Reutemeteut en de onbedwingbare Wirwar (4+)",
-   "v": "Plein Theater",
-   "c": 6,
-   "u": "https://showradar.nl/theater/het-verhaal-van-prinsesje-reutemeteut-en-de-onbedwingbare-wirwar-4-plus-plein-theater-2026-12-30",
-   "t": "15:00",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Het Meisje dat de Wereld Schreef - Cézanne Tegelberg & Company",
-   "v": "Meervaart",
-   "c": 6,
-   "u": "https://showradar.nl/theater/het-meisje-dat-de-wereld-schreef-cezanne-tegelberg-en-company-meervaart-2026-12-30",
-   "t": "15:05",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "40e Wereldkerstcircus",
-   "v": "Koninklijk Theater Carré",
-   "c": 6,
-   "u": "https://showradar.nl/theater/40e-wereldkerstcircus-koninklijk-theater-carre-2026-12-30",
-   "t": "16:00",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
-   "via": "ShowRadar"
-  },
-  {
-   "n": "Efteling vertelt… Baron 1898",
-   "v": "DeLaMar Theater",
-   "c": 6,
-   "u": "https://showradar.nl/theater/efteling-vertelt-baron-1898-delamar-theater-2026-12-30",
-   "t": "16:00",
-   "d": "2026-12-30",
-   "k": "S",
-   "tr": "",
-   "lang": "",
-   "sold": false,
-   "genre": "",
-   "source": "https://showradar.nl/agenda/amsterdam",
    "via": "ShowRadar"
   },
   {
@@ -5099,6 +4008,246 @@ window.program={
    "via": "ShowRadar"
   },
   {
+   "n": "Bibi",
+   "v": "Shelter",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/bibi-shelter-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "BiBi: Hunee b2b Ryan Elliott, Tonno Disko",
+   "v": "Shelter",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/bibi-hunee-b2b-ryan-elliott-tonno-disko-shelter-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "HouseRules",
+   "v": "Escape",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/houserules-escape-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Nothing personal",
+   "v": "Supperclub",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/nothing-personal-supperclub-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Southern Comfort",
+   "v": "The Waterhole",
+   "c": 6,
+   "u": "https://showradar.nl/evenement/southern-comfort-the-waterhole-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "UNDRGRND & Akyse present Trueform · NYE & Akyse Birthday Edition",
+   "v": "Club John Doe",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/undrgrnd-en-akyse-present-trueform-nye-en-akyse-birthday-edition-club-john-doe-2027-01-01",
+   "t": "23:00",
+   "d": "2027-01-01",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "40e Wereldkerstcircus",
+   "v": "Koninklijk Theater Carré",
+   "c": 6,
+   "u": "https://showradar.nl/theater/40e-wereldkerstcircus-koninklijk-theater-carre-2027-01-02",
+   "t": "12:00",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "De Kleine Prins",
+   "v": "DeLaMar Theater",
+   "c": 6,
+   "u": "https://showradar.nl/theater/de-kleine-prins-delamar-theater-2027-01-02",
+   "t": "14:30",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Samar en de bange koning",
+   "v": "Theater de Krakeling",
+   "c": 6,
+   "u": "https://showradar.nl/theater/samar-en-de-bange-koning-8-plus-theater-de-krakeling-2027-01-02",
+   "t": "14:30",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Guided tour (in English)",
+   "v": "Internationaal Theater Amsterdam",
+   "c": 6,
+   "u": "https://showradar.nl/theater/guided-tour-in-english-internationaal-theater-amsterdam-2027-01-02",
+   "t": "15:00",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Public tour (in Dutch)",
+   "v": "Internationaal Theater Amsterdam",
+   "c": 6,
+   "u": "https://showradar.nl/theater/public-tour-in-dutch-internationaal-theater-amsterdam-2027-01-02",
+   "t": "15:00",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "The Loft presents: Magnifik",
+   "v": "Shelter",
+   "c": 6,
+   "u": "https://showradar.nl/clubnacht/the-loft-presents-magnifik-shelter-2027-01-02",
+   "t": "15:00",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Dine & DJ | DJ Marcelo Umaña",
+   "v": "Pllek",
+   "c": 6,
+   "u": "https://showradar.nl/evenement/dine-en-dj-dj-marcelo-umana-pllek-2027-01-02",
+   "t": "16:45",
+   "d": "2027-01-02",
+   "k": "S",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Indiestad Nieuwjaarsborrel - Elephant, Eskalatie, The Bird Experience, Insane Revenue Service e.a.",
+   "v": "Paradiso",
+   "c": 6,
+   "u": "https://showradar.nl/concert/indiestad-nieuwjaarsborrel-elephant-eskalatie-the-bird-experience-insane-paradiso-2027-01-02",
+   "t": "18:30",
+   "d": "2027-01-02",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Rock",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "Nieuwjaarsconcert – Evan Bogerd",
+   "v": "Westerkerk",
+   "c": 6,
+   "u": "https://showradar.nl/concert/nieuwjaarsconcert-evan-bogerd-westerkerk-2027-01-02",
+   "t": "20:00",
+   "d": "2027-01-02",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Tür belirtilmemiş",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
+   "n": "EHBO ft. Han Bennink, Benjamin Herman, Ernst Glerum & Oscar Jan Hoogland",
+   "v": "BIMHUIS",
+   "c": 6,
+   "u": "https://showradar.nl/concert/ehbo-ft-han-bennink-benjamin-herman-ernst-glerum-en-oscar-jan-hoogland-bimhuis-2027-01-02",
+   "t": "20:30",
+   "d": "2027-01-02",
+   "k": "M",
+   "tr": "",
+   "lang": "",
+   "sold": false,
+   "genre": "Caz · R&B",
+   "source": "https://showradar.nl/agenda/amsterdam",
+   "via": "ShowRadar"
+  },
+  {
    "c": 6,
    "d": "2027-01-09",
    "t": "20:30",
@@ -5742,7 +4891,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 0,
@@ -6030,7 +5179,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 5,
@@ -6048,7 +5197,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 3,
@@ -6084,7 +5233,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 6,
@@ -7308,7 +6457,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 6,
@@ -8370,7 +7519,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 6,
@@ -9108,7 +8257,7 @@ window.program={
    "director": "Javier Ambrossi, Javier Calvo",
    "genre": "Dram · Savaş",
    "language": "İspanyolca",
-   "origin": "Avrupa · Spanje"
+   "origin": ""
   },
   {
    "c": 6,
@@ -9331,13 +8480,6 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.uitagendarotterdam.nl/agenda/nieuwjaarsconcert-van-het-rotterdams-operakoor/": {
-   "ok": false,
-   "feed": "Uitagenda · Nieuwjaarsconcert · Rotterdams Operakoor",
-   "url": "https://www.dedoelen.nl/nl/agenda",
-   "reason": "HTTP 403",
-   "last": null
-  },
   "https://www.theater.nl/den-haag/amare": {
    "ok": false,
    "feed": "Theater.nl",
@@ -9345,10 +8487,10 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://denhaag.com/nl/amare": {
+  "https://www.uitagendarotterdam.nl/agenda/nieuwjaarsconcert-van-het-rotterdams-operakoor/": {
    "ok": false,
-   "feed": "DenHaag.com",
-   "url": "https://www.amare.nl/nl/agenda",
+   "feed": "Uitagenda · Nieuwjaarsconcert · Rotterdams Operakoor",
+   "url": "https://www.dedoelen.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
@@ -9359,11 +8501,12 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "film": {
-   "ok": true,
-   "url": "https://www.expatcinema.com/",
-   "reason": "",
-   "last": "2026-12-30"
+  "https://denhaag.com/nl/amare": {
+   "ok": false,
+   "feed": "DenHaag.com",
+   "url": "https://www.amare.nl/nl/agenda",
+   "reason": "HTTP 403",
+   "last": null
   },
   "https://www.bonobodenhaag.nl/stand-up-comedy-the-hague": {
    "ok": false,
@@ -9371,11 +8514,23 @@ window.program={
    "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
-  "https://comedyclubhaug.com/": {
+  "film": {
    "ok": true,
-   "url": "https://comedyclubhaug.com/shows#english",
+   "url": "https://www.expatcinema.com/",
    "reason": "",
    "last": "2026-12-30"
+  },
+  "https://www.comedyclubdeburcht.nl/": {
+   "ok": false,
+   "url": "https://www.comedyclubdeburcht.nl/",
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
+  },
+  "https://comedyhuis.nl/": {
+   "ok": false,
+   "url": "https://comedyhuis.nl/",
+   "reason": "İngilizce gösteri teyit edilemedi",
+   "last": null
   },
   "https://www.knockoutcomedy.nl/comedy-club-utrecht": {
    "ok": false,
@@ -9387,12 +8542,6 @@ window.program={
    "ok": false,
    "url": "https://cineramabios.nl/?main_section=today",
    "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.comedyclubdeburcht.nl/": {
-   "ok": false,
-   "url": "https://www.comedyclubdeburcht.nl/",
-   "reason": "İngilizce gösteri teyit edilemedi",
    "last": null
   },
   "https://www.dedoelen.nl/nl/agenda": {
@@ -9407,16 +8556,34 @@ window.program={
    "reason": "",
    "last": "2026-12-30"
   },
-  "https://comedyhuis.nl/": {
-   "ok": false,
-   "url": "https://comedyhuis.nl/",
-   "reason": "İngilizce gösteri teyit edilemedi",
-   "last": null
+  "https://comedyclubhaug.com/": {
+   "ok": true,
+   "url": "https://comedyclubhaug.com/shows#english",
+   "reason": "",
+   "last": "2026-12-30"
   },
   "https://www.lantarenvenster.nl/muziek/": {
    "ok": false,
    "url": "https://www.lantarenvenster.nl/muziek/",
    "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.rotown.nl/agenda/": {
+   "ok": false,
+   "url": "https://www.rotown.nl/agenda/",
+   "reason": "Erişim veya okuma hatası",
+   "last": "2026-12-30"
+  },
+  "https://annabel.nu/agenda/": {
+   "ok": false,
+   "url": "https://annabel.nu/agenda/",
+   "reason": "Erişim veya okuma hatası",
+   "last": null
+  },
+  "https://www.ahoy.nl/agenda": {
+   "ok": false,
+   "url": "https://www.ahoy.nl/agenda",
+   "reason": "HTTP 403",
    "last": null
   },
   "https://bird-rotterdam.nl/agenda/": {
@@ -9425,34 +8592,10 @@ window.program={
    "reason": "",
    "last": "2026-12-30"
   },
-  "https://dokhuis.org": {
-   "ok": true,
-   "url": "https://dokhuis.org/programma/",
-   "reason": "",
-   "last": "2026-12-30"
-  },
-  "https://www.ahoy.nl/agenda": {
-   "ok": false,
-   "url": "https://www.ahoy.nl/agenda",
-   "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.maassilo.com/agenda/": {
-   "ok": false,
-   "url": "https://www.maassilo.com/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
-  "https://annabel.nu/agenda/": {
-   "ok": false,
-   "url": "https://annabel.nu/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
-  },
   "https://worm.org/agenda/": {
    "ok": false,
    "url": "https://worm.org/agenda/",
-   "reason": "Haftalık program doğrulanamadı",
+   "reason": "Erişim veya okuma hatası",
    "last": null
   },
   "https://www.boijmans.nl/": {
@@ -9461,10 +8604,10 @@ window.program={
    "reason": "HTTP 429",
    "last": null
   },
-  "https://fenix.nl/": {
+  "https://www.maassilo.com/agenda/": {
    "ok": false,
-   "url": "https://fenix.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "url": "https://www.maassilo.com/agenda/",
+   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://nederlandsfotomuseum.nl/": {
@@ -9473,21 +8616,21 @@ window.program={
    "reason": "",
    "last": "2026-12-30"
   },
+  "https://fenix.nl/": {
+   "ok": false,
+   "url": "https://fenix.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
   "https://www.kunstinstituutmelly.nl/": {
    "ok": false,
    "url": "https://www.kunstinstituutmelly.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "reason": "HTTP 520",
    "last": "2026-12-29"
   },
   "https://kunsthal.nl/nl/": {
    "ok": true,
    "url": "https://kunsthal.nl/nl/",
-   "reason": "",
-   "last": "2026-12-30"
-  },
-  "https://www.rotown.nl/agenda/": {
-   "ok": true,
-   "url": "https://www.rotown.nl/agenda/",
    "reason": "",
    "last": "2026-12-30"
   },
@@ -9509,10 +8652,10 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://theateraandeschie.nl/voorstellingen": {
-   "ok": true,
-   "url": "https://theateraandeschie.nl/voorstellingen",
-   "reason": "",
+  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
+   "ok": false,
+   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
+   "reason": "Erişim veya okuma hatası",
    "last": "2026-12-30"
   },
   "https://www.theaterdeveste.nl/programma": {
@@ -9521,11 +8664,17 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
-  "https://www.wennekercinema.nl/": {
+  "https://theateraandeschie.nl/voorstellingen": {
+   "ok": true,
+   "url": "https://theateraandeschie.nl/voorstellingen",
+   "reason": "",
+   "last": "2026-12-30"
+  },
+  "https://dokhuis.org": {
    "ok": false,
-   "url": "https://www.wennekercinema.nl/",
-   "reason": "Haftalık program doğrulanamadı",
-   "last": null
+   "url": "https://dokhuis.org/programma/",
+   "reason": "Zaman aşımı",
+   "last": "2026-12-30"
   },
   "https://www.oudeennieuwekerkdelft.nl/": {
    "ok": true,
@@ -9563,12 +8712,6 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://stedelijkmuseumschiedam.nl/tentoonstellingen/": {
-   "ok": true,
-   "url": "https://stedelijkmuseumschiedam.nl/tentoonstellingen/",
-   "reason": "",
-   "last": "2026-12-30"
-  },
   "https://www.museumprinsenhofdelft.nl/": {
    "ok": false,
    "url": "https://www.museumprinsenhofdelft.nl/",
@@ -9587,6 +8730,12 @@ window.program={
    "reason": "HTTP 403",
    "last": null
   },
+  "https://www.podiumaanzee.nl/": {
+   "ok": false,
+   "url": "https://www.podiumaanzee.nl/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.mauritshuis.nl/": {
    "ok": false,
    "url": "https://www.mauritshuis.nl/",
@@ -9599,21 +8748,39 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.beeldenaanzee.nl/": {
+   "ok": false,
+   "url": "https://www.beeldenaanzee.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": "2026-12-30"
+  },
   "https://www.fotomuseumdenhaag.nl/": {
    "ok": false,
    "url": "https://www.fotomuseumdenhaag.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.podiumaanzee.nl/": {
+  "https://www.wennekercinema.nl/": {
    "ok": false,
-   "url": "https://www.podiumaanzee.nl/",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://www.wennekercinema.nl/",
+   "reason": "Zaman aşımı",
    "last": null
   },
-  "https://www.beeldenaanzee.nl/": {
+  "https://www.escherinhetpaleis.nl/": {
+   "ok": false,
+   "url": "https://www.escherinhetpaleis.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.panorama-mesdag.nl/": {
+   "ok": false,
+   "url": "https://www.panorama-mesdag.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.kunstmuseum.nl/": {
    "ok": true,
-   "url": "https://www.beeldenaanzee.nl/",
+   "url": "https://www.kunstmuseum.nl/",
    "reason": "",
    "last": "2026-12-30"
   },
@@ -9623,29 +8790,11 @@ window.program={
    "reason": "",
    "last": "2026-12-30"
   },
-  "https://www.panorama-mesdag.nl/": {
-   "ok": false,
-   "url": "https://www.panorama-mesdag.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
-  "https://www.escherinhetpaleis.nl/": {
-   "ok": false,
-   "url": "https://www.escherinhetpaleis.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.demesdagcollectie.nl/": {
    "ok": false,
    "url": "https://www.demesdagcollectie.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
-  },
-  "https://www.kunstmuseum.nl/": {
-   "ok": true,
-   "url": "https://www.kunstmuseum.nl/",
-   "reason": "",
-   "last": "2026-12-30"
   },
   "https://www.voorlinden.nl/": {
    "ok": false,
@@ -9665,15 +8814,15 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": "2026-12-29"
   },
-  "https://museumbredius.nl/": {
-   "ok": false,
-   "url": "https://museumbredius.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://www.de-x.nl/": {
    "ok": false,
    "url": "https://www.de-x.nl/",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
+  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
+   "ok": false,
+   "url": "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus",
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
@@ -9687,12 +8836,6 @@ window.program={
    "ok": false,
    "url": "https://www.tivolivredenburg.nl/agenda/",
    "reason": "HTTP 403",
-   "last": null
-  },
-  "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus": {
-   "ok": false,
-   "url": "https://www.visitleiden.nl/nl/locaties/1871115556/bplusc-locatie-muziekhuis-qbus",
-   "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
   "https://leiden.wereldmuseum.nl/": {
@@ -9725,6 +8868,12 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://stadsschouwburg-utrecht.nl/agenda": {
+   "ok": true,
+   "url": "https://stadsschouwburg-utrecht.nl/agenda",
+   "reason": "",
+   "last": "2026-12-30"
+  },
   "https://www.rietveldschroderhuis.nl/": {
    "ok": false,
    "url": "https://www.rietveldschroderhuis.nl/",
@@ -9737,23 +8886,11 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://stadsschouwburg-utrecht.nl/agenda": {
-   "ok": true,
-   "url": "https://stadsschouwburg-utrecht.nl/agenda",
-   "reason": "",
-   "last": "2026-12-30"
-  },
   "https://www.muziekgebouw.nl/nl/agenda": {
    "ok": false,
    "url": "https://www.muziekgebouw.nl/nl/agenda",
    "reason": "HTTP 403",
    "last": null
-  },
-  "https://www.concertgebouw.nl/concerten": {
-   "ok": true,
-   "url": "https://www.concertgebouw.nl/concerten",
-   "reason": "",
-   "last": "2026-12-30"
   },
   "https://www.centraalmuseum.nl/": {
    "ok": true,
@@ -9761,10 +8898,16 @@ window.program={
    "reason": "",
    "last": "2026-12-30"
   },
-  "https://www.paradiso.nl/programma": {
+  "https://www.concertgebouw.nl/concerten": {
+   "ok": true,
+   "url": "https://www.concertgebouw.nl/concerten",
+   "reason": "",
+   "last": "2026-12-30"
+  },
+  "https://museumbredius.nl/": {
    "ok": false,
-   "url": "https://www.paradiso.nl/programma",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://museumbredius.nl/",
+   "reason": "Zaman aşımı",
    "last": null
   },
   "https://www.bimhuis.nl/agenda/": {
@@ -9773,9 +8916,21 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
+  "https://www.paradiso.nl/programma": {
+   "ok": false,
+   "url": "https://www.paradiso.nl/programma",
+   "reason": "Haftalık program doğrulanamadı",
+   "last": null
+  },
   "https://www.operaballet.nl/programma": {
    "ok": false,
    "url": "https://www.operaballet.nl/programma",
+   "reason": "HTTP 403",
+   "last": null
+  },
+  "https://www.ziggodome.nl/agenda": {
+   "ok": false,
+   "url": "https://www.ziggodome.nl/agenda",
    "reason": "HTTP 403",
    "last": null
   },
@@ -9786,15 +8941,15 @@ window.program={
    "last": null
   },
   "https://www.afaslive.nl/agenda": {
-   "ok": true,
+   "ok": false,
    "url": "https://www.afaslive.nl/agenda",
-   "reason": "",
+   "reason": "Haftalık program doğrulanamadı",
    "last": "2026-12-30"
   },
-  "https://www.ziggodome.nl/agenda": {
+  "https://www.p60.nl/agenda": {
    "ok": false,
-   "url": "https://www.ziggodome.nl/agenda",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://www.p60.nl/agenda",
+   "reason": "Erişim veya okuma hatası",
    "last": null
   },
   "https://carre.nl/voorstellingen": {
@@ -9809,17 +8964,17 @@ window.program={
    "reason": "Haftalık program doğrulanamadı",
    "last": null
   },
-  "https://www.rijksmuseum.nl/": {
-   "ok": false,
-   "url": "https://www.rijksmuseum.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": "2026-12-27"
-  },
   "https://www.vangoghmuseum.nl/": {
    "ok": false,
    "url": "https://www.vangoghmuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
+  },
+  "https://www.rijksmuseum.nl/": {
+   "ok": false,
+   "url": "https://www.rijksmuseum.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": "2026-12-27"
   },
   "https://www.foam.org/": {
    "ok": false,
@@ -9833,16 +8988,16 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://straatmuseum.com/": {
+  "https://huismarseille.nl/": {
    "ok": false,
-   "url": "https://straatmuseum.com/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
+   "url": "https://huismarseille.nl/",
+   "reason": "Erişim veya okuma hatası",
+   "last": "2026-12-30"
   },
-  "https://www.p60.nl/agenda": {
+  "https://www.mocomuseum.com/": {
    "ok": false,
-   "url": "https://www.p60.nl/agenda",
-   "reason": "Haftalık program doğrulanamadı",
+   "url": "https://www.mocomuseum.com/",
+   "reason": "HTTP 403",
    "last": null
   },
   "https://www.hartmuseum.nl/": {
@@ -9851,10 +9006,10 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.mocomuseum.com/": {
+  "https://straatmuseum.com/": {
    "ok": false,
-   "url": "https://www.mocomuseum.com/",
-   "reason": "HTTP 403",
+   "url": "https://straatmuseum.com/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
   "https://www.eyefilm.nl/": {
@@ -9875,27 +9030,21 @@ window.program={
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://huismarseille.nl/": {
-   "ok": true,
-   "url": "https://huismarseille.nl/",
-   "reason": "",
-   "last": "2026-12-30"
-  },
   "https://www.amsterdammuseum.nl/": {
    "ok": false,
    "url": "https://www.amsterdammuseum.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
-  "https://www.museumvanloon.nl/": {
-   "ok": false,
-   "url": "https://www.museumvanloon.nl/",
-   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
-   "last": null
-  },
   "https://allardpierson.nl/": {
    "ok": false,
    "url": "https://allardpierson.nl/",
+   "reason": "Sergi tarihleri veya saatler doğrulanamadı",
+   "last": null
+  },
+  "https://www.museumvanloon.nl/": {
+   "ok": false,
+   "url": "https://www.museumvanloon.nl/",
    "reason": "Sergi tarihleri veya saatler doğrulanamadı",
    "last": null
   },
